@@ -1,0 +1,801 @@
+postId,district,platform,content,sentiment,reach,timeStamp
+S0001,Kamrup,Facebook,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Negative,High,2025-09-23T22:09:41
+S0002,East Khasi Hills,Twitter,Is the water safe in East Khasi Hills? Many have symptoms like Abdominal pain.,Negative,Low,2025-09-26T03:05:41
+S0003,Sonitpur,Whatsapp,Is the water safe in Sonitpur? Many have symptoms like Severe dehydration.,Neutral,Low,2025-09-08T19:05:41
+S0004,East Khasi Hills,Twitter,Awareness camp in East Khasi Hills about preventing Hepatitis A.,Negative,Medium,2025-09-18T00:35:41
+S0005,Sonitpur,Forum,Shortage of ORS reported in Sonitpur pharmacies.,Neutral,High,2025-08-29T08:59:41
+S0006,Mokokchung,Whatsapp,Is the water safe in Mokokchung? Many have symptoms like Abdominal pain.,Negative,Medium,2025-09-09T08:53:41
+S0007,Kohima,Facebook,Shortage of Antibiotics reported in Kohima pharmacies.,Positive,Low,2025-09-15T08:03:41
+S0008,Kohima,News,Hospitals in Kohima are seeing more patients with Diarrhea.,Negative,High,2025-09-10T11:36:41
+S0009,Kamrup,News,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Negative,High,2025-09-02T23:00:41
+S0010,Imphal East,Facebook,People in Imphal East complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-24T19:02:41
+S0011,Ri-Bhoi,Whatsapp,People in Ri-Bhoi complaining about dirty water and cases of Hepatitis A.,Neutral,Medium,2025-09-09T21:14:41
+S0012,Shillong,Whatsapp,Hospitals in Shillong are seeing more patients with Cholera.,Neutral,High,2025-09-12T11:10:41
+S0013,Aizawl,Forum,Is the water safe in Aizawl? Many have symptoms like Loose stools.,Neutral,Medium,2025-09-18T22:56:41
+S0014,Barpeta,News,Is the water safe in Barpeta? Many have symptoms like Dark urine.,Neutral,Low,2025-09-26T05:08:41
+S0015,Dibrugarh,Whatsapp,🚨 Outbreak alert! Many people in Dibrugarh suffering from Cholera showing Severe dehydration!,Positive,Low,2025-09-13T13:24:41
+S0016,Kamrup,Twitter,🚨 Outbreak alert! Many people in Kamrup suffering from Diarrhea showing Dehydration!,Positive,Low,2025-09-21T17:44:41
+S0017,East Khasi Hills,Facebook,People in East Khasi Hills complaining about dirty water and cases of Cholera.,Neutral,Medium,2025-09-19T07:35:41
+S0018,Mokokchung,News,People in Mokokchung complaining about dirty water and cases of Dysentery.,Positive,Low,2025-08-28T23:59:41
+S0019,Barpeta,Twitter,Hospitals in Barpeta are seeing more patients with Dysentery.,Positive,Low,2025-09-22T21:55:41
+S0020,Imphal East,Twitter,Is the water safe in Imphal East? Many have symptoms like Vomiting.,Neutral,Low,2025-08-28T04:24:41
+S0021,Aizawl,Twitter,Hospitals in Aizawl are seeing more patients with Hepatitis A.,Positive,Low,2025-09-10T05:35:41
+S0022,Sonitpur,Facebook,Hospitals in Sonitpur are seeing more patients with Dysentery.,Neutral,High,2025-09-24T07:22:41
+S0023,Imphal East,Twitter,Shortage of Probiotics reported in Imphal East pharmacies.,Negative,Medium,2025-09-11T10:25:41
+S0024,Mokokchung,Forum,Awareness camp in Mokokchung about preventing Hepatitis A.,Positive,High,2025-09-14T14:12:41
+S0025,West Khasi Hills,Whatsapp,Hospitals in West Khasi Hills are seeing more patients with Dysentery.,Negative,Medium,2025-08-29T21:05:41
+S0026,Mokokchung,Whatsapp,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Negative,Low,2025-09-20T06:31:41
+S0027,Mokokchung,News,Is the water safe in Mokokchung? Many have symptoms like Abdominal pain.,Neutral,High,2025-09-05T22:03:41
+S0028,East Khasi Hills,Forum,People in East Khasi Hills complaining about dirty water and cases of Typhoid.,Positive,Low,2025-09-23T07:30:41
+S0029,Shillong,Facebook,Awareness camp in Shillong about preventing Hepatitis A.,Neutral,Low,2025-09-15T08:35:41
+S0030,Barpeta,News,People in Barpeta complaining about dirty water and cases of Typhoid.,Neutral,Low,2025-09-09T18:15:41
+S0031,West Khasi Hills,Forum,Hospitals in West Khasi Hills are seeing more patients with Diarrhea.,Neutral,High,2025-09-15T03:27:41
+S0032,Shillong,Twitter,Awareness camp in Shillong about preventing Hepatitis A.,Negative,Low,2025-09-15T06:29:41
+S0033,Kamrup,Whatsapp,Is the water safe in Kamrup? Many have symptoms like Bloody diarrhea.,Neutral,Low,2025-09-12T01:35:41
+S0034,Kamrup,Facebook,People in Kamrup complaining about dirty water and cases of Typhoid.,Positive,Low,2025-09-24T02:45:41
+S0035,Cachar,News,Hospitals in Cachar are seeing more patients with Typhoid.,Positive,Low,2025-09-22T01:26:41
+S0036,Cachar,Forum,Is the water safe in Cachar? Many have symptoms like Loose stools.,Negative,Medium,2025-08-29T14:12:41
+S0037,Imphal East,Facebook,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Negative,Low,2025-08-29T15:05:41
+S0038,Kohima,News,Hospitals in Kohima are seeing more patients with Diarrhea.,Negative,Medium,2025-09-02T15:31:41
+S0039,Cachar,News,Shortage of Paracetamol reported in Cachar pharmacies.,Neutral,Medium,2025-09-24T20:36:41
+S0040,Kohima,News,People in Kohima complaining about dirty water and cases of Hepatitis A.,Positive,High,2025-08-29T13:23:41
+S0041,Ri-Bhoi,Twitter,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Negative,Low,2025-09-12T13:20:41
+S0042,Kohima,Whatsapp,Hospitals in Kohima are seeing more patients with Diarrhea.,Positive,Low,2025-09-19T14:15:41
+S0043,Barpeta,Whatsapp,Is the water safe in Barpeta? Many have symptoms like Headache.,Neutral,Medium,2025-09-09T20:28:41
+S0044,Barpeta,Forum,Is the water safe in Barpeta? Many have symptoms like Abdominal pain.,Neutral,High,2025-09-23T12:55:41
+S0045,Jorhat,Whatsapp,Is the water safe in Jorhat? Many have symptoms like Abdominal pain.,Negative,High,2025-09-14T03:17:41
+S0046,Kohima,Forum,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Negative,Low,2025-09-02T03:22:41
+S0047,Shillong,Whatsapp,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Positive,High,2025-09-25T00:59:41
+S0048,Cachar,Whatsapp,Awareness camp in Cachar about preventing Hepatitis A.,Neutral,Medium,2025-09-16T09:32:41
+S0049,Dibrugarh,Whatsapp,Awareness camp in Dibrugarh about preventing Diarrhea.,Negative,Medium,2025-09-21T03:03:41
+S0050,Jorhat,Forum,Is the water safe in Jorhat? Many have symptoms like Headache.,Positive,High,2025-08-29T10:15:41
+S0051,Kamrup,Whatsapp,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Nausea!,Negative,Low,2025-09-03T23:26:41
+S0052,Barpeta,News,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Negative,Low,2025-09-04T15:36:41
+S0053,Kohima,Whatsapp,Hospitals in Kohima are seeing more patients with Dysentery.,Negative,High,2025-09-05T17:37:41
+S0054,Aizawl,Forum,Shortage of Antibiotics reported in Aizawl pharmacies.,Positive,Low,2025-09-01T12:15:41
+S0055,Jorhat,Forum,People in Jorhat complaining about dirty water and cases of Dysentery.,Negative,Medium,2025-08-27T13:11:41
+S0056,Barpeta,Forum,Awareness camp in Barpeta about preventing Diarrhea.,Positive,Medium,2025-09-12T18:24:41
+S0057,Aizawl,Twitter,People in Aizawl complaining about dirty water and cases of Hepatitis A.,Negative,Low,2025-09-14T03:26:41
+S0058,Shillong,Twitter,Is the water safe in Shillong? Many have symptoms like Headache.,Neutral,Medium,2025-09-08T19:33:41
+S0059,Kohima,Whatsapp,Awareness camp in Kohima about preventing Dysentery.,Positive,High,2025-08-31T21:27:41
+S0060,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,High,2025-09-07T11:14:41
+S0061,East Khasi Hills,Whatsapp,Is the water safe in East Khasi Hills? Many have symptoms like Fatigue.,Negative,Low,2025-09-07T05:18:41
+S0062,Kamrup,Forum,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Positive,Medium,2025-08-28T10:58:41
+S0063,West Khasi Hills,Forum,Awareness camp in West Khasi Hills about preventing Typhoid.,Neutral,Medium,2025-09-02T19:05:41
+S0064,Jorhat,Twitter,People in Jorhat complaining about dirty water and cases of Typhoid.,Positive,High,2025-09-27T05:45:41
+S0065,Sonitpur,News,Hospitals in Sonitpur are seeing more patients with Dysentery.,Neutral,Medium,2025-09-03T02:19:41
+S0066,Kohima,Forum,Is the water safe in Kohima? Many have symptoms like Watery diarrhea.,Positive,High,2025-09-02T00:23:41
+S0067,Kamrup,Whatsapp,🚨 Outbreak alert! Many people in Kamrup suffering from Typhoid showing Fever!,Neutral,Medium,2025-09-16T12:51:41
+S0068,East Khasi Hills,News,Hospitals in East Khasi Hills are seeing more patients with Diarrhea.,Neutral,Low,2025-09-11T06:49:41
+S0069,Barpeta,News,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Negative,Medium,2025-09-22T03:07:41
+S0070,Ri-Bhoi,Forum,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Positive,High,2025-09-22T03:56:41
+S0071,Imphal East,Facebook,People in Imphal East complaining about dirty water and cases of Hepatitis A.,Neutral,High,2025-08-28T22:30:41
+S0072,Sonitpur,Twitter,People in Sonitpur complaining about dirty water and cases of Dysentery.,Positive,High,2025-09-19T06:48:41
+S0073,West Khasi Hills,Whatsapp,Shortage of Paracetamol reported in West Khasi Hills pharmacies.,Positive,Low,2025-09-13T17:55:41
+S0074,Kohima,Forum,Shortage of Probiotics reported in Kohima pharmacies.,Negative,High,2025-09-02T23:36:41
+S0075,Aizawl,News,Shortage of ORS reported in Aizawl pharmacies.,Neutral,Medium,2025-08-27T17:58:41
+S0076,Mokokchung,Whatsapp,Awareness camp in Mokokchung about preventing Diarrhea.,Neutral,Medium,2025-09-06T01:00:41
+S0077,Cachar,Forum,Hospitals in Cachar are seeing more patients with Hepatitis A.,Neutral,Low,2025-08-30T01:45:41
+S0078,Dibrugarh,Facebook,People in Dibrugarh complaining about dirty water and cases of Diarrhea.,Positive,High,2025-09-09T11:32:41
+S0079,Jorhat,Twitter,Awareness camp in Jorhat about preventing Typhoid.,Negative,Medium,2025-08-31T21:53:41
+S0080,Aizawl,Twitter,Shortage of Paracetamol reported in Aizawl pharmacies.,Positive,High,2025-09-08T00:35:41
+S0081,Dibrugarh,Whatsapp,Is the water safe in Dibrugarh? Many have symptoms like Watery diarrhea.,Neutral,Low,2025-08-29T20:28:41
+S0082,Aizawl,Facebook,Shortage of Probiotics reported in Aizawl pharmacies.,Neutral,Low,2025-09-10T16:14:41
+S0083,Kohima,News,Is the water safe in Kohima? Many have symptoms like Dark urine.,Neutral,Low,2025-09-10T20:57:41
+S0084,Aizawl,Twitter,Awareness camp in Aizawl about preventing Cholera.,Negative,High,2025-08-30T00:07:41
+S0085,Mokokchung,Facebook,Shortage of Antibiotics reported in Mokokchung pharmacies.,Neutral,Medium,2025-09-04T06:06:41
+S0086,Imphal West,Facebook,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,Medium,2025-08-30T09:21:41
+S0087,Aizawl,Whatsapp,People in Aizawl complaining about dirty water and cases of Typhoid.,Neutral,Medium,2025-09-20T04:28:41
+S0088,Mokokchung,Whatsapp,Hospitals in Mokokchung are seeing more patients with Cholera.,Positive,High,2025-09-09T18:28:41
+S0089,Kohima,Facebook,People in Kohima complaining about dirty water and cases of Hepatitis A.,Positive,High,2025-09-03T07:12:41
+S0090,Dibrugarh,Twitter,Awareness camp in Dibrugarh about preventing Diarrhea.,Neutral,High,2025-09-19T10:45:41
+S0091,Kamrup,Forum,People in Kamrup complaining about dirty water and cases of Diarrhea.,Positive,Low,2025-09-03T22:40:41
+S0092,Shillong,Twitter,Awareness camp in Shillong about preventing Cholera.,Neutral,Low,2025-09-21T19:05:41
+S0093,Kohima,Twitter,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Neutral,Low,2025-08-29T15:53:41
+S0094,Cachar,Whatsapp,Hospitals in Cachar are seeing more patients with Typhoid.,Negative,Medium,2025-09-24T10:17:41
+S0095,Sonitpur,Facebook,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Neutral,Low,2025-09-04T23:02:41
+S0096,Dibrugarh,News,Shortage of Anti-diarrheal reported in Dibrugarh pharmacies.,Neutral,High,2025-09-24T01:10:41
+S0097,East Khasi Hills,Forum,Awareness camp in East Khasi Hills about preventing Diarrhea.,Positive,Low,2025-09-22T13:00:41
+S0098,Kohima,News,Is the water safe in Kohima? Many have symptoms like Muscle cramps.,Neutral,Medium,2025-09-05T16:28:41
+S0099,Mokokchung,Facebook,Awareness camp in Mokokchung about preventing Cholera.,Neutral,Medium,2025-09-21T11:54:41
+S0100,East Khasi Hills,Facebook,People in East Khasi Hills complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-13T01:05:41
+S0101,Imphal West,Whatsapp,Awareness camp in Imphal West about preventing Dysentery.,Negative,High,2025-09-10T10:45:41
+S0102,Barpeta,Forum,Shortage of Electrolyte Powder reported in Barpeta pharmacies.,Positive,Low,2025-09-18T00:13:41
+S0103,Imphal West,Twitter,Hospitals in Imphal West are seeing more patients with Dysentery.,Neutral,Low,2025-09-23T10:22:41
+S0104,Dibrugarh,Forum,🚨 Outbreak alert! Many people in Dibrugarh suffering from Hepatitis A showing Fatigue!,Neutral,Low,2025-09-22T04:15:41
+S0105,Sonitpur,Twitter,Awareness camp in Sonitpur about preventing Typhoid.,Negative,Medium,2025-09-16T06:54:41
+S0106,Shillong,Forum,Shortage of Paracetamol reported in Shillong pharmacies.,Negative,Low,2025-09-12T21:36:41
+S0107,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Jaundice!,Neutral,Low,2025-09-25T11:06:41
+S0108,Imphal West,Facebook,Hospitals in Imphal West are seeing more patients with Cholera.,Negative,Medium,2025-09-14T04:25:41
+S0109,Dibrugarh,Forum,Shortage of Antibiotics reported in Dibrugarh pharmacies.,Negative,Medium,2025-09-11T09:02:41
+S0110,Cachar,Twitter,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,Medium,2025-09-09T09:40:41
+S0111,East Khasi Hills,Whatsapp,Is the water safe in East Khasi Hills? Many have symptoms like Fatigue.,Neutral,Low,2025-09-06T00:57:41
+S0112,West Khasi Hills,Twitter,Awareness camp in West Khasi Hills about preventing Hepatitis A.,Positive,Low,2025-09-02T11:33:41
+S0113,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Typhoid showing Headache!,Neutral,High,2025-09-01T16:28:41
+S0114,Dibrugarh,Twitter,🚨 Outbreak alert! Many people in Dibrugarh suffering from Cholera showing Watery diarrhea!,Neutral,High,2025-09-20T01:57:41
+S0115,East Khasi Hills,Facebook,Rumors spreading on WhatsApp in East Khasi Hills about unsafe drinking water.,Negative,High,2025-08-29T19:01:41
+S0116,Aizawl,Forum,Hospitals in Aizawl are seeing more patients with Diarrhea.,Neutral,Low,2025-09-23T09:03:41
+S0117,Kohima,Twitter,Is the water safe in Kohima? Many have symptoms like Dehydration.,Neutral,Medium,2025-09-15T17:34:41
+S0118,Imphal East,Twitter,Shortage of Antibiotics reported in Imphal East pharmacies.,Positive,Low,2025-09-01T02:30:41
+S0119,West Khasi Hills,Whatsapp,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Neutral,High,2025-09-02T05:58:41
+S0120,Dibrugarh,Facebook,People in Dibrugarh complaining about dirty water and cases of Typhoid.,Negative,Low,2025-08-27T19:49:41
+S0121,Sonitpur,Whatsapp,Awareness camp in Sonitpur about preventing Cholera.,Negative,Low,2025-08-27T14:06:41
+S0122,West Khasi Hills,Facebook,Shortage of Paracetamol reported in West Khasi Hills pharmacies.,Negative,Medium,2025-09-03T10:47:41
+S0123,Ri-Bhoi,Facebook,People in Ri-Bhoi complaining about dirty water and cases of Dysentery.,Positive,Medium,2025-08-29T17:58:41
+S0124,Imphal East,Whatsapp,People in Imphal East complaining about dirty water and cases of Diarrhea.,Positive,Low,2025-09-22T12:39:41
+S0125,Barpeta,News,Is the water safe in Barpeta? Many have symptoms like Stomach cramps.,Positive,Low,2025-09-08T05:51:41
+S0126,Cachar,Whatsapp,People in Cachar complaining about dirty water and cases of Diarrhea.,Neutral,High,2025-09-20T22:52:41
+S0127,Cachar,Twitter,Shortage of ORS reported in Cachar pharmacies.,Neutral,High,2025-09-23T20:48:41
+S0128,Kohima,Facebook,Hospitals in Kohima are seeing more patients with Typhoid.,Positive,Low,2025-09-09T12:20:41
+S0129,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Hepatitis A showing Jaundice!,Positive,Medium,2025-09-18T15:26:41
+S0130,Jorhat,News,Awareness camp in Jorhat about preventing Typhoid.,Positive,Low,2025-09-07T23:13:41
+S0131,Sonitpur,Forum,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Neutral,Medium,2025-09-18T07:24:41
+S0132,Kamrup,Twitter,Shortage of ORS reported in Kamrup pharmacies.,Neutral,Low,2025-09-22T17:42:41
+S0133,Kohima,Forum,Hospitals in Kohima are seeing more patients with Dysentery.,Positive,Low,2025-09-15T09:15:41
+S0134,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Typhoid showing Fever!,Positive,Low,2025-09-20T15:48:41
+S0135,Jorhat,Whatsapp,People in Jorhat complaining about dirty water and cases of Dysentery.,Positive,Medium,2025-09-24T10:10:41
+S0136,Aizawl,News,Shortage of Paracetamol reported in Aizawl pharmacies.,Positive,Low,2025-09-01T00:02:41
+S0137,West Khasi Hills,Facebook,Shortage of Paracetamol reported in West Khasi Hills pharmacies.,Negative,Low,2025-09-05T06:26:41
+S0138,Kohima,Facebook,Is the water safe in Kohima? Many have symptoms like Bloody diarrhea.,Positive,Medium,2025-09-05T16:14:41
+S0139,Kamrup,Forum,Shortage of Antibiotics reported in Kamrup pharmacies.,Neutral,High,2025-09-14T00:37:41
+S0140,Aizawl,Forum,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Neutral,High,2025-09-08T19:53:41
+S0141,Mokokchung,Whatsapp,Shortage of Probiotics reported in Mokokchung pharmacies.,Neutral,Low,2025-09-10T19:46:41
+S0142,Kohima,Forum,People in Kohima complaining about dirty water and cases of Hepatitis A.,Neutral,High,2025-08-27T14:17:41
+S0143,Dibrugarh,Forum,Awareness camp in Dibrugarh about preventing Diarrhea.,Positive,Low,2025-09-21T12:51:41
+S0144,Kohima,Forum,Is the water safe in Kohima? Many have symptoms like Bloody diarrhea.,Positive,High,2025-09-12T11:37:41
+S0145,Imphal West,News,Hospitals in Imphal West are seeing more patients with Diarrhea.,Neutral,Low,2025-09-22T09:27:41
+S0146,Jorhat,Forum,People in Jorhat complaining about dirty water and cases of Diarrhea.,Negative,Low,2025-09-08T06:27:41
+S0147,West Khasi Hills,Twitter,Hospitals in West Khasi Hills are seeing more patients with Dysentery.,Neutral,High,2025-09-04T03:51:41
+S0148,Aizawl,Forum,Hospitals in Aizawl are seeing more patients with Cholera.,Negative,Medium,2025-09-12T09:30:41
+S0149,Barpeta,Forum,Is the water safe in Barpeta? Many have symptoms like Loose stools.,Positive,Low,2025-09-01T03:15:41
+S0150,Sonitpur,Twitter,Awareness camp in Sonitpur about preventing Typhoid.,Negative,High,2025-09-19T12:32:41
+S0151,Kamrup,Forum,Is the water safe in Kamrup? Many have symptoms like Watery diarrhea.,Neutral,High,2025-09-06T11:40:41
+S0152,Ri-Bhoi,Forum,Shortage of ORS reported in Ri-Bhoi pharmacies.,Neutral,High,2025-09-02T18:07:41
+S0153,Kohima,Whatsapp,Awareness camp in Kohima about preventing Diarrhea.,Negative,High,2025-09-01T20:07:41
+S0154,Mokokchung,News,Shortage of Probiotics reported in Mokokchung pharmacies.,Positive,High,2025-08-27T17:42:41
+S0155,Imphal West,Whatsapp,Hospitals in Imphal West are seeing more patients with Dysentery.,Negative,High,2025-09-17T15:25:41
+S0156,Kohima,Forum,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Negative,Low,2025-09-18T01:01:41
+S0157,Kamrup,Twitter,Shortage of ORS reported in Kamrup pharmacies.,Neutral,High,2025-09-17T13:37:41
+S0158,Mokokchung,News,Is the water safe in Mokokchung? Many have symptoms like Abdominal pain.,Positive,Medium,2025-08-30T12:02:41
+S0159,Sonitpur,Forum,People in Sonitpur complaining about dirty water and cases of Cholera.,Positive,Low,2025-09-07T05:59:41
+S0160,Sonitpur,Forum,Is the water safe in Sonitpur? Many have symptoms like Muscle cramps.,Negative,Low,2025-09-24T17:36:41
+S0161,Imphal West,Forum,Awareness camp in Imphal West about preventing Typhoid.,Positive,High,2025-08-31T08:41:41
+S0162,Barpeta,News,Is the water safe in Barpeta? Many have symptoms like Weakness.,Neutral,High,2025-08-28T02:04:41
+S0163,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Typhoid.,Positive,Medium,2025-09-10T11:34:41
+S0164,Cachar,Whatsapp,Awareness camp in Cachar about preventing Dysentery.,Negative,Medium,2025-08-29T22:19:41
+S0165,Imphal West,Facebook,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Neutral,Low,2025-09-15T02:46:41
+S0166,Cachar,Forum,Awareness camp in Cachar about preventing Hepatitis A.,Neutral,Low,2025-09-14T20:27:41
+S0167,Imphal East,Twitter,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Negative,High,2025-09-02T17:07:41
+S0168,West Khasi Hills,Facebook,People in West Khasi Hills complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-01T00:25:41
+S0169,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Diarrhea.,Positive,Medium,2025-09-17T11:19:41
+S0170,Jorhat,News,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Negative,High,2025-09-22T14:12:41
+S0171,Imphal East,Forum,Shortage of ORS reported in Imphal East pharmacies.,Positive,Low,2025-08-30T06:39:41
+S0172,East Khasi Hills,Twitter,Is the water safe in East Khasi Hills? Many have symptoms like Abdominal pain.,Positive,High,2025-09-17T09:37:41
+S0173,Kohima,Facebook,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Neutral,High,2025-09-04T21:18:41
+S0174,Barpeta,Whatsapp,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Neutral,Medium,2025-09-04T20:32:41
+S0175,Ri-Bhoi,Forum,Hospitals in Ri-Bhoi are seeing more patients with Diarrhea.,Neutral,Medium,2025-09-24T11:31:41
+S0176,Imphal West,Facebook,People in Imphal West complaining about dirty water and cases of Dysentery.,Negative,Low,2025-09-19T04:50:41
+S0177,Cachar,News,Shortage of Electrolyte Powder reported in Cachar pharmacies.,Positive,Medium,2025-09-20T12:37:41
+S0178,Jorhat,Whatsapp,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Positive,Low,2025-09-03T02:34:41
+S0179,Aizawl,News,Hospitals in Aizawl are seeing more patients with Dysentery.,Neutral,Medium,2025-09-14T14:02:41
+S0180,Kamrup,Twitter,Awareness camp in Kamrup about preventing Hepatitis A.,Neutral,Low,2025-09-13T01:55:41
+S0181,Kohima,Forum,Shortage of Paracetamol reported in Kohima pharmacies.,Neutral,Medium,2025-09-16T01:52:41
+S0182,Dibrugarh,Forum,People in Dibrugarh complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-10T08:45:41
+S0183,Mokokchung,Facebook,People in Mokokchung complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-21T21:27:41
+S0184,Sonitpur,Whatsapp,Hospitals in Sonitpur are seeing more patients with Typhoid.,Negative,Low,2025-09-14T15:16:41
+S0185,Ri-Bhoi,Whatsapp,People in Ri-Bhoi complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-08-28T11:12:41
+S0186,Sonitpur,Facebook,Is the water safe in Sonitpur? Many have symptoms like Dehydration.,Positive,Low,2025-09-24T21:39:41
+S0187,Jorhat,Forum,Is the water safe in Jorhat? Many have symptoms like Stomach cramps.,Negative,Medium,2025-08-31T07:58:41
+S0188,Imphal East,Forum,Is the water safe in Imphal East? Many have symptoms like Abdominal pain.,Negative,Medium,2025-08-28T03:48:41
+S0189,Imphal East,Forum,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Positive,Medium,2025-09-24T18:13:41
+S0190,Imphal East,News,Shortage of Electrolyte Powder reported in Imphal East pharmacies.,Neutral,High,2025-09-26T01:15:41
+S0191,Jorhat,Forum,People in Jorhat complaining about dirty water and cases of Dysentery.,Neutral,Medium,2025-09-08T12:20:41
+S0192,Mokokchung,News,Shortage of Anti-diarrheal reported in Mokokchung pharmacies.,Neutral,High,2025-09-24T09:02:41
+S0193,Ri-Bhoi,Whatsapp,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Positive,Medium,2025-09-24T00:40:41
+S0194,Imphal East,Twitter,Is the water safe in Imphal East? Many have symptoms like Abdominal pain.,Positive,Medium,2025-09-25T12:55:41
+S0195,Barpeta,News,People in Barpeta complaining about dirty water and cases of Typhoid.,Negative,High,2025-08-29T00:45:41
+S0196,Sonitpur,Facebook,Hospitals in Sonitpur are seeing more patients with Typhoid.,Positive,High,2025-08-28T01:30:41
+S0197,Barpeta,Twitter,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Negative,Low,2025-08-29T04:26:41
+S0198,Imphal East,News,Hospitals in Imphal East are seeing more patients with Hepatitis A.,Positive,Low,2025-08-29T15:53:41
+S0199,Kohima,Forum,Shortage of Anti-diarrheal reported in Kohima pharmacies.,Neutral,High,2025-09-02T20:37:41
+S0200,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Dysentery showing Abdominal pain!,Neutral,Low,2025-08-27T21:19:41
+S0201,Imphal West,News,People in Imphal West complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-09-09T10:03:41
+S0202,Kamrup,Facebook,Awareness camp in Kamrup about preventing Cholera.,Positive,Medium,2025-09-09T11:44:41
+S0203,Barpeta,Whatsapp,Awareness camp in Barpeta about preventing Hepatitis A.,Neutral,Medium,2025-09-10T10:33:41
+S0204,Kamrup,News,Is the water safe in Kamrup? Many have symptoms like Bloody diarrhea.,Negative,Low,2025-09-17T03:42:41
+S0205,West Khasi Hills,News,Awareness camp in West Khasi Hills about preventing Dysentery.,Negative,Low,2025-08-30T22:49:41
+S0206,West Khasi Hills,News,Is the water safe in West Khasi Hills? Many have symptoms like Fatigue.,Positive,High,2025-09-07T22:14:41
+S0207,Jorhat,Twitter,Hospitals in Jorhat are seeing more patients with Dysentery.,Negative,Medium,2025-09-07T18:07:41
+S0208,Kohima,News,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Positive,Low,2025-09-13T04:34:41
+S0209,Aizawl,News,Shortage of Antibiotics reported in Aizawl pharmacies.,Positive,High,2025-09-07T07:47:41
+S0210,Cachar,Facebook,Is the water safe in Cachar? Many have symptoms like Watery diarrhea.,Positive,High,2025-09-23T12:03:41
+S0211,Imphal East,Forum,Is the water safe in Imphal East? Many have symptoms like Stomach cramps.,Neutral,Low,2025-09-08T17:40:41
+S0212,West Khasi Hills,Whatsapp,Shortage of Electrolyte Powder reported in West Khasi Hills pharmacies.,Neutral,Low,2025-09-10T06:28:41
+S0213,Kamrup,News,Is the water safe in Kamrup? Many have symptoms like Bloody diarrhea.,Positive,Medium,2025-09-09T14:43:41
+S0214,Imphal West,Forum,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Neutral,High,2025-09-26T07:52:41
+S0215,Kohima,Twitter,Awareness camp in Kohima about preventing Typhoid.,Negative,Medium,2025-09-20T14:46:41
+S0216,Aizawl,Whatsapp,Shortage of Anti-diarrheal reported in Aizawl pharmacies.,Negative,Medium,2025-08-29T22:23:41
+S0217,Imphal West,Forum,People in Imphal West complaining about dirty water and cases of Cholera.,Negative,Medium,2025-09-08T22:32:41
+S0218,Cachar,Forum,Is the water safe in Cachar? Many have symptoms like Stomach cramps.,Negative,Medium,2025-09-03T03:30:41
+S0219,Mokokchung,Forum,Is the water safe in Mokokchung? Many have symptoms like Dark urine.,Positive,High,2025-08-28T17:32:41
+S0220,Barpeta,Whatsapp,Is the water safe in Barpeta? Many have symptoms like Weakness.,Negative,High,2025-08-27T10:37:41
+S0221,Cachar,Whatsapp,Awareness camp in Cachar about preventing Cholera.,Negative,Medium,2025-09-11T12:40:41
+S0222,Imphal East,Twitter,Awareness camp in Imphal East about preventing Dysentery.,Negative,Medium,2025-09-26T07:11:41
+S0223,Shillong,Whatsapp,Hospitals in Shillong are seeing more patients with Hepatitis A.,Negative,Low,2025-08-28T15:02:41
+S0224,Jorhat,Twitter,Shortage of Antibiotics reported in Jorhat pharmacies.,Positive,Medium,2025-09-16T13:24:41
+S0225,Mokokchung,News,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Negative,Medium,2025-09-25T04:07:41
+S0226,Kohima,Whatsapp,Is the water safe in Kohima? Many have symptoms like Fatigue.,Positive,High,2025-09-14T03:34:41
+S0227,Shillong,Forum,People in Shillong complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-09-14T12:32:41
+S0228,Imphal West,Facebook,Shortage of Anti-diarrheal reported in Imphal West pharmacies.,Negative,High,2025-09-23T05:30:41
+S0229,Imphal East,News,People in Imphal East complaining about dirty water and cases of Cholera.,Neutral,High,2025-09-10T14:28:41
+S0230,Dibrugarh,Whatsapp,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Negative,Medium,2025-09-15T01:29:41
+S0231,Ri-Bhoi,Facebook,Is the water safe in Ri-Bhoi? Many have symptoms like Loose stools.,Positive,High,2025-09-05T13:32:41
+S0232,Dibrugarh,Facebook,Shortage of Antibiotics reported in Dibrugarh pharmacies.,Negative,Medium,2025-09-05T22:27:41
+S0233,Shillong,Forum,Hospitals in Shillong are seeing more patients with Typhoid.,Neutral,High,2025-09-17T10:38:41
+S0234,Kamrup,Forum,Is the water safe in Kamrup? Many have symptoms like Dehydration.,Negative,Low,2025-09-20T13:24:41
+S0235,Sonitpur,Forum,Hospitals in Sonitpur are seeing more patients with Dysentery.,Negative,Medium,2025-09-26T01:03:41
+S0236,West Khasi Hills,Twitter,Hospitals in West Khasi Hills are seeing more patients with Diarrhea.,Negative,High,2025-09-20T14:24:41
+S0237,Shillong,News,Shortage of Anti-diarrheal reported in Shillong pharmacies.,Negative,Medium,2025-09-22T20:33:41
+S0238,Ri-Bhoi,Facebook,People in Ri-Bhoi complaining about dirty water and cases of Hepatitis A.,Neutral,Low,2025-09-05T20:38:41
+S0239,Kamrup,Twitter,🚨 Outbreak alert! Many people in Kamrup suffering from Diarrhea showing Dehydration!,Neutral,Low,2025-08-31T02:01:41
+S0240,Shillong,Facebook,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Positive,High,2025-09-13T10:41:41
+S0241,Kohima,Whatsapp,Hospitals in Kohima are seeing more patients with Typhoid.,Positive,High,2025-09-14T14:58:41
+S0242,Shillong,Twitter,Awareness camp in Shillong about preventing Dysentery.,Positive,Low,2025-09-23T15:17:41
+S0243,East Khasi Hills,Whatsapp,Awareness camp in East Khasi Hills about preventing Cholera.,Positive,Medium,2025-08-28T20:35:41
+S0244,Kamrup,Forum,🚨 Outbreak alert! Many people in Kamrup suffering from Diarrhea showing Stomach cramps!,Negative,Medium,2025-09-02T23:22:41
+S0245,Imphal East,Facebook,Awareness camp in Imphal East about preventing Diarrhea.,Negative,High,2025-09-10T18:05:41
+S0246,Ri-Bhoi,Forum,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Neutral,Low,2025-09-17T18:37:41
+S0247,Imphal West,Twitter,People in Imphal West complaining about dirty water and cases of Hepatitis A.,Negative,Low,2025-08-29T23:02:41
+S0248,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Dark urine!,Negative,Low,2025-09-22T03:50:41
+S0249,Jorhat,Twitter,Hospitals in Jorhat are seeing more patients with Hepatitis A.,Neutral,High,2025-09-10T14:17:41
+S0250,Imphal East,Whatsapp,People in Imphal East complaining about dirty water and cases of Hepatitis A.,Positive,High,2025-09-18T03:20:41
+S0251,Imphal East,Forum,Is the water safe in Imphal East? Many have symptoms like Fever.,Negative,Medium,2025-09-15T03:59:41
+S0252,Sonitpur,News,People in Sonitpur complaining about dirty water and cases of Hepatitis A.,Negative,High,2025-09-07T00:57:41
+S0253,Shillong,Forum,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Neutral,Low,2025-09-23T05:42:41
+S0254,Imphal West,Twitter,People in Imphal West complaining about dirty water and cases of Typhoid.,Neutral,Medium,2025-08-28T05:33:41
+S0255,Cachar,Facebook,Is the water safe in Cachar? Many have symptoms like Severe dehydration.,Negative,High,2025-09-18T01:24:41
+S0256,Barpeta,News,Shortage of Anti-diarrheal reported in Barpeta pharmacies.,Negative,Low,2025-09-01T06:21:41
+S0257,Aizawl,News,Is the water safe in Aizawl? Many have symptoms like Fever.,Positive,Low,2025-09-02T00:05:41
+S0258,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Cholera.,Positive,High,2025-09-17T02:31:41
+S0259,Imphal East,News,People in Imphal East complaining about dirty water and cases of Diarrhea.,Negative,Medium,2025-08-31T04:38:41
+S0260,Shillong,News,Shortage of Electrolyte Powder reported in Shillong pharmacies.,Neutral,Low,2025-08-28T04:22:41
+S0261,Cachar,Whatsapp,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,Medium,2025-09-05T14:26:41
+S0262,Jorhat,Whatsapp,People in Jorhat complaining about dirty water and cases of Cholera.,Positive,High,2025-09-03T07:02:41
+S0263,East Khasi Hills,Whatsapp,Is the water safe in East Khasi Hills? Many have symptoms like Dehydration.,Positive,High,2025-09-11T14:44:41
+S0264,Shillong,Whatsapp,People in Shillong complaining about dirty water and cases of Diarrhea.,Negative,Medium,2025-09-06T03:01:41
+S0265,Ri-Bhoi,Facebook,Hospitals in Ri-Bhoi are seeing more patients with Diarrhea.,Neutral,High,2025-09-21T19:57:41
+S0266,West Khasi Hills,News,Awareness camp in West Khasi Hills about preventing Hepatitis A.,Positive,Low,2025-08-30T19:07:41
+S0267,Ri-Bhoi,Twitter,Awareness camp in Ri-Bhoi about preventing Typhoid.,Neutral,Low,2025-09-07T05:39:41
+S0268,Kamrup,Whatsapp,Awareness camp in Kamrup about preventing Hepatitis A.,Neutral,Medium,2025-09-06T09:40:41
+S0269,Cachar,Facebook,Shortage of Probiotics reported in Cachar pharmacies.,Neutral,High,2025-09-08T02:01:41
+S0270,Barpeta,Forum,Shortage of Electrolyte Powder reported in Barpeta pharmacies.,Negative,Medium,2025-09-01T14:20:41
+S0271,Imphal East,Twitter,Awareness camp in Imphal East about preventing Diarrhea.,Positive,Medium,2025-09-19T20:56:41
+S0272,West Khasi Hills,Facebook,Is the water safe in West Khasi Hills? Many have symptoms like Bloody diarrhea.,Positive,High,2025-09-26T01:44:41
+S0273,Imphal West,Facebook,Hospitals in Imphal West are seeing more patients with Typhoid.,Negative,Medium,2025-09-05T05:18:41
+S0274,Imphal East,Whatsapp,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Positive,High,2025-09-21T04:57:41
+S0275,Mokokchung,Twitter,Awareness camp in Mokokchung about preventing Cholera.,Neutral,Low,2025-09-02T12:12:41
+S0276,Mokokchung,Twitter,Awareness camp in Mokokchung about preventing Typhoid.,Positive,High,2025-09-24T07:34:41
+S0277,Barpeta,Twitter,Is the water safe in Barpeta? Many have symptoms like Fever.,Neutral,Medium,2025-08-31T20:23:41
+S0278,West Khasi Hills,Forum,Shortage of Probiotics reported in West Khasi Hills pharmacies.,Neutral,Medium,2025-09-21T05:54:41
+S0279,Sonitpur,Forum,Shortage of Paracetamol reported in Sonitpur pharmacies.,Neutral,High,2025-08-29T00:39:41
+S0280,Ri-Bhoi,Whatsapp,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Negative,Medium,2025-09-25T18:54:41
+S0281,Jorhat,Whatsapp,Shortage of Electrolyte Powder reported in Jorhat pharmacies.,Negative,Low,2025-09-08T21:55:41
+S0282,Imphal West,Facebook,Is the water safe in Imphal West? Many have symptoms like Dehydration.,Positive,Medium,2025-09-08T18:40:41
+S0283,Sonitpur,News,Is the water safe in Sonitpur? Many have symptoms like Headache.,Neutral,High,2025-09-11T23:11:41
+S0284,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Dysentery.,Positive,High,2025-09-06T14:56:41
+S0285,Kohima,Twitter,Awareness camp in Kohima about preventing Diarrhea.,Positive,Medium,2025-09-05T08:46:41
+S0286,Barpeta,News,People in Barpeta complaining about dirty water and cases of Dysentery.,Positive,High,2025-09-06T10:17:41
+S0287,West Khasi Hills,Whatsapp,Hospitals in West Khasi Hills are seeing more patients with Cholera.,Negative,Medium,2025-08-28T08:45:41
+S0288,Cachar,Forum,Is the water safe in Cachar? Many have symptoms like Headache.,Positive,High,2025-08-28T15:40:41
+S0289,Sonitpur,Facebook,People in Sonitpur complaining about dirty water and cases of Cholera.,Positive,High,2025-09-16T09:56:41
+S0290,Sonitpur,News,People in Sonitpur complaining about dirty water and cases of Hepatitis A.,Negative,High,2025-09-06T03:16:41
+S0291,Barpeta,Twitter,Shortage of Antibiotics reported in Barpeta pharmacies.,Neutral,High,2025-09-06T06:14:41
+S0292,Kohima,News,Is the water safe in Kohima? Many have symptoms like Vomiting.,Negative,Low,2025-09-27T07:16:41
+S0293,West Khasi Hills,News,Shortage of Antibiotics reported in West Khasi Hills pharmacies.,Neutral,Low,2025-08-28T12:35:41
+S0294,Cachar,Whatsapp,Is the water safe in Cachar? Many have symptoms like Abdominal pain.,Positive,Low,2025-09-18T10:34:41
+S0295,Aizawl,News,Hospitals in Aizawl are seeing more patients with Diarrhea.,Positive,High,2025-09-14T03:02:41
+S0296,Aizawl,Whatsapp,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Negative,High,2025-09-15T04:21:41
+S0297,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-08-29T20:59:41
+S0298,Dibrugarh,Forum,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Negative,High,2025-09-06T18:04:41
+S0299,Jorhat,News,Awareness camp in Jorhat about preventing Typhoid.,Negative,High,2025-09-18T01:30:41
+S0300,Sonitpur,News,Is the water safe in Sonitpur? Many have symptoms like Vomiting.,Negative,Low,2025-09-14T13:40:41
+S0301,Cachar,Facebook,Hospitals in Cachar are seeing more patients with Dysentery.,Negative,Medium,2025-09-19T00:18:41
+S0302,Imphal East,Forum,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Positive,High,2025-09-20T18:59:41
+S0303,Mokokchung,Twitter,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Negative,High,2025-09-18T12:04:41
+S0304,Sonitpur,News,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Positive,Low,2025-09-23T09:43:41
+S0305,West Khasi Hills,Whatsapp,Is the water safe in West Khasi Hills? Many have symptoms like Weakness.,Negative,Medium,2025-09-12T11:29:41
+S0306,West Khasi Hills,Twitter,Shortage of Paracetamol reported in West Khasi Hills pharmacies.,Negative,Medium,2025-09-05T03:19:41
+S0307,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Positive,High,2025-09-12T18:05:41
+S0308,Dibrugarh,News,Shortage of Probiotics reported in Dibrugarh pharmacies.,Neutral,Medium,2025-09-26T23:53:41
+S0309,Dibrugarh,News,Awareness camp in Dibrugarh about preventing Typhoid.,Negative,Low,2025-09-24T16:42:41
+S0310,Imphal West,Whatsapp,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,High,2025-09-08T08:47:41
+S0311,West Khasi Hills,News,Shortage of ORS reported in West Khasi Hills pharmacies.,Positive,Low,2025-09-05T05:54:41
+S0312,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,Low,2025-09-18T10:13:41
+S0313,East Khasi Hills,Forum,Shortage of Antibiotics reported in East Khasi Hills pharmacies.,Negative,Low,2025-09-02T09:40:41
+S0314,Shillong,Whatsapp,Hospitals in Shillong are seeing more patients with Hepatitis A.,Negative,High,2025-09-19T07:49:41
+S0315,Mokokchung,Facebook,Hospitals in Mokokchung are seeing more patients with Diarrhea.,Positive,Low,2025-09-21T04:45:41
+S0316,Shillong,Forum,Is the water safe in Shillong? Many have symptoms like Headache.,Negative,Low,2025-09-05T12:22:41
+S0317,Kohima,Whatsapp,Shortage of Antibiotics reported in Kohima pharmacies.,Negative,High,2025-09-07T00:45:41
+S0318,Barpeta,Twitter,Is the water safe in Barpeta? Many have symptoms like Weakness.,Positive,Low,2025-08-27T15:13:41
+S0319,Mokokchung,Twitter,Is the water safe in Mokokchung? Many have symptoms like Vomiting.,Positive,Medium,2025-09-24T04:36:41
+S0320,Barpeta,Facebook,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Positive,High,2025-09-04T06:37:41
+S0321,Aizawl,Forum,People in Aizawl complaining about dirty water and cases of Typhoid.,Negative,Low,2025-09-15T06:11:41
+S0322,Sonitpur,Facebook,Awareness camp in Sonitpur about preventing Typhoid.,Positive,High,2025-09-18T13:25:41
+S0323,Jorhat,Facebook,Hospitals in Jorhat are seeing more patients with Typhoid.,Neutral,Medium,2025-09-25T15:03:41
+S0324,Imphal East,Forum,Awareness camp in Imphal East about preventing Hepatitis A.,Positive,Medium,2025-09-21T13:07:41
+S0325,West Khasi Hills,Whatsapp,Shortage of Anti-diarrheal reported in West Khasi Hills pharmacies.,Neutral,Medium,2025-09-16T05:28:41
+S0326,Barpeta,Whatsapp,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Positive,High,2025-09-09T08:09:41
+S0327,Aizawl,Facebook,Awareness camp in Aizawl about preventing Diarrhea.,Positive,Medium,2025-08-28T22:41:41
+S0328,Mokokchung,Forum,Hospitals in Mokokchung are seeing more patients with Cholera.,Negative,High,2025-09-14T14:02:41
+S0329,Sonitpur,News,People in Sonitpur complaining about dirty water and cases of Cholera.,Neutral,Medium,2025-09-22T18:10:41
+S0330,Barpeta,Whatsapp,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Negative,Low,2025-08-31T03:23:41
+S0331,East Khasi Hills,Whatsapp,Rumors spreading on WhatsApp in East Khasi Hills about unsafe drinking water.,Neutral,High,2025-09-20T07:18:41
+S0332,East Khasi Hills,Twitter,Awareness camp in East Khasi Hills about preventing Hepatitis A.,Neutral,Low,2025-09-12T18:18:41
+S0333,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Cholera.,Neutral,Low,2025-08-29T11:52:41
+S0334,Ri-Bhoi,Facebook,Hospitals in Ri-Bhoi are seeing more patients with Cholera.,Neutral,Medium,2025-09-08T09:21:41
+S0335,Mokokchung,Facebook,People in Mokokchung complaining about dirty water and cases of Cholera.,Negative,High,2025-08-31T00:59:41
+S0336,Imphal West,News,Hospitals in Imphal West are seeing more patients with Hepatitis A.,Negative,Low,2025-09-09T13:31:41
+S0337,Sonitpur,Twitter,Hospitals in Sonitpur are seeing more patients with Hepatitis A.,Neutral,High,2025-09-14T04:29:41
+S0338,Aizawl,Whatsapp,People in Aizawl complaining about dirty water and cases of Diarrhea.,Neutral,Medium,2025-09-08T07:40:41
+S0339,Dibrugarh,Facebook,Shortage of Probiotics reported in Dibrugarh pharmacies.,Positive,Low,2025-09-03T23:10:41
+S0340,Mokokchung,News,Awareness camp in Mokokchung about preventing Cholera.,Negative,High,2025-09-11T09:08:41
+S0341,Ri-Bhoi,Whatsapp,People in Ri-Bhoi complaining about dirty water and cases of Dysentery.,Negative,Medium,2025-09-11T16:21:41
+S0342,West Khasi Hills,Whatsapp,Shortage of Paracetamol reported in West Khasi Hills pharmacies.,Negative,Medium,2025-08-28T16:01:41
+S0343,Cachar,Forum,Shortage of ORS reported in Cachar pharmacies.,Negative,Low,2025-09-16T16:51:41
+S0344,Kamrup,Whatsapp,🚨 Outbreak alert! Many people in Kamrup suffering from Typhoid showing Weakness!,Neutral,Low,2025-09-06T02:31:41
+S0345,Aizawl,Forum,Is the water safe in Aizawl? Many have symptoms like Weakness.,Positive,Medium,2025-08-27T13:06:41
+S0346,Shillong,Twitter,Is the water safe in Shillong? Many have symptoms like Stomach cramps.,Positive,Low,2025-08-28T13:38:41
+S0347,Ri-Bhoi,Facebook,Hospitals in Ri-Bhoi are seeing more patients with Hepatitis A.,Neutral,Low,2025-09-04T01:43:41
+S0348,East Khasi Hills,Forum,Hospitals in East Khasi Hills are seeing more patients with Diarrhea.,Positive,Medium,2025-09-11T09:15:41
+S0349,Aizawl,Forum,People in Aizawl complaining about dirty water and cases of Typhoid.,Neutral,High,2025-09-09T17:00:41
+S0350,Ri-Bhoi,News,People in Ri-Bhoi complaining about dirty water and cases of Hepatitis A.,Neutral,Medium,2025-09-14T14:29:41
+S0351,Dibrugarh,Facebook,Is the water safe in Dibrugarh? Many have symptoms like Weakness.,Neutral,High,2025-09-05T23:27:41
+S0352,Cachar,Facebook,Awareness camp in Cachar about preventing Dysentery.,Neutral,High,2025-09-24T23:24:41
+S0353,Kamrup,Whatsapp,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Dark urine!,Negative,Medium,2025-09-08T17:09:41
+S0354,Ri-Bhoi,Whatsapp,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Positive,Low,2025-08-30T22:29:41
+S0355,Sonitpur,Forum,Hospitals in Sonitpur are seeing more patients with Typhoid.,Positive,Low,2025-09-27T06:27:41
+S0356,Aizawl,Twitter,People in Aizawl complaining about dirty water and cases of Diarrhea.,Negative,High,2025-09-14T19:14:41
+S0357,Mokokchung,Twitter,Awareness camp in Mokokchung about preventing Dysentery.,Negative,Low,2025-09-21T06:17:41
+S0358,Mokokchung,Facebook,Awareness camp in Mokokchung about preventing Cholera.,Positive,Medium,2025-09-18T03:34:41
+S0359,Kamrup,Forum,Is the water safe in Kamrup? Many have symptoms like Stomach cramps.,Negative,High,2025-09-14T05:04:41
+S0360,Imphal East,Twitter,Shortage of Anti-diarrheal reported in Imphal East pharmacies.,Neutral,Medium,2025-09-09T17:35:41
+S0361,West Khasi Hills,News,Hospitals in West Khasi Hills are seeing more patients with Typhoid.,Positive,Medium,2025-08-29T07:23:41
+S0362,Shillong,Facebook,People in Shillong complaining about dirty water and cases of Diarrhea.,Negative,Medium,2025-09-11T15:18:41
+S0363,Barpeta,Whatsapp,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Negative,High,2025-09-01T18:50:41
+S0364,Kohima,News,People in Kohima complaining about dirty water and cases of Typhoid.,Neutral,Low,2025-09-13T01:46:41
+S0365,Ri-Bhoi,News,Is the water safe in Ri-Bhoi? Many have symptoms like Fatigue.,Positive,High,2025-09-17T21:02:41
+S0366,Imphal West,News,Awareness camp in Imphal West about preventing Typhoid.,Negative,Low,2025-09-05T19:17:41
+S0367,Aizawl,Twitter,People in Aizawl complaining about dirty water and cases of Dysentery.,Neutral,High,2025-09-25T21:50:41
+S0368,Aizawl,Whatsapp,Awareness camp in Aizawl about preventing Cholera.,Positive,High,2025-09-09T09:48:41
+S0369,Dibrugarh,News,Shortage of Probiotics reported in Dibrugarh pharmacies.,Neutral,Low,2025-09-11T14:17:41
+S0370,Kohima,Twitter,Shortage of Paracetamol reported in Kohima pharmacies.,Negative,Medium,2025-09-25T10:23:41
+S0371,Dibrugarh,Forum,Shortage of Electrolyte Powder reported in Dibrugarh pharmacies.,Positive,Medium,2025-09-13T23:21:41
+S0372,Aizawl,Forum,People in Aizawl complaining about dirty water and cases of Dysentery.,Negative,Medium,2025-09-02T02:41:41
+S0373,Aizawl,Whatsapp,Shortage of ORS reported in Aizawl pharmacies.,Positive,Medium,2025-09-27T03:43:41
+S0374,Cachar,Twitter,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,Medium,2025-09-13T06:19:41
+S0375,Aizawl,News,People in Aizawl complaining about dirty water and cases of Hepatitis A.,Negative,High,2025-09-23T02:48:41
+S0376,Ri-Bhoi,Forum,Hospitals in Ri-Bhoi are seeing more patients with Cholera.,Positive,Low,2025-09-11T05:42:41
+S0377,West Khasi Hills,Twitter,Is the water safe in West Khasi Hills? Many have symptoms like Headache.,Negative,Medium,2025-09-06T11:46:41
+S0378,West Khasi Hills,Forum,Hospitals in West Khasi Hills are seeing more patients with Dysentery.,Neutral,Low,2025-09-04T01:10:41
+S0379,East Khasi Hills,Whatsapp,Awareness camp in East Khasi Hills about preventing Diarrhea.,Positive,Low,2025-09-24T01:52:41
+S0380,Dibrugarh,News,Is the water safe in Dibrugarh? Many have symptoms like Nausea.,Positive,Low,2025-09-05T08:42:41
+S0381,West Khasi Hills,Facebook,Shortage of Electrolyte Powder reported in West Khasi Hills pharmacies.,Negative,Medium,2025-09-07T08:16:41
+S0382,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Dysentery.,Positive,High,2025-09-02T10:14:41
+S0383,Dibrugarh,Twitter,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Positive,Low,2025-09-04T09:45:41
+S0384,Cachar,Whatsapp,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,Low,2025-08-28T01:08:41
+S0385,West Khasi Hills,Whatsapp,Shortage of Antibiotics reported in West Khasi Hills pharmacies.,Positive,High,2025-09-09T22:01:41
+S0386,Shillong,Forum,Hospitals in Shillong are seeing more patients with Typhoid.,Positive,Low,2025-09-15T22:25:41
+S0387,Ri-Bhoi,Forum,Awareness camp in Ri-Bhoi about preventing Typhoid.,Neutral,Low,2025-09-26T06:29:41
+S0388,Shillong,Forum,Is the water safe in Shillong? Many have symptoms like Muscle cramps.,Neutral,Medium,2025-09-10T21:46:41
+S0389,Shillong,Whatsapp,People in Shillong complaining about dirty water and cases of Typhoid.,Negative,Medium,2025-09-07T11:54:41
+S0390,Jorhat,Facebook,Shortage of Electrolyte Powder reported in Jorhat pharmacies.,Neutral,Medium,2025-09-07T03:00:41
+S0391,Cachar,Twitter,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,High,2025-09-16T13:56:41
+S0392,Imphal East,Twitter,Shortage of ORS reported in Imphal East pharmacies.,Positive,Low,2025-09-06T18:42:41
+S0393,East Khasi Hills,Twitter,People in East Khasi Hills complaining about dirty water and cases of Cholera.,Positive,Medium,2025-09-21T09:08:41
+S0394,Imphal West,Whatsapp,Is the water safe in Imphal West? Many have symptoms like Dehydration.,Negative,Low,2025-08-30T00:49:41
+S0395,Jorhat,News,Is the water safe in Jorhat? Many have symptoms like Jaundice.,Neutral,High,2025-09-15T16:09:41
+S0396,Imphal West,Facebook,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,Low,2025-09-13T22:48:41
+S0397,Dibrugarh,Whatsapp,Shortage of Electrolyte Powder reported in Dibrugarh pharmacies.,Negative,High,2025-09-16T20:34:41
+S0398,Cachar,Whatsapp,Hospitals in Cachar are seeing more patients with Diarrhea.,Positive,Medium,2025-09-11T02:37:41
+S0399,Shillong,News,Is the water safe in Shillong? Many have symptoms like Fever.,Neutral,Low,2025-09-18T02:17:41
+S0400,Cachar,Forum,Awareness camp in Cachar about preventing Hepatitis A.,Negative,Medium,2025-09-17T12:43:41
+S0401,Aizawl,Facebook,Is the water safe in Aizawl? Many have symptoms like Vomiting.,Neutral,Low,2025-09-12T06:05:41
+S0402,Cachar,News,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,Medium,2025-09-25T09:12:41
+S0403,Aizawl,Whatsapp,Is the water safe in Aizawl? Many have symptoms like Jaundice.,Negative,Low,2025-09-03T13:27:41
+S0404,Imphal West,Forum,Is the water safe in Imphal West? Many have symptoms like Abdominal pain.,Positive,Medium,2025-09-08T03:01:41
+S0405,Cachar,Whatsapp,Awareness camp in Cachar about preventing Diarrhea.,Positive,Medium,2025-09-17T19:49:41
+S0406,Ri-Bhoi,Facebook,Is the water safe in Ri-Bhoi? Many have symptoms like Dehydration.,Positive,Low,2025-09-03T09:34:41
+S0407,Kamrup,News,Awareness camp in Kamrup about preventing Typhoid.,Positive,Low,2025-08-29T16:07:41
+S0408,Imphal East,Twitter,People in Imphal East complaining about dirty water and cases of Typhoid.,Neutral,Low,2025-08-29T21:16:41
+S0409,Kamrup,News,Awareness camp in Kamrup about preventing Diarrhea.,Positive,High,2025-09-24T08:04:41
+S0410,Kohima,Twitter,Hospitals in Kohima are seeing more patients with Diarrhea.,Negative,High,2025-09-08T10:24:41
+S0411,Ri-Bhoi,Forum,Is the water safe in Ri-Bhoi? Many have symptoms like Dark urine.,Negative,Medium,2025-09-21T08:14:41
+S0412,West Khasi Hills,Whatsapp,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,Medium,2025-09-08T05:12:41
+S0413,Ri-Bhoi,News,Is the water safe in Ri-Bhoi? Many have symptoms like Abdominal pain.,Negative,Low,2025-09-09T19:18:41
+S0414,East Khasi Hills,News,Shortage of Probiotics reported in East Khasi Hills pharmacies.,Positive,High,2025-09-12T08:02:41
+S0415,East Khasi Hills,Facebook,Hospitals in East Khasi Hills are seeing more patients with Typhoid.,Positive,Medium,2025-08-29T23:34:41
+S0416,Dibrugarh,News,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Positive,High,2025-08-31T12:54:41
+S0417,Imphal East,Twitter,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Positive,Medium,2025-08-29T05:30:41
+S0418,Imphal West,Facebook,Hospitals in Imphal West are seeing more patients with Dysentery.,Neutral,High,2025-09-02T18:40:41
+S0419,Ri-Bhoi,Twitter,Shortage of ORS reported in Ri-Bhoi pharmacies.,Positive,Low,2025-08-31T16:14:41
+S0420,East Khasi Hills,Twitter,Hospitals in East Khasi Hills are seeing more patients with Cholera.,Neutral,Low,2025-09-15T15:29:41
+S0421,Cachar,Whatsapp,Shortage of Probiotics reported in Cachar pharmacies.,Neutral,Low,2025-09-20T17:34:41
+S0422,Dibrugarh,Twitter,🚨 Outbreak alert! Many people in Dibrugarh suffering from Dysentery showing Abdominal pain!,Positive,Low,2025-09-21T16:00:41
+S0423,Dibrugarh,Forum,🚨 Outbreak alert! Many people in Dibrugarh suffering from Diarrhea showing Stomach cramps!,Positive,Low,2025-09-08T17:06:41
+S0424,Shillong,Facebook,Hospitals in Shillong are seeing more patients with Typhoid.,Negative,High,2025-09-06T20:38:41
+S0425,Sonitpur,Facebook,People in Sonitpur complaining about dirty water and cases of Typhoid.,Neutral,Medium,2025-09-07T05:17:41
+S0426,Imphal West,Facebook,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Neutral,Low,2025-09-25T08:50:41
+S0427,Shillong,Twitter,Awareness camp in Shillong about preventing Typhoid.,Neutral,Low,2025-09-13T03:38:41
+S0428,Dibrugarh,Twitter,People in Dibrugarh complaining about dirty water and cases of Typhoid.,Negative,Medium,2025-09-15T02:45:41
+S0429,Kohima,News,Awareness camp in Kohima about preventing Dysentery.,Neutral,High,2025-09-04T04:04:41
+S0430,Kohima,Twitter,People in Kohima complaining about dirty water and cases of Hepatitis A.,Negative,Low,2025-09-24T02:04:41
+S0431,Cachar,Whatsapp,Hospitals in Cachar are seeing more patients with Hepatitis A.,Positive,Low,2025-09-13T04:00:41
+S0432,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Cholera.,Neutral,High,2025-09-23T05:18:41
+S0433,Barpeta,Facebook,Awareness camp in Barpeta about preventing Diarrhea.,Negative,High,2025-09-05T02:14:41
+S0434,Dibrugarh,Twitter,Awareness camp in Dibrugarh about preventing Typhoid.,Negative,Medium,2025-09-15T08:08:41
+S0435,Jorhat,Whatsapp,Hospitals in Jorhat are seeing more patients with Typhoid.,Positive,High,2025-09-16T15:05:41
+S0436,Imphal West,Whatsapp,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,Medium,2025-09-15T07:10:41
+S0437,Kohima,Twitter,Awareness camp in Kohima about preventing Diarrhea.,Positive,Medium,2025-09-18T22:11:41
+S0438,Kohima,Forum,Awareness camp in Kohima about preventing Dysentery.,Positive,Low,2025-09-27T00:43:41
+S0439,Aizawl,Whatsapp,Awareness camp in Aizawl about preventing Dysentery.,Positive,Low,2025-09-20T14:11:41
+S0440,Cachar,Facebook,People in Cachar complaining about dirty water and cases of Diarrhea.,Neutral,High,2025-09-27T07:52:41
+S0441,Barpeta,Forum,Shortage of Electrolyte Powder reported in Barpeta pharmacies.,Neutral,Medium,2025-09-09T06:47:41
+S0442,Jorhat,Facebook,Hospitals in Jorhat are seeing more patients with Hepatitis A.,Positive,Medium,2025-09-20T16:59:41
+S0443,Shillong,Facebook,Awareness camp in Shillong about preventing Dysentery.,Negative,High,2025-09-17T01:42:41
+S0444,Imphal East,Facebook,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Neutral,Low,2025-09-05T05:55:41
+S0445,East Khasi Hills,Forum,People in East Khasi Hills complaining about dirty water and cases of Diarrhea.,Positive,Low,2025-09-08T17:19:41
+S0446,Jorhat,Whatsapp,Is the water safe in Jorhat? Many have symptoms like Stomach cramps.,Negative,High,2025-09-02T10:36:41
+S0447,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Cholera.,Neutral,Medium,2025-09-12T04:04:41
+S0448,Barpeta,Facebook,People in Barpeta complaining about dirty water and cases of Diarrhea.,Positive,High,2025-09-18T13:15:41
+S0449,Kohima,Whatsapp,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Positive,High,2025-09-22T00:39:41
+S0450,Barpeta,News,People in Barpeta complaining about dirty water and cases of Cholera.,Positive,High,2025-09-03T05:58:41
+S0451,East Khasi Hills,Facebook,Is the water safe in East Khasi Hills? Many have symptoms like Bloody diarrhea.,Positive,Medium,2025-09-16T17:12:41
+S0452,Aizawl,Twitter,Hospitals in Aizawl are seeing more patients with Diarrhea.,Neutral,High,2025-09-15T00:41:41
+S0453,Dibrugarh,Twitter,Awareness camp in Dibrugarh about preventing Cholera.,Neutral,Low,2025-09-15T19:09:41
+S0454,Imphal West,Twitter,People in Imphal West complaining about dirty water and cases of Typhoid.,Positive,High,2025-09-24T23:42:41
+S0455,Sonitpur,Whatsapp,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Neutral,High,2025-09-12T07:51:41
+S0456,Shillong,Facebook,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Negative,High,2025-09-25T04:00:41
+S0457,Imphal East,Facebook,Awareness camp in Imphal East about preventing Diarrhea.,Negative,Low,2025-09-03T16:13:41
+S0458,Cachar,Forum,Hospitals in Cachar are seeing more patients with Hepatitis A.,Neutral,Low,2025-09-27T03:22:41
+S0459,Kamrup,News,People in Kamrup complaining about dirty water and cases of Typhoid.,Negative,High,2025-09-25T20:22:41
+S0460,Jorhat,Twitter,Is the water safe in Jorhat? Many have symptoms like Bloody diarrhea.,Positive,Medium,2025-09-09T13:22:41
+S0461,Kohima,Whatsapp,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Positive,High,2025-08-27T22:31:41
+S0462,East Khasi Hills,Facebook,People in East Khasi Hills complaining about dirty water and cases of Typhoid.,Positive,Low,2025-08-30T06:26:41
+S0463,Jorhat,Whatsapp,Is the water safe in Jorhat? Many have symptoms like Muscle cramps.,Negative,Low,2025-09-24T19:49:41
+S0464,Sonitpur,Forum,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Negative,Low,2025-09-13T18:54:41
+S0465,Imphal East,Facebook,Shortage of Paracetamol reported in Imphal East pharmacies.,Positive,Low,2025-09-23T07:22:41
+S0466,Aizawl,Whatsapp,Is the water safe in Aizawl? Many have symptoms like Dehydration.,Positive,High,2025-08-29T06:29:41
+S0467,Mokokchung,Whatsapp,Is the water safe in Mokokchung? Many have symptoms like Bloody diarrhea.,Neutral,High,2025-09-09T01:31:41
+S0468,Aizawl,Twitter,Awareness camp in Aizawl about preventing Hepatitis A.,Positive,High,2025-09-02T02:26:41
+S0469,Aizawl,Facebook,Shortage of Paracetamol reported in Aizawl pharmacies.,Positive,Medium,2025-09-04T02:42:41
+S0470,Barpeta,Facebook,People in Barpeta complaining about dirty water and cases of Diarrhea.,Negative,High,2025-09-18T05:56:41
+S0471,Shillong,News,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Neutral,Low,2025-08-31T20:00:41
+S0472,East Khasi Hills,Twitter,Shortage of ORS reported in East Khasi Hills pharmacies.,Positive,Medium,2025-09-14T07:19:41
+S0473,Aizawl,Whatsapp,Is the water safe in Aizawl? Many have symptoms like Jaundice.,Neutral,High,2025-08-31T16:58:41
+S0474,Ri-Bhoi,Forum,Is the water safe in Ri-Bhoi? Many have symptoms like Dehydration.,Negative,Medium,2025-09-07T02:04:41
+S0475,West Khasi Hills,Twitter,Awareness camp in West Khasi Hills about preventing Diarrhea.,Neutral,High,2025-09-25T21:51:41
+S0476,Shillong,Twitter,Awareness camp in Shillong about preventing Dysentery.,Neutral,High,2025-09-21T14:15:41
+S0477,Imphal West,Forum,Awareness camp in Imphal West about preventing Dysentery.,Positive,Low,2025-09-07T21:32:41
+S0478,Imphal West,News,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,High,2025-08-27T19:49:41
+S0479,Dibrugarh,Twitter,Is the water safe in Dibrugarh? Many have symptoms like Vomiting.,Positive,Medium,2025-09-25T21:31:41
+S0480,Imphal East,Whatsapp,Hospitals in Imphal East are seeing more patients with Cholera.,Positive,Low,2025-09-17T02:36:41
+S0481,Mokokchung,Forum,Is the water safe in Mokokchung? Many have symptoms like Nausea.,Neutral,Low,2025-09-19T01:06:41
+S0482,Aizawl,Facebook,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Neutral,Medium,2025-09-07T02:29:41
+S0483,Barpeta,Forum,People in Barpeta complaining about dirty water and cases of Cholera.,Neutral,Low,2025-09-12T11:04:41
+S0484,Mokokchung,Twitter,Shortage of ORS reported in Mokokchung pharmacies.,Negative,Low,2025-08-31T11:37:41
+S0485,Cachar,News,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,High,2025-09-23T12:29:41
+S0486,Imphal West,News,Awareness camp in Imphal West about preventing Cholera.,Negative,High,2025-09-19T16:53:41
+S0487,Mokokchung,Twitter,People in Mokokchung complaining about dirty water and cases of Diarrhea.,Positive,Low,2025-09-16T01:41:41
+S0488,Aizawl,News,Is the water safe in Aizawl? Many have symptoms like Fever.,Neutral,Medium,2025-09-22T17:57:41
+S0489,Jorhat,Forum,People in Jorhat complaining about dirty water and cases of Cholera.,Negative,Medium,2025-09-14T02:53:41
+S0490,Cachar,News,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Positive,Medium,2025-09-19T23:50:41
+S0491,Kohima,Twitter,People in Kohima complaining about dirty water and cases of Dysentery.,Neutral,High,2025-09-02T13:02:41
+S0492,Sonitpur,Whatsapp,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Neutral,Medium,2025-09-20T06:56:41
+S0493,Barpeta,Whatsapp,Shortage of Probiotics reported in Barpeta pharmacies.,Positive,High,2025-09-05T17:52:41
+S0494,Imphal East,Twitter,Hospitals in Imphal East are seeing more patients with Dysentery.,Negative,Medium,2025-09-13T02:38:41
+S0495,West Khasi Hills,Facebook,People in West Khasi Hills complaining about dirty water and cases of Dysentery.,Neutral,High,2025-09-13T11:28:41
+S0496,Cachar,Forum,Is the water safe in Cachar? Many have symptoms like Fatigue.,Negative,High,2025-09-01T14:42:41
+S0497,Kohima,Facebook,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Neutral,Medium,2025-09-01T18:35:41
+S0498,Sonitpur,News,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Positive,Low,2025-09-22T12:31:41
+S0499,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Diarrhea showing Dehydration!,Negative,Low,2025-09-18T20:24:41
+S0500,Cachar,Facebook,Hospitals in Cachar are seeing more patients with Hepatitis A.,Negative,Low,2025-09-09T15:12:41
+S0501,Dibrugarh,News,People in Dibrugarh complaining about dirty water and cases of Typhoid.,Neutral,Medium,2025-09-25T21:10:41
+S0502,Kamrup,Twitter,People in Kamrup complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-09-11T16:06:41
+S0503,Cachar,Whatsapp,People in Cachar complaining about dirty water and cases of Cholera.,Negative,Medium,2025-09-23T07:46:41
+S0504,Shillong,Facebook,Shortage of Anti-diarrheal reported in Shillong pharmacies.,Negative,Medium,2025-09-12T08:11:41
+S0505,Barpeta,Forum,People in Barpeta complaining about dirty water and cases of Typhoid.,Negative,Medium,2025-09-05T06:21:41
+S0506,Ri-Bhoi,News,People in Ri-Bhoi complaining about dirty water and cases of Hepatitis A.,Negative,Medium,2025-09-07T07:11:41
+S0507,Kohima,Facebook,Hospitals in Kohima are seeing more patients with Diarrhea.,Positive,High,2025-08-28T12:39:41
+S0508,West Khasi Hills,Facebook,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Positive,High,2025-08-27T20:02:41
+S0509,Sonitpur,News,Is the water safe in Sonitpur? Many have symptoms like Dehydration.,Positive,Low,2025-09-23T16:17:41
+S0510,West Khasi Hills,Twitter,People in West Khasi Hills complaining about dirty water and cases of Diarrhea.,Negative,High,2025-09-25T16:52:41
+S0511,Kamrup,Facebook,🚨 Outbreak alert! Many people in Kamrup suffering from Diarrhea showing Dehydration!,Positive,Medium,2025-09-02T00:32:41
+S0512,Shillong,Forum,Hospitals in Shillong are seeing more patients with Diarrhea.,Neutral,Medium,2025-09-23T01:29:41
+S0513,Imphal East,News,Hospitals in Imphal East are seeing more patients with Cholera.,Positive,Medium,2025-09-06T22:01:41
+S0514,Ri-Bhoi,Facebook,Is the water safe in Ri-Bhoi? Many have symptoms like Dehydration.,Neutral,Low,2025-09-16T15:24:41
+S0515,East Khasi Hills,Whatsapp,Awareness camp in East Khasi Hills about preventing Cholera.,Negative,Medium,2025-09-19T20:03:41
+S0516,Imphal East,News,Hospitals in Imphal East are seeing more patients with Cholera.,Neutral,Medium,2025-09-10T22:23:41
+S0517,Imphal East,Forum,Hospitals in Imphal East are seeing more patients with Diarrhea.,Positive,Medium,2025-09-14T16:25:41
+S0518,Ri-Bhoi,Forum,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Neutral,High,2025-09-07T02:17:41
+S0519,Sonitpur,News,Shortage of Electrolyte Powder reported in Sonitpur pharmacies.,Negative,High,2025-09-22T11:33:41
+S0520,Kamrup,Facebook,Is the water safe in Kamrup? Many have symptoms like Fatigue.,Neutral,Medium,2025-08-29T09:53:41
+S0521,Aizawl,Twitter,Shortage of Probiotics reported in Aizawl pharmacies.,Neutral,Low,2025-08-30T17:05:41
+S0522,Sonitpur,Forum,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Negative,Low,2025-09-20T20:56:41
+S0523,Ri-Bhoi,News,Hospitals in Ri-Bhoi are seeing more patients with Diarrhea.,Neutral,Medium,2025-09-26T05:04:41
+S0524,East Khasi Hills,Whatsapp,Hospitals in East Khasi Hills are seeing more patients with Hepatitis A.,Negative,High,2025-09-15T05:20:41
+S0525,Dibrugarh,Facebook,Is the water safe in Dibrugarh? Many have symptoms like Bloody diarrhea.,Positive,Medium,2025-09-01T18:56:41
+S0526,Sonitpur,Twitter,People in Sonitpur complaining about dirty water and cases of Cholera.,Neutral,Low,2025-09-08T09:34:41
+S0527,Jorhat,Forum,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Positive,High,2025-09-13T07:45:41
+S0528,Shillong,Facebook,Hospitals in Shillong are seeing more patients with Typhoid.,Positive,Low,2025-09-08T18:14:41
+S0529,Cachar,Whatsapp,Shortage of Paracetamol reported in Cachar pharmacies.,Neutral,Medium,2025-09-07T01:15:41
+S0530,Kamrup,Forum,People in Kamrup complaining about dirty water and cases of Diarrhea.,Negative,Low,2025-09-26T23:37:41
+S0531,Imphal West,News,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,Low,2025-08-31T19:19:41
+S0532,Kamrup,News,Is the water safe in Kamrup? Many have symptoms like Jaundice.,Neutral,High,2025-09-20T04:56:41
+S0533,Mokokchung,News,People in Mokokchung complaining about dirty water and cases of Dysentery.,Neutral,High,2025-09-23T05:21:41
+S0534,Kohima,Whatsapp,Shortage of Anti-diarrheal reported in Kohima pharmacies.,Positive,Medium,2025-09-22T13:34:41
+S0535,Imphal West,Forum,People in Imphal West complaining about dirty water and cases of Diarrhea.,Positive,Medium,2025-08-31T00:00:41
+S0536,Aizawl,Whatsapp,Hospitals in Aizawl are seeing more patients with Cholera.,Positive,Low,2025-09-13T15:31:41
+S0537,Kohima,Forum,Is the water safe in Kohima? Many have symptoms like Stomach cramps.,Neutral,Medium,2025-09-16T02:22:41
+S0538,West Khasi Hills,Facebook,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Positive,Medium,2025-09-18T21:20:41
+S0539,Dibrugarh,Twitter,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Neutral,High,2025-09-01T19:50:41
+S0540,West Khasi Hills,Twitter,Shortage of Probiotics reported in West Khasi Hills pharmacies.,Positive,High,2025-09-17T04:59:41
+S0541,Aizawl,Forum,Is the water safe in Aizawl? Many have symptoms like Stomach cramps.,Neutral,Low,2025-08-31T17:02:41
+S0542,Mokokchung,Facebook,Awareness camp in Mokokchung about preventing Typhoid.,Negative,High,2025-09-24T14:22:41
+S0543,Kamrup,Facebook,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Positive,Medium,2025-09-25T07:23:41
+S0544,Barpeta,Twitter,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Neutral,Low,2025-08-29T01:49:41
+S0545,West Khasi Hills,News,People in West Khasi Hills complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-20T13:07:41
+S0546,Mokokchung,Facebook,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Neutral,Low,2025-09-25T07:51:41
+S0547,Cachar,Twitter,Is the water safe in Cachar? Many have symptoms like Dark urine.,Negative,High,2025-09-01T18:30:41
+S0548,Imphal East,Whatsapp,Is the water safe in Imphal East? Many have symptoms like Severe dehydration.,Positive,Medium,2025-09-09T02:44:41
+S0549,Imphal West,Facebook,Hospitals in Imphal West are seeing more patients with Typhoid.,Neutral,Medium,2025-09-02T07:41:41
+S0550,Kohima,Twitter,Awareness camp in Kohima about preventing Dysentery.,Positive,High,2025-09-22T12:50:41
+S0551,Aizawl,Twitter,Shortage of Electrolyte Powder reported in Aizawl pharmacies.,Negative,Low,2025-09-18T22:39:41
+S0552,West Khasi Hills,News,Awareness camp in West Khasi Hills about preventing Dysentery.,Neutral,Medium,2025-09-13T19:52:41
+S0553,West Khasi Hills,Twitter,Hospitals in West Khasi Hills are seeing more patients with Diarrhea.,Negative,Medium,2025-08-27T12:09:41
+S0554,Aizawl,Forum,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Negative,High,2025-09-24T03:57:41
+S0555,Cachar,Twitter,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,High,2025-09-22T09:06:41
+S0556,Barpeta,News,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Negative,High,2025-09-04T08:42:41
+S0557,Mokokchung,Facebook,Awareness camp in Mokokchung about preventing Typhoid.,Neutral,Low,2025-08-28T23:45:41
+S0558,Mokokchung,Whatsapp,People in Mokokchung complaining about dirty water and cases of Typhoid.,Positive,Low,2025-09-24T15:58:41
+S0559,Kamrup,Facebook,People in Kamrup complaining about dirty water and cases of Hepatitis A.,Positive,Low,2025-09-21T16:23:41
+S0560,Mokokchung,Twitter,Shortage of ORS reported in Mokokchung pharmacies.,Negative,Medium,2025-09-06T15:08:41
+S0561,East Khasi Hills,Whatsapp,Awareness camp in East Khasi Hills about preventing Hepatitis A.,Neutral,Low,2025-09-14T01:03:41
+S0562,Barpeta,News,Is the water safe in Barpeta? Many have symptoms like Nausea.,Negative,High,2025-08-27T15:20:41
+S0563,East Khasi Hills,Whatsapp,Is the water safe in East Khasi Hills? Many have symptoms like Fever.,Positive,High,2025-09-11T19:12:41
+S0564,Mokokchung,Forum,Awareness camp in Mokokchung about preventing Diarrhea.,Positive,High,2025-09-17T09:24:41
+S0565,Ri-Bhoi,Whatsapp,Is the water safe in Ri-Bhoi? Many have symptoms like Vomiting.,Negative,Medium,2025-09-02T21:42:41
+S0566,Dibrugarh,Whatsapp,Hospitals in Dibrugarh are seeing more patients with Cholera.,Positive,Medium,2025-09-24T23:12:41
+S0567,Ri-Bhoi,Whatsapp,Hospitals in Ri-Bhoi are seeing more patients with Typhoid.,Negative,Medium,2025-09-24T22:59:41
+S0568,Kamrup,Twitter,Awareness camp in Kamrup about preventing Cholera.,Positive,Medium,2025-09-02T04:16:41
+S0569,Shillong,Forum,Is the water safe in Shillong? Many have symptoms like Dark urine.,Negative,High,2025-09-15T09:33:41
+S0570,West Khasi Hills,Twitter,Awareness camp in West Khasi Hills about preventing Cholera.,Neutral,Low,2025-09-10T06:38:41
+S0571,Cachar,Whatsapp,Hospitals in Cachar are seeing more patients with Typhoid.,Positive,High,2025-09-19T20:51:41
+S0572,Cachar,News,Is the water safe in Cachar? Many have symptoms like Severe dehydration.,Negative,High,2025-09-04T04:34:41
+S0573,West Khasi Hills,Facebook,People in West Khasi Hills complaining about dirty water and cases of Cholera.,Negative,Low,2025-08-30T14:25:41
+S0574,West Khasi Hills,Forum,Awareness camp in West Khasi Hills about preventing Diarrhea.,Negative,High,2025-09-20T18:13:41
+S0575,West Khasi Hills,News,Hospitals in West Khasi Hills are seeing more patients with Diarrhea.,Positive,High,2025-08-31T07:47:41
+S0576,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Neutral,Medium,2025-09-03T20:41:41
+S0577,Cachar,Forum,People in Cachar complaining about dirty water and cases of Dysentery.,Neutral,Medium,2025-09-06T07:29:41
+S0578,Mokokchung,Facebook,Is the water safe in Mokokchung? Many have symptoms like Muscle cramps.,Neutral,High,2025-09-17T21:54:41
+S0579,Mokokchung,Facebook,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Positive,Medium,2025-09-02T17:04:41
+S0580,Kohima,Facebook,Shortage of Probiotics reported in Kohima pharmacies.,Negative,High,2025-09-12T02:27:41
+S0581,Barpeta,Forum,Shortage of Probiotics reported in Barpeta pharmacies.,Positive,Low,2025-09-14T09:36:41
+S0582,Kohima,News,People in Kohima complaining about dirty water and cases of Cholera.,Positive,High,2025-08-27T17:41:41
+S0583,Imphal West,Whatsapp,Hospitals in Imphal West are seeing more patients with Diarrhea.,Neutral,Low,2025-09-21T13:25:41
+S0584,Mokokchung,Forum,Awareness camp in Mokokchung about preventing Dysentery.,Positive,Low,2025-09-06T23:47:41
+S0585,Cachar,Twitter,Shortage of Anti-diarrheal reported in Cachar pharmacies.,Neutral,Medium,2025-09-17T17:10:41
+S0586,Aizawl,Twitter,Shortage of Electrolyte Powder reported in Aizawl pharmacies.,Positive,High,2025-09-04T13:46:41
+S0587,Barpeta,Forum,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Negative,Medium,2025-09-23T05:43:41
+S0588,Dibrugarh,News,Is the water safe in Dibrugarh? Many have symptoms like Severe dehydration.,Negative,Medium,2025-09-12T06:28:41
+S0589,East Khasi Hills,Twitter,Shortage of Anti-diarrheal reported in East Khasi Hills pharmacies.,Negative,Low,2025-09-18T08:31:41
+S0590,Ri-Bhoi,Whatsapp,Hospitals in Ri-Bhoi are seeing more patients with Typhoid.,Positive,Medium,2025-09-15T11:17:41
+S0591,Cachar,Twitter,Hospitals in Cachar are seeing more patients with Cholera.,Negative,High,2025-08-28T16:55:41
+S0592,Sonitpur,News,Awareness camp in Sonitpur about preventing Hepatitis A.,Negative,High,2025-09-14T11:53:41
+S0593,Cachar,Facebook,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,Medium,2025-08-31T09:20:41
+S0594,Cachar,News,Hospitals in Cachar are seeing more patients with Typhoid.,Negative,Medium,2025-09-16T13:26:41
+S0595,Sonitpur,Forum,Hospitals in Sonitpur are seeing more patients with Diarrhea.,Neutral,High,2025-09-15T16:48:41
+S0596,Dibrugarh,Forum,Rumors spreading on WhatsApp in Dibrugarh about unsafe drinking water.,Neutral,Medium,2025-09-26T05:07:41
+S0597,East Khasi Hills,Whatsapp,Shortage of Anti-diarrheal reported in East Khasi Hills pharmacies.,Negative,Low,2025-08-27T18:33:41
+S0598,Jorhat,Whatsapp,Awareness camp in Jorhat about preventing Dysentery.,Positive,Medium,2025-09-19T17:02:41
+S0599,Ri-Bhoi,Facebook,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Positive,High,2025-09-25T01:58:41
+S0600,Cachar,Whatsapp,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,Low,2025-09-16T17:19:41
+S0601,Imphal West,Forum,Hospitals in Imphal West are seeing more patients with Diarrhea.,Negative,Low,2025-08-29T15:44:41
+S0602,Jorhat,Whatsapp,Shortage of ORS reported in Jorhat pharmacies.,Neutral,Medium,2025-09-23T11:17:41
+S0603,East Khasi Hills,Facebook,People in East Khasi Hills complaining about dirty water and cases of Hepatitis A.,Negative,Low,2025-09-16T23:21:41
+S0604,Kohima,Twitter,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Neutral,Medium,2025-09-26T12:46:41
+S0605,Cachar,Facebook,People in Cachar complaining about dirty water and cases of Diarrhea.,Negative,Medium,2025-09-11T22:59:41
+S0606,Jorhat,Facebook,Shortage of ORS reported in Jorhat pharmacies.,Negative,High,2025-08-27T11:12:41
+S0607,East Khasi Hills,Whatsapp,Shortage of Anti-diarrheal reported in East Khasi Hills pharmacies.,Neutral,Low,2025-09-12T09:13:41
+S0608,Kohima,Facebook,People in Kohima complaining about dirty water and cases of Cholera.,Neutral,Medium,2025-09-01T18:46:41
+S0609,Shillong,News,Shortage of Antibiotics reported in Shillong pharmacies.,Positive,Low,2025-09-08T11:42:41
+S0610,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Fatigue!,Negative,Medium,2025-09-08T11:30:41
+S0611,Imphal East,News,Shortage of Anti-diarrheal reported in Imphal East pharmacies.,Neutral,Low,2025-09-06T03:02:41
+S0612,Mokokchung,Forum,Shortage of Anti-diarrheal reported in Mokokchung pharmacies.,Negative,Low,2025-08-27T17:46:41
+S0613,Imphal East,Whatsapp,People in Imphal East complaining about dirty water and cases of Dysentery.,Positive,High,2025-09-24T11:32:41
+S0614,Mokokchung,Forum,Rumors spreading on WhatsApp in Mokokchung about unsafe drinking water.,Negative,Low,2025-09-23T20:44:41
+S0615,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Cholera showing Watery diarrhea!,Negative,Low,2025-09-03T15:10:41
+S0616,Kamrup,Forum,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Neutral,Low,2025-09-26T07:45:41
+S0617,West Khasi Hills,Forum,Hospitals in West Khasi Hills are seeing more patients with Typhoid.,Neutral,Low,2025-09-08T10:19:41
+S0618,Ri-Bhoi,News,People in Ri-Bhoi complaining about dirty water and cases of Dysentery.,Positive,Medium,2025-09-20T02:21:41
+S0619,Sonitpur,Twitter,Shortage of Paracetamol reported in Sonitpur pharmacies.,Negative,Medium,2025-09-26T00:00:41
+S0620,Cachar,Facebook,Awareness camp in Cachar about preventing Cholera.,Negative,Medium,2025-09-09T09:52:41
+S0621,Dibrugarh,Forum,Awareness camp in Dibrugarh about preventing Dysentery.,Negative,High,2025-09-20T09:13:41
+S0622,Jorhat,Whatsapp,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Negative,High,2025-09-01T14:30:41
+S0623,Cachar,News,Is the water safe in Cachar? Many have symptoms like Abdominal pain.,Negative,Low,2025-09-14T09:29:41
+S0624,Imphal West,Facebook,Hospitals in Imphal West are seeing more patients with Diarrhea.,Neutral,Low,2025-09-22T15:00:41
+S0625,West Khasi Hills,Facebook,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,Low,2025-09-14T13:59:41
+S0626,Ri-Bhoi,News,People in Ri-Bhoi complaining about dirty water and cases of Typhoid.,Positive,Low,2025-08-28T03:08:41
+S0627,Barpeta,Forum,Awareness camp in Barpeta about preventing Diarrhea.,Neutral,High,2025-09-05T15:34:41
+S0628,Barpeta,Whatsapp,Hospitals in Barpeta are seeing more patients with Dysentery.,Neutral,Medium,2025-09-10T09:52:41
+S0629,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Dysentery.,Negative,Low,2025-09-26T08:03:41
+S0630,Imphal West,News,Awareness camp in Imphal West about preventing Dysentery.,Positive,Medium,2025-09-07T04:35:41
+S0631,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,High,2025-09-10T05:46:41
+S0632,West Khasi Hills,Forum,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,Medium,2025-09-18T15:30:41
+S0633,Cachar,News,Is the water safe in Cachar? Many have symptoms like Abdominal pain.,Negative,Medium,2025-09-13T17:28:41
+S0634,Sonitpur,Facebook,Awareness camp in Sonitpur about preventing Dysentery.,Positive,Medium,2025-08-31T15:43:41
+S0635,Ri-Bhoi,News,Hospitals in Ri-Bhoi are seeing more patients with Hepatitis A.,Neutral,Medium,2025-09-10T22:53:41
+S0636,Barpeta,Forum,Awareness camp in Barpeta about preventing Typhoid.,Neutral,Low,2025-09-10T20:44:41
+S0637,Cachar,Whatsapp,Is the water safe in Cachar? Many have symptoms like Vomiting.,Positive,Low,2025-09-18T11:58:41
+S0638,Ri-Bhoi,News,People in Ri-Bhoi complaining about dirty water and cases of Typhoid.,Positive,Low,2025-09-16T09:20:41
+S0639,Imphal East,Facebook,Awareness camp in Imphal East about preventing Hepatitis A.,Positive,Low,2025-09-16T06:55:41
+S0640,Kohima,Facebook,Awareness camp in Kohima about preventing Cholera.,Neutral,Medium,2025-09-02T17:16:41
+S0641,Kohima,Forum,People in Kohima complaining about dirty water and cases of Cholera.,Negative,Low,2025-09-05T04:44:41
+S0642,Aizawl,News,Awareness camp in Aizawl about preventing Hepatitis A.,Negative,Medium,2025-09-12T01:26:41
+S0643,Imphal East,Facebook,Awareness camp in Imphal East about preventing Cholera.,Neutral,High,2025-09-10T18:08:41
+S0644,Cachar,Whatsapp,Hospitals in Cachar are seeing more patients with Hepatitis A.,Neutral,Medium,2025-09-14T06:00:41
+S0645,Dibrugarh,News,Is the water safe in Dibrugarh? Many have symptoms like Watery diarrhea.,Negative,Medium,2025-09-08T01:44:41
+S0646,Ri-Bhoi,News,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Negative,High,2025-09-22T06:11:41
+S0647,Imphal West,Forum,Is the water safe in Imphal West? Many have symptoms like Weakness.,Negative,Medium,2025-09-13T14:10:41
+S0648,Mokokchung,Whatsapp,People in Mokokchung complaining about dirty water and cases of Cholera.,Negative,Medium,2025-08-27T16:02:41
+S0649,Mokokchung,Twitter,People in Mokokchung complaining about dirty water and cases of Diarrhea.,Positive,High,2025-09-03T18:22:41
+S0650,Imphal West,Whatsapp,Rumors spreading on WhatsApp in Imphal West about unsafe drinking water.,Negative,High,2025-09-09T22:43:41
+S0651,Ri-Bhoi,Forum,Shortage of Anti-diarrheal reported in Ri-Bhoi pharmacies.,Neutral,High,2025-09-10T04:13:41
+S0652,Kohima,Forum,People in Kohima complaining about dirty water and cases of Cholera.,Negative,High,2025-09-17T13:34:41
+S0653,Dibrugarh,Facebook,Hospitals in Dibrugarh are seeing more patients with Hepatitis A.,Positive,High,2025-09-12T16:28:41
+S0654,Imphal East,News,People in Imphal East complaining about dirty water and cases of Hepatitis A.,Positive,High,2025-09-22T04:16:41
+S0655,Kohima,Forum,Is the water safe in Kohima? Many have symptoms like Fever.,Negative,High,2025-09-19T02:19:41
+S0656,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Typhoid showing Fever!,Negative,High,2025-09-13T21:08:41
+S0657,East Khasi Hills,Whatsapp,Hospitals in East Khasi Hills are seeing more patients with Cholera.,Negative,Low,2025-09-02T02:06:41
+S0658,Barpeta,Forum,Hospitals in Barpeta are seeing more patients with Cholera.,Neutral,High,2025-09-22T23:05:41
+S0659,Aizawl,Forum,People in Aizawl complaining about dirty water and cases of Cholera.,Neutral,Low,2025-09-15T13:02:41
+S0660,Kamrup,Whatsapp,🚨 Outbreak alert! Many people in Kamrup suffering from Dysentery showing Bloody diarrhea!,Neutral,High,2025-09-01T20:37:41
+S0661,Barpeta,Whatsapp,Hospitals in Barpeta are seeing more patients with Hepatitis A.,Neutral,Medium,2025-09-16T06:25:41
+S0662,Aizawl,Twitter,Hospitals in Aizawl are seeing more patients with Cholera.,Negative,High,2025-09-12T23:47:41
+S0663,Aizawl,Whatsapp,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Positive,Low,2025-09-11T03:51:41
+S0664,Jorhat,Forum,Awareness camp in Jorhat about preventing Typhoid.,Positive,Low,2025-09-07T20:06:41
+S0665,Sonitpur,Facebook,Awareness camp in Sonitpur about preventing Hepatitis A.,Negative,Medium,2025-09-04T01:57:41
+S0666,Cachar,Twitter,People in Cachar complaining about dirty water and cases of Hepatitis A.,Neutral,Medium,2025-09-18T17:08:41
+S0667,Dibrugarh,Twitter,🚨 Outbreak alert! Many people in Dibrugarh suffering from Typhoid showing Abdominal pain!,Negative,Low,2025-09-07T12:15:41
+S0668,Ri-Bhoi,Twitter,Shortage of Paracetamol reported in Ri-Bhoi pharmacies.,Neutral,Medium,2025-09-02T19:22:41
+S0669,Kohima,News,Is the water safe in Kohima? Many have symptoms like Vomiting.,Positive,Low,2025-09-09T15:51:41
+S0670,Ri-Bhoi,Whatsapp,Is the water safe in Ri-Bhoi? Many have symptoms like Abdominal pain.,Negative,High,2025-09-05T14:15:41
+S0671,Sonitpur,Whatsapp,Is the water safe in Sonitpur? Many have symptoms like Watery diarrhea.,Negative,Low,2025-09-16T13:30:41
+S0672,Shillong,News,People in Shillong complaining about dirty water and cases of Dysentery.,Neutral,Medium,2025-09-16T13:16:41
+S0673,Imphal East,Whatsapp,People in Imphal East complaining about dirty water and cases of Diarrhea.,Neutral,High,2025-09-19T02:59:41
+S0674,Imphal West,News,Hospitals in Imphal West are seeing more patients with Typhoid.,Negative,High,2025-09-04T17:39:41
+S0675,East Khasi Hills,Forum,People in East Khasi Hills complaining about dirty water and cases of Diarrhea.,Neutral,Low,2025-09-05T16:03:41
+S0676,Kohima,Whatsapp,Is the water safe in Kohima? Many have symptoms like Dehydration.,Positive,Low,2025-09-14T04:26:41
+S0677,Kohima,Facebook,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Negative,Medium,2025-09-10T20:32:41
+S0678,Shillong,Facebook,Awareness camp in Shillong about preventing Typhoid.,Negative,Low,2025-09-26T20:53:41
+S0679,Jorhat,Facebook,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Positive,High,2025-08-31T01:21:41
+S0680,East Khasi Hills,Whatsapp,Is the water safe in East Khasi Hills? Many have symptoms like Fever.,Positive,High,2025-09-13T17:38:41
+S0681,Imphal West,News,People in Imphal West complaining about dirty water and cases of Hepatitis A.,Neutral,High,2025-09-03T00:26:41
+S0682,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Dysentery showing Bloody diarrhea!,Neutral,High,2025-09-06T06:01:41
+S0683,Shillong,Twitter,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Negative,Medium,2025-09-15T03:39:41
+S0684,East Khasi Hills,Twitter,People in East Khasi Hills complaining about dirty water and cases of Hepatitis A.,Neutral,Medium,2025-08-31T22:04:41
+S0685,Imphal East,Facebook,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Negative,High,2025-09-07T11:03:41
+S0686,Imphal West,Whatsapp,Awareness camp in Imphal West about preventing Typhoid.,Positive,High,2025-09-15T04:39:41
+S0687,Aizawl,Whatsapp,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Negative,Low,2025-09-04T14:34:41
+S0688,Imphal East,Twitter,Hospitals in Imphal East are seeing more patients with Diarrhea.,Neutral,Low,2025-09-06T21:03:41
+S0689,Shillong,Facebook,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Negative,Low,2025-09-22T22:55:41
+S0690,Jorhat,Twitter,Is the water safe in Jorhat? Many have symptoms like Nausea.,Neutral,Low,2025-09-18T23:30:41
+S0691,East Khasi Hills,News,Rumors spreading on WhatsApp in East Khasi Hills about unsafe drinking water.,Positive,High,2025-09-07T18:16:41
+S0692,Shillong,Facebook,People in Shillong complaining about dirty water and cases of Diarrhea.,Positive,Low,2025-09-17T07:36:41
+S0693,Cachar,Facebook,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Neutral,Medium,2025-08-28T01:54:41
+S0694,Sonitpur,Whatsapp,Rumors spreading on WhatsApp in Sonitpur about unsafe drinking water.,Neutral,Medium,2025-08-30T21:04:41
+S0695,Jorhat,Forum,Awareness camp in Jorhat about preventing Typhoid.,Neutral,Medium,2025-09-01T20:25:41
+S0696,Imphal East,Forum,Rumors spreading on WhatsApp in Imphal East about unsafe drinking water.,Negative,High,2025-09-01T05:25:41
+S0697,Barpeta,Twitter,People in Barpeta complaining about dirty water and cases of Cholera.,Negative,Low,2025-09-15T11:10:41
+S0698,Shillong,Whatsapp,Awareness camp in Shillong about preventing Typhoid.,Positive,Low,2025-09-09T06:39:41
+S0699,West Khasi Hills,News,People in West Khasi Hills complaining about dirty water and cases of Diarrhea.,Negative,Medium,2025-09-14T03:42:41
+S0700,Ri-Bhoi,News,Shortage of ORS reported in Ri-Bhoi pharmacies.,Negative,Low,2025-09-24T21:43:41
+S0701,Jorhat,News,Rumors spreading on WhatsApp in Jorhat about unsafe drinking water.,Positive,Medium,2025-08-28T06:58:41
+S0702,Barpeta,Whatsapp,Is the water safe in Barpeta? Many have symptoms like Severe dehydration.,Neutral,High,2025-08-30T16:05:41
+S0703,West Khasi Hills,Forum,Hospitals in West Khasi Hills are seeing more patients with Typhoid.,Positive,Low,2025-09-13T18:44:41
+S0704,West Khasi Hills,News,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Neutral,High,2025-09-25T03:19:41
+S0705,Dibrugarh,Facebook,🚨 Outbreak alert! Many people in Dibrugarh suffering from Cholera showing Vomiting!,Neutral,Medium,2025-09-10T03:57:41
+S0706,Imphal East,Whatsapp,People in Imphal East complaining about dirty water and cases of Hepatitis A.,Negative,Low,2025-08-28T02:35:41
+S0707,Sonitpur,Whatsapp,Awareness camp in Sonitpur about preventing Dysentery.,Negative,Medium,2025-09-18T04:46:41
+S0708,Aizawl,News,Is the water safe in Aizawl? Many have symptoms like Severe dehydration.,Neutral,Medium,2025-09-24T04:31:41
+S0709,Kamrup,Whatsapp,Shortage of Electrolyte Powder reported in Kamrup pharmacies.,Positive,High,2025-09-02T07:12:41
+S0710,Sonitpur,Forum,Is the water safe in Sonitpur? Many have symptoms like Abdominal pain.,Neutral,High,2025-09-24T13:29:41
+S0711,Aizawl,News,Shortage of ORS reported in Aizawl pharmacies.,Neutral,High,2025-09-05T06:14:41
+S0712,West Khasi Hills,News,Is the water safe in West Khasi Hills? Many have symptoms like Muscle cramps.,Positive,Low,2025-09-08T13:59:41
+S0713,Dibrugarh,Whatsapp,🚨 Outbreak alert! Many people in Dibrugarh suffering from Typhoid showing Abdominal pain!,Positive,Low,2025-09-21T11:03:41
+S0714,Cachar,Forum,Hospitals in Cachar are seeing more patients with Cholera.,Negative,Medium,2025-08-30T05:42:41
+S0715,Imphal East,Facebook,People in Imphal East complaining about dirty water and cases of Dysentery.,Positive,High,2025-09-07T15:30:41
+S0716,Shillong,Forum,Hospitals in Shillong are seeing more patients with Typhoid.,Negative,Medium,2025-09-13T02:57:41
+S0717,Sonitpur,Twitter,People in Sonitpur complaining about dirty water and cases of Typhoid.,Neutral,Medium,2025-09-01T22:41:41
+S0718,Dibrugarh,Forum,Hospitals in Dibrugarh are seeing more patients with Dysentery.,Neutral,High,2025-09-19T17:03:41
+S0719,Kohima,Facebook,Awareness camp in Kohima about preventing Dysentery.,Negative,Medium,2025-09-19T00:18:41
+S0720,Cachar,Facebook,Is the water safe in Cachar? Many have symptoms like Weakness.,Negative,Low,2025-09-03T23:04:41
+S0721,Kohima,Forum,Hospitals in Kohima are seeing more patients with Cholera.,Neutral,High,2025-09-15T06:41:41
+S0722,Kamrup,Facebook,Shortage of Anti-diarrheal reported in Kamrup pharmacies.,Neutral,Low,2025-08-28T11:11:41
+S0723,Cachar,Whatsapp,People in Cachar complaining about dirty water and cases of Diarrhea.,Negative,High,2025-09-04T10:36:41
+S0724,Sonitpur,Twitter,Shortage of Antibiotics reported in Sonitpur pharmacies.,Positive,Medium,2025-09-11T19:36:41
+S0725,West Khasi Hills,Twitter,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Negative,Low,2025-09-03T04:12:41
+S0726,Dibrugarh,Facebook,Awareness camp in Dibrugarh about preventing Dysentery.,Neutral,Low,2025-09-04T11:03:41
+S0727,Dibrugarh,Facebook,Awareness camp in Dibrugarh about preventing Diarrhea.,Negative,Medium,2025-09-14T23:54:41
+S0728,Barpeta,Whatsapp,People in Barpeta complaining about dirty water and cases of Dysentery.,Neutral,Low,2025-09-07T15:34:41
+S0729,Shillong,Whatsapp,People in Shillong complaining about dirty water and cases of Dysentery.,Negative,High,2025-09-20T22:19:41
+S0730,Barpeta,Whatsapp,Hospitals in Barpeta are seeing more patients with Typhoid.,Negative,Low,2025-09-03T02:32:41
+S0731,Mokokchung,Forum,Is the water safe in Mokokchung? Many have symptoms like Vomiting.,Positive,Medium,2025-09-23T09:48:41
+S0732,East Khasi Hills,Forum,Shortage of Antibiotics reported in East Khasi Hills pharmacies.,Positive,High,2025-08-27T21:51:41
+S0733,Cachar,Facebook,Shortage of ORS reported in Cachar pharmacies.,Negative,High,2025-09-06T20:37:41
+S0734,Dibrugarh,Forum,Awareness camp in Dibrugarh about preventing Dysentery.,Neutral,Medium,2025-09-16T08:11:41
+S0735,Sonitpur,Twitter,Is the water safe in Sonitpur? Many have symptoms like Bloody diarrhea.,Negative,Medium,2025-09-08T22:16:41
+S0736,Barpeta,News,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Positive,Low,2025-09-09T16:19:41
+S0737,Jorhat,News,Hospitals in Jorhat are seeing more patients with Cholera.,Neutral,Medium,2025-09-05T03:02:41
+S0738,Shillong,Twitter,Rumors spreading on WhatsApp in Shillong about unsafe drinking water.,Neutral,Low,2025-08-28T23:28:41
+S0739,Dibrugarh,Whatsapp,Hospitals in Dibrugarh are seeing more patients with Dysentery.,Positive,Low,2025-09-01T21:15:41
+S0740,Cachar,Whatsapp,People in Cachar complaining about dirty water and cases of Cholera.,Negative,High,2025-09-04T20:43:41
+S0741,Imphal West,Whatsapp,Hospitals in Imphal West are seeing more patients with Typhoid.,Neutral,Medium,2025-09-22T00:56:41
+S0742,Cachar,News,Is the water safe in Cachar? Many have symptoms like Dark urine.,Neutral,Low,2025-09-26T04:41:41
+S0743,East Khasi Hills,Twitter,People in East Khasi Hills complaining about dirty water and cases of Typhoid.,Positive,Low,2025-09-04T22:26:41
+S0744,Jorhat,Facebook,Shortage of Probiotics reported in Jorhat pharmacies.,Neutral,High,2025-08-28T08:50:41
+S0745,West Khasi Hills,News,Awareness camp in West Khasi Hills about preventing Hepatitis A.,Positive,Low,2025-09-14T15:26:41
+S0746,Barpeta,News,Hospitals in Barpeta are seeing more patients with Cholera.,Neutral,Medium,2025-09-20T14:51:41
+S0747,Ri-Bhoi,Forum,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Negative,High,2025-09-21T02:29:41
+S0748,Ri-Bhoi,Forum,Awareness camp in Ri-Bhoi about preventing Cholera.,Neutral,Medium,2025-09-05T05:35:41
+S0749,Kohima,Twitter,People in Kohima complaining about dirty water and cases of Dysentery.,Negative,High,2025-09-14T16:05:41
+S0750,Sonitpur,Whatsapp,Is the water safe in Sonitpur? Many have symptoms like Weakness.,Positive,Medium,2025-09-03T07:47:41
+S0751,Cachar,Twitter,Rumors spreading on WhatsApp in Cachar about unsafe drinking water.,Negative,Low,2025-09-17T14:59:41
+S0752,Kamrup,Twitter,Rumors spreading on WhatsApp in Kamrup about unsafe drinking water.,Negative,Medium,2025-09-27T05:47:41
+S0753,Ri-Bhoi,News,Awareness camp in Ri-Bhoi about preventing Dysentery.,Positive,Medium,2025-09-07T08:00:41
+S0754,Imphal East,Facebook,Hospitals in Imphal East are seeing more patients with Typhoid.,Neutral,Medium,2025-09-14T23:17:41
+S0755,West Khasi Hills,Facebook,Rumors spreading on WhatsApp in West Khasi Hills about unsafe drinking water.,Positive,Low,2025-09-09T16:20:41
+S0756,Kamrup,News,Awareness camp in Kamrup about preventing Hepatitis A.,Neutral,Medium,2025-09-03T17:24:41
+S0757,Imphal East,News,Shortage of Anti-diarrheal reported in Imphal East pharmacies.,Neutral,Low,2025-08-31T13:30:41
+S0758,Aizawl,Whatsapp,People in Aizawl complaining about dirty water and cases of Cholera.,Neutral,Low,2025-09-19T06:39:41
+S0759,Cachar,Twitter,Hospitals in Cachar are seeing more patients with Typhoid.,Positive,High,2025-09-23T00:28:41
+S0760,Mokokchung,News,Is the water safe in Mokokchung? Many have symptoms like Loose stools.,Positive,Low,2025-09-09T04:35:41
+S0761,Shillong,Forum,Awareness camp in Shillong about preventing Typhoid.,Positive,Low,2025-09-20T09:06:41
+S0762,Sonitpur,Forum,Hospitals in Sonitpur are seeing more patients with Cholera.,Negative,Medium,2025-09-20T06:41:41
+S0763,Imphal West,Facebook,Shortage of Antibiotics reported in Imphal West pharmacies.,Negative,High,2025-08-30T15:57:41
+S0764,West Khasi Hills,Facebook,Hospitals in West Khasi Hills are seeing more patients with Dysentery.,Positive,Low,2025-09-27T04:44:41
+S0765,Ri-Bhoi,Facebook,Rumors spreading on WhatsApp in Ri-Bhoi about unsafe drinking water.,Neutral,High,2025-09-22T21:20:41
+S0766,Kohima,Twitter,Awareness camp in Kohima about preventing Cholera.,Negative,Low,2025-09-26T08:26:41
+S0767,Shillong,Facebook,Shortage of Electrolyte Powder reported in Shillong pharmacies.,Neutral,Low,2025-08-29T01:39:41
+S0768,West Khasi Hills,News,Is the water safe in West Khasi Hills? Many have symptoms like Dehydration.,Positive,Low,2025-09-01T19:48:41
+S0769,Cachar,Whatsapp,Awareness camp in Cachar about preventing Typhoid.,Negative,Medium,2025-09-14T03:19:41
+S0770,West Khasi Hills,Forum,Awareness camp in West Khasi Hills about preventing Hepatitis A.,Negative,High,2025-09-03T20:55:41
+S0771,Kohima,Forum,Awareness camp in Kohima about preventing Dysentery.,Positive,High,2025-09-27T06:05:41
+S0772,Barpeta,Whatsapp,Awareness camp in Barpeta about preventing Dysentery.,Neutral,Low,2025-09-12T09:15:41
+S0773,West Khasi Hills,Whatsapp,Awareness camp in West Khasi Hills about preventing Typhoid.,Positive,High,2025-09-23T06:55:41
+S0774,Cachar,News,Shortage of ORS reported in Cachar pharmacies.,Neutral,Medium,2025-08-30T15:42:41
+S0775,West Khasi Hills,Forum,Is the water safe in West Khasi Hills? Many have symptoms like Headache.,Neutral,Low,2025-09-05T10:47:41
+S0776,Jorhat,Forum,Hospitals in Jorhat are seeing more patients with Diarrhea.,Neutral,Low,2025-09-09T18:06:41
+S0777,Shillong,Facebook,Awareness camp in Shillong about preventing Diarrhea.,Neutral,Low,2025-09-10T03:24:41
+S0778,Sonitpur,Twitter,Awareness camp in Sonitpur about preventing Hepatitis A.,Neutral,High,2025-09-10T19:22:41
+S0779,East Khasi Hills,Twitter,Rumors spreading on WhatsApp in East Khasi Hills about unsafe drinking water.,Negative,Medium,2025-08-30T05:07:41
+S0780,Jorhat,Facebook,Hospitals in Jorhat are seeing more patients with Hepatitis A.,Negative,Low,2025-09-13T07:38:41
+S0781,Kamrup,News,🚨 Outbreak alert! Many people in Kamrup suffering from Hepatitis A showing Jaundice!,Neutral,Low,2025-09-11T06:34:41
+S0782,Aizawl,Whatsapp,Rumors spreading on WhatsApp in Aizawl about unsafe drinking water.,Positive,Medium,2025-08-27T19:20:41
+S0783,Aizawl,News,Shortage of Anti-diarrheal reported in Aizawl pharmacies.,Positive,High,2025-09-23T15:43:41
+S0784,Barpeta,Facebook,Shortage of Probiotics reported in Barpeta pharmacies.,Neutral,High,2025-09-24T10:02:41
+S0785,Mokokchung,Twitter,Awareness camp in Mokokchung about preventing Typhoid.,Negative,Medium,2025-09-27T07:32:41
+S0786,Barpeta,Whatsapp,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Negative,High,2025-08-28T12:07:41
+S0787,Mokokchung,News,People in Mokokchung complaining about dirty water and cases of Typhoid.,Neutral,Low,2025-08-29T09:43:41
+S0788,Barpeta,Twitter,Rumors spreading on WhatsApp in Barpeta about unsafe drinking water.,Negative,Medium,2025-09-08T16:58:41
+S0789,Sonitpur,Whatsapp,Awareness camp in Sonitpur about preventing Diarrhea.,Neutral,Medium,2025-08-29T02:48:41
+S0790,Aizawl,News,Is the water safe in Aizawl? Many have symptoms like Fever.,Neutral,Medium,2025-09-13T15:24:41
+S0791,West Khasi Hills,Twitter,Awareness camp in West Khasi Hills about preventing Cholera.,Positive,Medium,2025-08-31T02:08:41
+S0792,Imphal West,News,Awareness camp in Imphal West about preventing Cholera.,Negative,Medium,2025-09-14T01:44:41
+S0793,Imphal West,Facebook,Is the water safe in Imphal West? Many have symptoms like Watery diarrhea.,Neutral,Low,2025-09-15T07:11:41
+S0794,Kamrup,Whatsapp,People in Kamrup complaining about dirty water and cases of Typhoid.,Negative,Low,2025-09-13T06:34:41
+S0795,Jorhat,Twitter,Hospitals in Jorhat are seeing more patients with Hepatitis A.,Negative,Medium,2025-09-16T14:06:41
+S0796,Kamrup,News,Awareness camp in Kamrup about preventing Diarrhea.,Positive,Low,2025-08-30T05:53:41
+S0797,West Khasi Hills,Forum,Shortage of ORS reported in West Khasi Hills pharmacies.,Positive,Medium,2025-09-13T00:11:41
+S0798,East Khasi Hills,Facebook,Shortage of Anti-diarrheal reported in East Khasi Hills pharmacies.,Negative,Medium,2025-09-13T00:43:41
+S0799,Kohima,Twitter,Rumors spreading on WhatsApp in Kohima about unsafe drinking water.,Neutral,High,2025-09-09T11:44:41
+S0800,Ri-Bhoi,Forum,Hospitals in Ri-Bhoi are seeing more patients with Diarrhea.,Negative,High,2025-09-04T21:41:41

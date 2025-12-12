@@ -1,0 +1,1201 @@
+pharmacyId,district,medicine,diagnosis,qtySold,price,pharmacyType,saleDate
+PH923,Dibrugarh,Probiotics,Dysentery,42,137.93,Private,2025-09-04T17:12:41
+PH178,Jorhat,Probiotics,Dysentery,27,155.74,Private,2025-09-07T02:29:41
+PH966,Imphal West,Antibiotics,Typhoid,26,455.16,Urban,2025-09-07T17:41:41
+PH619,Kohima,Anti-diarrheal,Diarrhea,13,302.93,Rural,2025-09-02T09:19:41
+PH290,Aizawl,ORS,Diarrhea,45,397.07,Urban,2025-09-26T23:06:41
+PH831,Dibrugarh,ORS,Diarrhea,90,189.58,Rural,2025-09-09T17:09:41
+PH889,West Khasi Hills,Probiotics,Dysentery,20,325.05,Govt,2025-09-10T22:24:41
+PH519,Kohima,Probiotics,Dysentery,28,426.9,Private,2025-09-04T10:03:41
+PH683,Sonitpur,Antibiotics,Typhoid,18,395.54,Private,2025-09-17T01:51:41
+PH459,West Khasi Hills,Paracetamol,Fever,11,34.46,Private,2025-08-28T15:07:41
+PH239,Ri-Bhoi,ORS,Diarrhea,35,17.69,Urban,2025-09-26T10:25:41
+PH708,Imphal West,Electrolyte Powder,Cholera,37,408.15,Private,2025-09-10T12:56:41
+PH196,Mokokchung,Electrolyte Powder,Cholera,11,133.43,Private,2025-09-16T12:06:41
+PH797,Cachar,Antibiotics,Typhoid,35,53.47,Urban,2025-09-21T14:14:41
+PH168,Kohima,ORS,Diarrhea,34,95.48,Private,2025-09-08T04:55:41
+PH108,Barpeta,Electrolyte Powder,Cholera,19,169.06,Private,2025-09-04T21:37:41
+PH606,Barpeta,Antibiotics,Typhoid,2,289.23,Govt,2025-09-11T03:35:41
+PH994,Dibrugarh,Probiotics,Dysentery,31,210.23,Private,2025-09-12T12:11:41
+PH274,Shillong,Paracetamol,Fever,46,345.79,Urban,2025-09-19T12:06:41
+PH427,Aizawl,Electrolyte Powder,Cholera,35,496.14,Govt,2025-08-29T03:01:41
+PH833,Mokokchung,Electrolyte Powder,Cholera,40,477.8,Private,2025-09-24T19:51:41
+PH266,Ri-Bhoi,Electrolyte Powder,Cholera,6,252.7,Private,2025-09-05T21:40:41
+PH364,Imphal East,Electrolyte Powder,Cholera,2,49.49,Rural,2025-08-29T16:36:41
+PH711,Mokokchung,ORS,Diarrhea,34,78.8,Private,2025-09-23T23:33:41
+PH259,Jorhat,ORS,Diarrhea,11,151.87,Govt,2025-09-27T06:29:41
+PH931,Jorhat,Antibiotics,Typhoid,36,307.93,Private,2025-09-19T10:06:41
+PH369,Dibrugarh,Antibiotics,Typhoid,29,71.31,Govt,2025-09-12T02:58:41
+PH525,Aizawl,Antibiotics,Typhoid,24,192.36,Rural,2025-08-28T10:07:41
+PH327,Barpeta,ORS,Diarrhea,21,205.2,Rural,2025-09-09T09:42:41
+PH234,Aizawl,Paracetamol,Fever,39,40.04,Urban,2025-09-02T03:16:41
+PH351,Cachar,Anti-diarrheal,Diarrhea,29,383.62,Private,2025-09-08T09:04:41
+PH630,Kamrup,ORS,Diarrhea,18,40.95,Rural,2025-09-17T14:34:41
+PH488,Cachar,Anti-diarrheal,Diarrhea,16,167.63,Private,2025-09-10T10:04:41
+PH954,Imphal West,ORS,Diarrhea,47,280.9,Rural,2025-09-02T22:43:41
+PH962,Kohima,ORS,Diarrhea,19,30.74,Urban,2025-09-13T13:24:41
+PH869,Ri-Bhoi,Anti-diarrheal,Diarrhea,41,90.2,Govt,2025-09-16T01:36:41
+PH683,Ri-Bhoi,Antibiotics,Typhoid,41,275.39,Govt,2025-08-31T09:11:41
+PH369,Imphal West,Anti-diarrheal,Diarrhea,45,211.27,Govt,2025-09-21T17:33:41
+PH831,Aizawl,Electrolyte Powder,Cholera,48,106.02,Rural,2025-09-16T23:34:41
+PH443,West Khasi Hills,Antibiotics,Typhoid,49,256.45,Private,2025-09-15T15:59:41
+PH771,Imphal East,Anti-diarrheal,Diarrhea,24,80.1,Urban,2025-09-11T03:58:41
+PH858,Ri-Bhoi,Anti-diarrheal,Diarrhea,30,392.96,Private,2025-09-20T19:59:41
+PH947,Ri-Bhoi,Electrolyte Powder,Cholera,41,257.35,Govt,2025-09-15T09:03:41
+PH655,Aizawl,ORS,Diarrhea,21,470.6,Govt,2025-09-26T15:45:41
+PH895,Imphal West,Anti-diarrheal,Diarrhea,49,258.82,Urban,2025-09-24T12:23:41
+PH274,Imphal East,Probiotics,Dysentery,25,455.43,Rural,2025-09-09T15:54:41
+PH982,Shillong,Anti-diarrheal,Diarrhea,36,72.95,Private,2025-09-17T11:35:41
+PH533,Sonitpur,Paracetamol,Fever,43,333.49,Rural,2025-09-13T03:23:41
+PH153,Dibrugarh,Antibiotics,Typhoid,21,313.56,Rural,2025-09-18T18:54:41
+PH343,West Khasi Hills,Probiotics,Dysentery,1,254.25,Govt,2025-09-22T19:50:41
+PH715,Imphal East,Electrolyte Powder,Cholera,23,315.44,Govt,2025-09-21T23:19:41
+PH360,East Khasi Hills,ORS,Diarrhea,11,499.09,Rural,2025-09-14T09:37:41
+PH855,Dibrugarh,Antibiotics,Typhoid,67,126.55,Rural,2025-09-08T23:53:41
+PH452,Dibrugarh,Anti-diarrheal,Diarrhea,29,242.59,Rural,2025-09-08T10:50:41
+PH435,Kohima,Antibiotics,Typhoid,20,107.72,Rural,2025-08-31T22:29:41
+PH643,Ri-Bhoi,ORS,Diarrhea,30,340.54,Urban,2025-09-05T20:48:41
+PH477,Sonitpur,Anti-diarrheal,Diarrhea,33,473.11,Rural,2025-08-29T05:59:41
+PH338,West Khasi Hills,ORS,Diarrhea,42,442.52,Rural,2025-09-15T13:13:41
+PH329,Dibrugarh,Antibiotics,Typhoid,42,304.3,Urban,2025-09-09T02:58:41
+PH971,Barpeta,ORS,Diarrhea,23,449.1,Urban,2025-09-23T02:59:41
+PH609,Imphal West,Electrolyte Powder,Cholera,5,259.2,Rural,2025-09-05T05:14:41
+PH498,Imphal East,Anti-diarrheal,Diarrhea,11,96.36,Private,2025-08-29T15:18:41
+PH574,Sonitpur,Anti-diarrheal,Diarrhea,9,334.16,Govt,2025-09-04T14:40:41
+PH489,Jorhat,Electrolyte Powder,Cholera,13,122.1,Urban,2025-09-22T11:00:41
+PH575,Barpeta,ORS,Diarrhea,22,495.24,Govt,2025-09-15T06:50:41
+PH574,Cachar,Anti-diarrheal,Diarrhea,13,403.71,Govt,2025-09-12T05:49:41
+PH508,Cachar,ORS,Diarrhea,18,326.05,Urban,2025-09-21T21:18:41
+PH475,Mokokchung,Paracetamol,Fever,2,297.32,Urban,2025-09-04T18:15:41
+PH377,Cachar,Probiotics,Dysentery,22,367.33,Private,2025-09-20T21:44:41
+PH920,Kamrup,Probiotics,Dysentery,37,274.8,Govt,2025-09-20T07:47:41
+PH362,Imphal East,Electrolyte Powder,Cholera,43,88.63,Govt,2025-09-07T15:06:41
+PH784,Ri-Bhoi,Anti-diarrheal,Diarrhea,49,117.47,Urban,2025-09-25T06:24:41
+PH870,Ri-Bhoi,Electrolyte Powder,Cholera,20,281.79,Govt,2025-09-23T15:02:41
+PH291,Shillong,Probiotics,Dysentery,20,254.91,Govt,2025-09-23T01:55:41
+PH112,Mokokchung,Paracetamol,Fever,2,212.96,Govt,2025-09-18T08:53:41
+PH976,Imphal East,ORS,Diarrhea,22,388.81,Urban,2025-09-27T10:00:41
+PH214,Barpeta,Electrolyte Powder,Cholera,11,414.77,Urban,2025-09-25T21:09:41
+PH746,East Khasi Hills,Probiotics,Dysentery,4,213.11,Govt,2025-09-22T14:32:41
+PH673,Ri-Bhoi,Probiotics,Dysentery,2,415.68,Private,2025-09-19T10:52:41
+PH590,Shillong,Anti-diarrheal,Diarrhea,40,344.06,Rural,2025-09-11T13:05:41
+PH924,Aizawl,Electrolyte Powder,Cholera,7,75.94,Govt,2025-09-20T13:19:41
+PH912,Sonitpur,Antibiotics,Typhoid,8,277.65,Private,2025-09-07T08:00:41
+PH344,Dibrugarh,ORS,Diarrhea,41,400.03,Govt,2025-09-14T19:19:41
+PH491,West Khasi Hills,Paracetamol,Fever,43,309.92,Govt,2025-09-17T04:52:41
+PH901,Imphal West,Probiotics,Dysentery,11,29.87,Rural,2025-09-24T11:44:41
+PH881,West Khasi Hills,Paracetamol,Fever,6,247.29,Private,2025-09-03T13:13:41
+PH513,Dibrugarh,Probiotics,Dysentery,102,29.02,Govt,2025-09-13T20:02:41
+PH359,Barpeta,Probiotics,Dysentery,27,31.59,Rural,2025-08-29T02:27:41
+PH751,Cachar,ORS,Diarrhea,31,391.93,Govt,2025-09-21T15:58:41
+PH842,West Khasi Hills,Anti-diarrheal,Diarrhea,2,108.43,Rural,2025-09-25T07:04:41
+PH988,Kamrup,Paracetamol,Fever,14,55.26,Rural,2025-08-30T16:25:41
+PH265,Dibrugarh,Anti-diarrheal,Diarrhea,105,130.29,Urban,2025-09-01T21:48:41
+PH732,Dibrugarh,Paracetamol,Fever,63,493.5,Rural,2025-09-25T00:28:41
+PH869,Imphal East,Anti-diarrheal,Diarrhea,45,81.42,Urban,2025-09-18T18:13:41
+PH533,Shillong,Anti-diarrheal,Diarrhea,32,149.02,Private,2025-09-17T05:45:41
+PH905,Imphal East,Probiotics,Dysentery,28,285.49,Urban,2025-09-02T03:06:41
+PH216,Barpeta,Electrolyte Powder,Cholera,49,115.9,Urban,2025-09-08T13:01:41
+PH987,Kohima,Paracetamol,Fever,35,454.42,Urban,2025-09-03T20:39:41
+PH165,Imphal West,Anti-diarrheal,Diarrhea,15,259.18,Govt,2025-09-15T13:24:41
+PH788,Aizawl,Electrolyte Powder,Cholera,46,233.16,Rural,2025-09-12T18:43:41
+PH825,Kohima,ORS,Diarrhea,30,275.63,Urban,2025-09-26T01:25:41
+PH700,Barpeta,ORS,Diarrhea,38,218.18,Private,2025-09-01T06:58:41
+PH863,Kamrup,Anti-diarrheal,Diarrhea,44,462.88,Urban,2025-09-02T10:52:41
+PH244,Sonitpur,Probiotics,Dysentery,27,173.48,Rural,2025-09-21T04:12:41
+PH751,Mokokchung,Electrolyte Powder,Cholera,38,89.88,Rural,2025-09-14T10:16:41
+PH542,Kamrup,Antibiotics,Typhoid,33,67.85,Private,2025-09-13T23:32:41
+PH239,Mokokchung,Anti-diarrheal,Diarrhea,9,129.92,Rural,2025-09-16T07:55:41
+PH769,Dibrugarh,Antibiotics,Typhoid,45,289.49,Private,2025-09-01T10:45:41
+PH641,Mokokchung,Electrolyte Powder,Cholera,25,331.32,Govt,2025-08-31T03:52:41
+PH937,Dibrugarh,Paracetamol,Fever,18,216.06,Urban,2025-09-20T05:00:41
+PH674,Aizawl,Anti-diarrheal,Diarrhea,8,481.79,Govt,2025-09-12T09:15:41
+PH670,Imphal West,Paracetamol,Fever,44,334.86,Govt,2025-09-20T19:33:41
+PH923,West Khasi Hills,Electrolyte Powder,Cholera,47,414.03,Private,2025-09-27T08:06:41
+PH118,Imphal West,Anti-diarrheal,Diarrhea,29,451.3,Govt,2025-09-09T16:11:41
+PH970,Kohima,Probiotics,Dysentery,34,76.36,Private,2025-09-22T12:50:41
+PH733,Kamrup,Anti-diarrheal,Diarrhea,73,484.7,Private,2025-09-08T00:53:41
+PH339,Shillong,Electrolyte Powder,Cholera,36,386.34,Rural,2025-09-06T14:34:41
+PH814,Shillong,Probiotics,Dysentery,12,313.95,Rural,2025-09-16T07:37:41
+PH112,Barpeta,Paracetamol,Fever,14,28.29,Private,2025-08-29T00:36:41
+PH441,Jorhat,Anti-diarrheal,Diarrhea,6,129.17,Urban,2025-09-06T02:28:41
+PH298,Ri-Bhoi,ORS,Diarrhea,48,353.58,Rural,2025-09-14T12:43:41
+PH642,Barpeta,Probiotics,Dysentery,50,89.88,Private,2025-09-05T00:27:41
+PH646,Shillong,Electrolyte Powder,Cholera,2,253.93,Urban,2025-09-22T08:21:41
+PH678,Jorhat,Electrolyte Powder,Cholera,18,73.18,Rural,2025-09-27T02:30:41
+PH291,Kohima,Probiotics,Dysentery,42,344.06,Govt,2025-08-29T22:10:41
+PH372,Jorhat,Anti-diarrheal,Diarrhea,22,456.27,Govt,2025-09-24T17:02:41
+PH159,Barpeta,Electrolyte Powder,Cholera,30,347.35,Private,2025-08-31T00:18:41
+PH557,West Khasi Hills,Probiotics,Dysentery,39,160.62,Rural,2025-09-02T11:21:41
+PH459,Dibrugarh,ORS,Diarrhea,23,313.3,Rural,2025-08-28T16:24:41
+PH456,Dibrugarh,Paracetamol,Fever,104,253.76,Rural,2025-09-12T10:15:41
+PH879,Shillong,Probiotics,Dysentery,30,310.18,Urban,2025-09-09T16:18:41
+PH482,Kohima,Antibiotics,Typhoid,12,355.22,Govt,2025-09-10T03:44:41
+PH779,Sonitpur,ORS,Diarrhea,14,409.51,Govt,2025-09-23T20:59:41
+PH729,Shillong,Antibiotics,Typhoid,42,80.66,Urban,2025-09-15T12:01:41
+PH462,West Khasi Hills,Anti-diarrheal,Diarrhea,15,10.9,Private,2025-08-31T10:09:41
+PH540,Ri-Bhoi,Paracetamol,Fever,46,408.94,Urban,2025-09-26T05:50:41
+PH170,Jorhat,Anti-diarrheal,Diarrhea,46,83.57,Rural,2025-09-19T15:41:41
+PH790,Imphal East,Paracetamol,Fever,6,469.93,Govt,2025-09-22T07:32:41
+PH778,Sonitpur,Paracetamol,Fever,21,382.05,Urban,2025-09-08T07:35:41
+PH581,Kamrup,Anti-diarrheal,Diarrhea,24,372.21,Rural,2025-09-11T01:51:41
+PH718,Ri-Bhoi,ORS,Diarrhea,8,348.22,Urban,2025-09-17T10:11:41
+PH392,Kohima,ORS,Diarrhea,21,124.4,Govt,2025-09-22T15:47:41
+PH137,West Khasi Hills,Electrolyte Powder,Cholera,26,195.76,Govt,2025-09-26T12:18:41
+PH488,Kamrup,Electrolyte Powder,Cholera,38,124.19,Urban,2025-09-05T23:26:41
+PH263,Mokokchung,Probiotics,Dysentery,16,11.0,Govt,2025-09-07T17:25:41
+PH946,West Khasi Hills,Anti-diarrheal,Diarrhea,41,39.69,Urban,2025-09-12T08:34:41
+PH881,Jorhat,Electrolyte Powder,Cholera,48,331.75,Rural,2025-09-05T03:40:41
+PH292,Jorhat,Probiotics,Dysentery,16,24.4,Govt,2025-09-12T12:13:41
+PH920,Sonitpur,Antibiotics,Typhoid,32,44.55,Govt,2025-09-20T04:33:41
+PH904,Shillong,Antibiotics,Typhoid,21,406.13,Rural,2025-09-23T22:28:41
+PH266,Shillong,Probiotics,Dysentery,46,464.93,Govt,2025-09-26T18:21:41
+PH407,Ri-Bhoi,Probiotics,Dysentery,33,93.93,Rural,2025-09-11T16:36:41
+PH963,West Khasi Hills,Electrolyte Powder,Cholera,33,170.89,Urban,2025-09-03T00:04:41
+PH689,Imphal West,Paracetamol,Fever,27,167.97,Urban,2025-09-21T03:25:41
+PH606,Jorhat,Electrolyte Powder,Cholera,29,323.21,Rural,2025-09-12T11:40:41
+PH744,Cachar,ORS,Diarrhea,37,326.41,Private,2025-09-04T01:06:41
+PH787,Aizawl,Anti-diarrheal,Diarrhea,25,175.04,Govt,2025-09-23T05:36:41
+PH300,Kohima,Antibiotics,Typhoid,48,254.2,Private,2025-09-20T16:03:41
+PH518,Dibrugarh,ORS,Diarrhea,14,490.26,Urban,2025-08-29T21:16:41
+PH665,Cachar,Paracetamol,Fever,18,156.68,Urban,2025-09-16T07:13:41
+PH610,Kamrup,Electrolyte Powder,Cholera,3,116.25,Urban,2025-09-12T11:05:41
+PH976,Imphal West,Electrolyte Powder,Cholera,22,433.55,Urban,2025-08-29T20:21:41
+PH217,Ri-Bhoi,ORS,Diarrhea,45,70.88,Private,2025-09-03T18:26:41
+PH424,West Khasi Hills,Paracetamol,Fever,26,408.88,Rural,2025-09-14T11:27:41
+PH163,Shillong,Anti-diarrheal,Diarrhea,2,329.57,Urban,2025-09-03T09:02:41
+PH286,Jorhat,Electrolyte Powder,Cholera,30,284.1,Govt,2025-09-13T12:24:41
+PH738,Shillong,ORS,Diarrhea,38,310.06,Private,2025-08-31T08:48:41
+PH911,West Khasi Hills,Probiotics,Dysentery,43,311.83,Private,2025-09-08T11:28:41
+PH547,Aizawl,Antibiotics,Typhoid,18,225.42,Urban,2025-09-15T19:13:41
+PH159,Cachar,ORS,Diarrhea,32,125.19,Govt,2025-09-27T08:41:41
+PH624,Jorhat,Anti-diarrheal,Diarrhea,3,452.17,Rural,2025-09-09T19:15:41
+PH875,Aizawl,Electrolyte Powder,Cholera,31,218.03,Private,2025-09-07T09:40:41
+PH766,Kamrup,Electrolyte Powder,Cholera,4,123.9,Rural,2025-09-12T05:42:41
+PH625,Imphal East,ORS,Diarrhea,7,354.45,Govt,2025-09-16T03:24:41
+PH756,Aizawl,Antibiotics,Typhoid,1,58.22,Private,2025-09-12T14:07:41
+PH331,Barpeta,Antibiotics,Typhoid,14,282.47,Rural,2025-09-15T03:49:41
+PH499,Barpeta,Antibiotics,Typhoid,49,104.01,Urban,2025-09-04T10:32:41
+PH412,Barpeta,Probiotics,Dysentery,50,347.28,Rural,2025-08-28T22:33:41
+PH922,East Khasi Hills,Antibiotics,Typhoid,49,351.43,Govt,2025-09-18T11:03:41
+PH818,Jorhat,ORS,Diarrhea,36,275.12,Private,2025-09-02T01:41:41
+PH455,Barpeta,Anti-diarrheal,Diarrhea,9,325.6,Urban,2025-09-16T02:32:41
+PH755,Dibrugarh,Anti-diarrheal,Diarrhea,48,186.32,Urban,2025-09-01T19:36:41
+PH254,Jorhat,ORS,Diarrhea,20,138.97,Urban,2025-09-20T05:22:41
+PH666,Shillong,Anti-diarrheal,Diarrhea,35,362.36,Private,2025-09-10T23:36:41
+PH409,Sonitpur,Anti-diarrheal,Diarrhea,26,455.97,Govt,2025-09-15T17:10:41
+PH530,Dibrugarh,Antibiotics,Typhoid,23,270.45,Rural,2025-08-29T04:26:41
+PH840,Kamrup,Anti-diarrheal,Diarrhea,20,78.22,Urban,2025-09-22T14:52:41
+PH730,Cachar,Paracetamol,Fever,35,64.24,Urban,2025-09-16T13:26:41
+PH583,Mokokchung,Anti-diarrheal,Diarrhea,12,300.22,Rural,2025-09-14T03:51:41
+PH641,West Khasi Hills,Electrolyte Powder,Cholera,50,359.23,Private,2025-09-09T15:29:41
+PH304,Mokokchung,Anti-diarrheal,Diarrhea,15,319.97,Govt,2025-09-13T15:26:41
+PH496,Kamrup,Paracetamol,Fever,2,405.95,Private,2025-09-24T13:08:41
+PH501,Sonitpur,ORS,Diarrhea,22,437.09,Urban,2025-09-21T12:40:41
+PH760,Ri-Bhoi,Antibiotics,Typhoid,32,145.44,Govt,2025-08-28T00:32:41
+PH453,Mokokchung,Anti-diarrheal,Diarrhea,14,313.47,Private,2025-09-17T05:43:41
+PH180,Imphal West,Antibiotics,Typhoid,38,430.79,Urban,2025-09-17T19:20:41
+PH280,Imphal West,ORS,Diarrhea,12,235.23,Rural,2025-09-22T12:49:41
+PH829,Cachar,Electrolyte Powder,Cholera,27,178.23,Govt,2025-09-22T07:06:41
+PH451,Dibrugarh,Anti-diarrheal,Diarrhea,12,377.62,Urban,2025-09-15T01:01:41
+PH366,West Khasi Hills,Paracetamol,Fever,26,400.58,Urban,2025-08-31T20:51:41
+PH606,Mokokchung,Antibiotics,Typhoid,2,369.77,Govt,2025-09-06T06:40:41
+PH592,Imphal West,Antibiotics,Typhoid,47,382.26,Urban,2025-09-09T12:12:41
+PH592,Imphal West,Anti-diarrheal,Diarrhea,26,450.79,Rural,2025-09-10T08:54:41
+PH489,Kohima,Anti-diarrheal,Diarrhea,28,44.62,Private,2025-09-24T22:17:41
+PH562,Kamrup,Electrolyte Powder,Cholera,26,246.15,Private,2025-08-28T21:55:41
+PH855,Aizawl,ORS,Diarrhea,39,168.65,Govt,2025-09-15T00:27:41
+PH433,Aizawl,Probiotics,Dysentery,25,107.48,Urban,2025-08-29T18:43:41
+PH101,West Khasi Hills,ORS,Diarrhea,4,163.83,Govt,2025-09-14T04:08:41
+PH217,East Khasi Hills,Anti-diarrheal,Diarrhea,19,376.27,Govt,2025-09-01T04:18:41
+PH197,Cachar,ORS,Diarrhea,23,75.19,Rural,2025-08-28T07:43:41
+PH448,Kamrup,Anti-diarrheal,Diarrhea,36,347.39,Private,2025-09-09T08:09:41
+PH197,Mokokchung,Electrolyte Powder,Cholera,33,46.79,Govt,2025-09-12T22:55:41
+PH245,Ri-Bhoi,Probiotics,Dysentery,33,167.85,Private,2025-09-06T03:08:41
+PH957,Dibrugarh,Antibiotics,Typhoid,23,322.76,Private,2025-09-06T22:30:41
+PH705,Aizawl,Probiotics,Dysentery,44,218.96,Rural,2025-09-12T16:36:41
+PH564,Jorhat,Probiotics,Dysentery,28,290.2,Govt,2025-09-15T14:00:41
+PH494,West Khasi Hills,ORS,Diarrhea,28,12.77,Govt,2025-09-21T01:04:41
+PH953,Kamrup,Electrolyte Powder,Cholera,76,356.85,Private,2025-09-12T11:40:41
+PH554,Jorhat,Paracetamol,Fever,44,437.48,Private,2025-09-27T04:02:41
+PH611,Jorhat,ORS,Diarrhea,13,213.75,Govt,2025-09-12T15:45:41
+PH936,West Khasi Hills,ORS,Diarrhea,49,80.7,Govt,2025-09-24T16:23:41
+PH303,Cachar,Antibiotics,Typhoid,50,397.61,Urban,2025-09-15T22:52:41
+PH728,Cachar,Antibiotics,Typhoid,47,492.0,Urban,2025-09-27T05:35:41
+PH240,Cachar,Antibiotics,Typhoid,23,167.16,Govt,2025-09-27T03:46:41
+PH113,Dibrugarh,ORS,Diarrhea,31,497.29,Private,2025-09-07T17:36:41
+PH730,Dibrugarh,Electrolyte Powder,Cholera,48,257.34,Govt,2025-09-21T10:07:41
+PH177,Sonitpur,Probiotics,Dysentery,23,488.5,Rural,2025-09-01T10:28:41
+PH734,Mokokchung,Probiotics,Dysentery,27,88.45,Private,2025-09-01T19:22:41
+PH130,Imphal West,Anti-diarrheal,Diarrhea,40,319.47,Rural,2025-09-16T13:58:41
+PH162,Cachar,Anti-diarrheal,Diarrhea,48,373.35,Urban,2025-09-18T00:49:41
+PH991,Ri-Bhoi,Antibiotics,Typhoid,7,116.8,Govt,2025-09-21T03:17:41
+PH616,Dibrugarh,Anti-diarrheal,Diarrhea,23,96.84,Govt,2025-09-08T15:13:41
+PH982,West Khasi Hills,Antibiotics,Typhoid,3,424.02,Rural,2025-09-18T18:34:41
+PH538,Cachar,Paracetamol,Fever,29,86.21,Govt,2025-09-12T01:40:41
+PH669,Cachar,Antibiotics,Typhoid,4,173.3,Rural,2025-09-15T03:25:41
+PH191,Mokokchung,Anti-diarrheal,Diarrhea,46,336.6,Rural,2025-09-22T00:00:41
+PH882,Imphal West,Probiotics,Dysentery,12,150.76,Govt,2025-09-16T20:44:41
+PH513,Aizawl,Probiotics,Dysentery,6,169.04,Govt,2025-09-09T09:52:41
+PH131,Cachar,Probiotics,Dysentery,8,361.07,Urban,2025-08-30T21:01:41
+PH535,East Khasi Hills,Electrolyte Powder,Cholera,5,490.55,Govt,2025-09-16T09:03:41
+PH577,Aizawl,Paracetamol,Fever,36,194.8,Rural,2025-09-09T06:31:41
+PH540,Shillong,ORS,Diarrhea,17,231.83,Urban,2025-09-17T13:11:41
+PH247,Ri-Bhoi,Electrolyte Powder,Cholera,23,327.77,Rural,2025-09-16T07:49:41
+PH729,East Khasi Hills,Electrolyte Powder,Cholera,20,239.61,Rural,2025-09-24T19:59:41
+PH579,Kamrup,Electrolyte Powder,Cholera,13,397.66,Govt,2025-09-04T23:34:41
+PH305,Imphal East,Electrolyte Powder,Cholera,13,379.71,Private,2025-09-07T11:02:41
+PH507,Imphal West,Paracetamol,Fever,40,397.62,Private,2025-08-31T00:56:41
+PH823,Dibrugarh,Anti-diarrheal,Diarrhea,36,430.83,Rural,2025-08-31T22:13:41
+PH940,Dibrugarh,Probiotics,Dysentery,124,82.31,Urban,2025-09-04T12:10:41
+PH198,Kohima,Electrolyte Powder,Cholera,1,189.56,Govt,2025-09-16T12:44:41
+PH970,Barpeta,ORS,Diarrhea,14,73.94,Govt,2025-09-19T12:11:41
+PH312,Sonitpur,Paracetamol,Fever,9,282.31,Govt,2025-09-15T03:25:41
+PH236,West Khasi Hills,Probiotics,Dysentery,4,482.57,Rural,2025-09-23T11:23:41
+PH248,West Khasi Hills,Electrolyte Powder,Cholera,17,432.75,Govt,2025-09-27T04:49:41
+PH787,Dibrugarh,Antibiotics,Typhoid,22,226.46,Private,2025-09-02T04:47:41
+PH970,Mokokchung,Antibiotics,Typhoid,1,270.82,Urban,2025-09-02T02:21:41
+PH717,Imphal East,Anti-diarrheal,Diarrhea,9,153.24,Private,2025-09-01T09:22:41
+PH275,Kohima,Probiotics,Dysentery,44,128.72,Urban,2025-09-07T11:08:41
+PH779,East Khasi Hills,Electrolyte Powder,Cholera,1,302.88,Rural,2025-09-21T00:42:41
+PH758,Aizawl,Electrolyte Powder,Cholera,36,474.09,Private,2025-08-28T01:32:41
+PH711,Ri-Bhoi,ORS,Diarrhea,7,413.02,Rural,2025-09-11T08:54:41
+PH433,West Khasi Hills,Anti-diarrheal,Diarrhea,16,31.86,Urban,2025-09-23T14:32:41
+PH633,Imphal West,Paracetamol,Fever,46,100.23,Rural,2025-08-29T05:35:41
+PH556,Dibrugarh,Probiotics,Dysentery,113,141.25,Rural,2025-09-14T18:11:41
+PH172,Aizawl,ORS,Diarrhea,10,489.73,Urban,2025-09-25T18:05:41
+PH768,East Khasi Hills,Electrolyte Powder,Cholera,24,157.31,Govt,2025-09-17T01:42:41
+PH127,Imphal East,Probiotics,Dysentery,23,325.49,Urban,2025-09-02T16:36:41
+PH494,Jorhat,ORS,Diarrhea,17,38.85,Urban,2025-09-06T17:00:41
+PH443,Jorhat,Paracetamol,Fever,49,220.17,Rural,2025-08-28T14:55:41
+PH890,Aizawl,ORS,Diarrhea,18,314.63,Private,2025-08-28T19:21:41
+PH812,Imphal East,Paracetamol,Fever,39,253.4,Govt,2025-09-06T09:44:41
+PH688,Aizawl,Probiotics,Dysentery,49,10.72,Govt,2025-09-16T18:04:41
+PH516,Imphal West,Electrolyte Powder,Cholera,4,139.2,Urban,2025-09-10T18:38:41
+PH685,Kamrup,Probiotics,Dysentery,40,390.16,Private,2025-09-11T15:03:41
+PH505,Ri-Bhoi,Anti-diarrheal,Diarrhea,36,237.7,Rural,2025-09-17T19:03:41
+PH941,Kohima,Probiotics,Dysentery,32,363.29,Rural,2025-09-24T23:16:41
+PH881,Shillong,Paracetamol,Fever,50,211.81,Private,2025-09-27T08:20:41
+PH481,West Khasi Hills,Probiotics,Dysentery,9,48.46,Urban,2025-09-08T19:02:41
+PH671,Jorhat,ORS,Diarrhea,26,161.17,Urban,2025-09-22T14:08:41
+PH646,Kohima,Paracetamol,Fever,9,203.16,Private,2025-09-02T23:24:41
+PH567,Kohima,ORS,Diarrhea,24,294.28,Rural,2025-08-27T20:28:41
+PH385,Cachar,Paracetamol,Fever,50,456.27,Govt,2025-09-12T16:55:41
+PH335,Barpeta,Antibiotics,Typhoid,46,423.94,Rural,2025-08-27T15:41:41
+PH188,Shillong,Paracetamol,Fever,24,166.55,Private,2025-09-02T23:01:41
+PH405,East Khasi Hills,Antibiotics,Typhoid,4,396.9,Private,2025-09-09T09:41:41
+PH526,Imphal West,Anti-diarrheal,Diarrhea,4,108.05,Rural,2025-09-11T07:05:41
+PH402,Kohima,Probiotics,Dysentery,39,487.65,Urban,2025-09-18T18:07:41
+PH742,Kohima,Probiotics,Dysentery,1,276.77,Urban,2025-09-25T18:24:41
+PH368,Imphal West,Electrolyte Powder,Cholera,6,86.76,Private,2025-09-22T09:04:41
+PH664,East Khasi Hills,Anti-diarrheal,Diarrhea,18,199.9,Private,2025-09-21T03:48:41
+PH149,Sonitpur,ORS,Diarrhea,34,247.86,Rural,2025-09-09T23:23:41
+PH472,Dibrugarh,Electrolyte Powder,Cholera,102,146.0,Private,2025-09-09T04:23:41
+PH404,Shillong,Antibiotics,Typhoid,29,224.78,Urban,2025-08-31T18:43:41
+PH640,Kamrup,ORS,Diarrhea,81,358.0,Rural,2025-08-29T09:31:41
+PH185,East Khasi Hills,Electrolyte Powder,Cholera,15,48.19,Urban,2025-09-17T16:15:41
+PH993,Aizawl,ORS,Diarrhea,8,485.42,Rural,2025-09-06T23:08:41
+PH492,Barpeta,Anti-diarrheal,Diarrhea,29,370.06,Urban,2025-09-13T19:29:41
+PH881,Sonitpur,Paracetamol,Fever,32,209.94,Private,2025-09-09T05:31:41
+PH236,Cachar,Paracetamol,Fever,36,430.27,Private,2025-08-28T21:06:41
+PH409,Kohima,Antibiotics,Typhoid,38,296.98,Rural,2025-09-20T21:06:41
+PH852,Dibrugarh,ORS,Diarrhea,32,271.72,Urban,2025-09-27T01:06:41
+PH724,West Khasi Hills,Antibiotics,Typhoid,27,277.25,Govt,2025-09-07T16:29:41
+PH288,Cachar,Electrolyte Powder,Cholera,12,233.85,Urban,2025-09-07T04:54:41
+PH534,Shillong,Paracetamol,Fever,9,86.78,Private,2025-08-31T00:57:41
+PH997,Mokokchung,Anti-diarrheal,Diarrhea,18,404.74,Private,2025-09-07T18:01:41
+PH677,Kamrup,ORS,Diarrhea,22,400.43,Govt,2025-08-28T13:34:41
+PH112,Shillong,Antibiotics,Typhoid,27,477.46,Govt,2025-09-09T02:13:41
+PH249,Ri-Bhoi,Anti-diarrheal,Diarrhea,43,352.33,Urban,2025-09-03T08:17:41
+PH678,Ri-Bhoi,Paracetamol,Fever,33,108.53,Private,2025-08-29T09:40:41
+PH979,Ri-Bhoi,Anti-diarrheal,Diarrhea,14,175.32,Private,2025-09-02T04:19:41
+PH137,Dibrugarh,Electrolyte Powder,Cholera,10,94.14,Govt,2025-08-31T00:11:41
+PH129,Kamrup,Antibiotics,Typhoid,43,468.94,Private,2025-09-10T06:34:41
+PH586,Shillong,ORS,Diarrhea,14,148.2,Govt,2025-09-22T02:17:41
+PH255,Barpeta,Electrolyte Powder,Cholera,6,86.26,Urban,2025-09-10T07:12:41
+PH694,Cachar,Electrolyte Powder,Cholera,14,203.15,Govt,2025-09-23T05:09:41
+PH460,Barpeta,ORS,Diarrhea,33,127.41,Govt,2025-09-14T13:21:41
+PH936,Cachar,Probiotics,Dysentery,15,266.91,Private,2025-09-20T09:37:41
+PH834,Barpeta,Probiotics,Dysentery,10,395.07,Govt,2025-09-23T23:48:41
+PH463,Barpeta,Antibiotics,Typhoid,30,330.86,Urban,2025-09-20T09:55:41
+PH634,Barpeta,Electrolyte Powder,Cholera,42,347.89,Private,2025-08-30T03:27:41
+PH121,Imphal East,Paracetamol,Fever,31,114.28,Urban,2025-09-21T19:28:41
+PH430,Jorhat,Antibiotics,Typhoid,11,97.78,Rural,2025-09-06T04:24:41
+PH293,Dibrugarh,Paracetamol,Fever,118,171.74,Govt,2025-09-18T00:35:41
+PH749,Jorhat,Paracetamol,Fever,20,474.73,Rural,2025-09-11T03:44:41
+PH214,Shillong,Antibiotics,Typhoid,12,362.1,Urban,2025-09-04T00:34:41
+PH914,Dibrugarh,ORS,Diarrhea,24,79.83,Rural,2025-09-03T03:44:41
+PH405,Sonitpur,Electrolyte Powder,Cholera,45,443.49,Urban,2025-09-27T00:00:41
+PH802,Mokokchung,Antibiotics,Typhoid,8,178.1,Govt,2025-08-27T22:30:41
+PH522,East Khasi Hills,ORS,Diarrhea,6,72.11,Rural,2025-09-17T02:53:41
+PH638,Kamrup,Probiotics,Dysentery,28,105.41,Private,2025-09-24T01:45:41
+PH823,Dibrugarh,Anti-diarrheal,Diarrhea,84,232.63,Urban,2025-09-26T20:40:41
+PH374,Imphal East,Paracetamol,Fever,20,297.91,Govt,2025-09-11T10:39:41
+PH804,Dibrugarh,Paracetamol,Fever,8,206.48,Urban,2025-09-24T10:33:41
+PH234,Barpeta,Antibiotics,Typhoid,20,82.41,Urban,2025-09-10T03:54:41
+PH563,Sonitpur,ORS,Diarrhea,14,399.65,Govt,2025-09-13T03:19:41
+PH212,Jorhat,Paracetamol,Fever,3,292.91,Urban,2025-09-03T00:35:41
+PH606,Dibrugarh,Probiotics,Dysentery,4,192.25,Urban,2025-09-02T14:39:41
+PH285,Sonitpur,ORS,Diarrhea,28,127.14,Private,2025-09-08T01:54:41
+PH961,Sonitpur,Electrolyte Powder,Cholera,5,390.68,Rural,2025-08-28T06:20:41
+PH222,West Khasi Hills,Antibiotics,Typhoid,18,140.61,Govt,2025-09-27T07:48:41
+PH669,Mokokchung,Probiotics,Dysentery,37,158.7,Govt,2025-09-16T21:00:41
+PH866,Barpeta,ORS,Diarrhea,1,169.29,Urban,2025-09-03T07:33:41
+PH424,Kamrup,Anti-diarrheal,Diarrhea,48,243.06,Urban,2025-09-25T18:01:41
+PH995,East Khasi Hills,ORS,Diarrhea,42,482.56,Private,2025-09-17T13:57:41
+PH962,Sonitpur,Paracetamol,Fever,19,160.88,Private,2025-09-20T12:08:41
+PH985,West Khasi Hills,ORS,Diarrhea,2,431.51,Rural,2025-08-30T12:15:41
+PH527,Kohima,Antibiotics,Typhoid,46,47.35,Private,2025-09-18T15:31:41
+PH974,Cachar,Paracetamol,Fever,20,415.96,Rural,2025-09-06T09:05:41
+PH338,Barpeta,Probiotics,Dysentery,21,252.51,Rural,2025-09-05T14:07:41
+PH100,Shillong,Anti-diarrheal,Diarrhea,30,233.47,Govt,2025-09-23T04:39:41
+PH569,Imphal West,Electrolyte Powder,Cholera,36,157.69,Urban,2025-09-25T09:33:41
+PH672,Sonitpur,Anti-diarrheal,Diarrhea,49,427.7,Rural,2025-08-28T03:21:41
+PH797,Imphal West,Probiotics,Dysentery,40,437.82,Rural,2025-09-08T23:11:41
+PH417,Mokokchung,Paracetamol,Fever,11,132.54,Urban,2025-08-29T23:12:41
+PH854,Jorhat,Paracetamol,Fever,11,435.54,Govt,2025-08-28T02:46:41
+PH456,Kamrup,Antibiotics,Typhoid,46,187.14,Govt,2025-09-22T06:24:41
+PH741,Aizawl,Antibiotics,Typhoid,41,415.13,Urban,2025-09-14T23:26:41
+PH840,Imphal East,Anti-diarrheal,Diarrhea,40,218.71,Govt,2025-09-04T04:42:41
+PH254,Aizawl,Antibiotics,Typhoid,35,113.23,Private,2025-09-11T17:46:41
+PH964,West Khasi Hills,Paracetamol,Fever,28,207.43,Urban,2025-09-05T08:03:41
+PH997,Kohima,Probiotics,Dysentery,26,51.08,Private,2025-09-18T16:56:41
+PH608,Jorhat,Probiotics,Dysentery,17,430.26,Govt,2025-09-15T20:59:41
+PH947,Aizawl,ORS,Diarrhea,35,269.63,Govt,2025-09-13T10:37:41
+PH456,Aizawl,Anti-diarrheal,Diarrhea,3,353.98,Govt,2025-08-29T12:38:41
+PH377,Aizawl,Anti-diarrheal,Diarrhea,30,499.98,Govt,2025-09-18T02:43:41
+PH283,Sonitpur,ORS,Diarrhea,6,196.11,Urban,2025-09-23T05:15:41
+PH151,Kohima,Electrolyte Powder,Cholera,35,279.58,Private,2025-09-10T07:54:41
+PH832,Imphal West,Probiotics,Dysentery,17,414.65,Govt,2025-08-31T16:30:41
+PH733,Jorhat,ORS,Diarrhea,34,423.16,Govt,2025-09-04T06:26:41
+PH603,Barpeta,Electrolyte Powder,Cholera,29,123.72,Rural,2025-09-02T16:34:41
+PH534,Kohima,ORS,Diarrhea,5,222.6,Urban,2025-09-19T03:58:41
+PH623,Kamrup,Probiotics,Dysentery,39,374.74,Govt,2025-09-24T11:20:41
+PH150,Mokokchung,Electrolyte Powder,Cholera,30,143.79,Urban,2025-09-27T07:51:41
+PH610,Imphal West,ORS,Diarrhea,4,131.97,Private,2025-09-17T14:38:41
+PH992,East Khasi Hills,Antibiotics,Typhoid,24,348.73,Urban,2025-09-05T01:45:41
+PH536,Barpeta,Probiotics,Dysentery,40,109.66,Urban,2025-09-05T01:38:41
+PH171,Cachar,ORS,Diarrhea,19,127.92,Rural,2025-09-13T03:26:41
+PH501,Barpeta,Electrolyte Powder,Cholera,44,451.19,Rural,2025-08-30T13:31:41
+PH260,Kamrup,Electrolyte Powder,Cholera,42,415.25,Private,2025-08-28T13:51:41
+PH139,Cachar,Paracetamol,Fever,27,312.94,Govt,2025-09-02T08:28:41
+PH109,Imphal East,Anti-diarrheal,Diarrhea,12,388.68,Rural,2025-09-14T11:40:41
+PH212,Kohima,Probiotics,Dysentery,46,321.66,Rural,2025-09-17T00:43:41
+PH977,Jorhat,Anti-diarrheal,Diarrhea,14,231.88,Urban,2025-09-01T03:26:41
+PH265,Shillong,Electrolyte Powder,Cholera,4,317.92,Private,2025-09-13T23:41:41
+PH637,Aizawl,Probiotics,Dysentery,41,380.7,Rural,2025-09-06T02:36:41
+PH868,Imphal East,Probiotics,Dysentery,13,145.72,Private,2025-09-22T12:26:41
+PH766,Ri-Bhoi,Electrolyte Powder,Cholera,4,430.74,Urban,2025-09-24T04:30:41
+PH972,Imphal East,ORS,Diarrhea,2,282.36,Govt,2025-09-23T19:10:41
+PH886,Ri-Bhoi,ORS,Diarrhea,25,40.72,Urban,2025-09-19T07:53:41
+PH296,Aizawl,Electrolyte Powder,Cholera,7,426.6,Private,2025-09-12T00:29:41
+PH211,Kamrup,Paracetamol,Fever,23,281.78,Private,2025-09-07T15:17:41
+PH482,Imphal East,Probiotics,Dysentery,46,407.8,Rural,2025-09-11T04:56:41
+PH627,Jorhat,Probiotics,Dysentery,31,131.71,Rural,2025-09-06T20:23:41
+PH532,Kamrup,Electrolyte Powder,Cholera,43,433.83,Private,2025-09-09T00:28:41
+PH162,Dibrugarh,Paracetamol,Fever,24,352.68,Private,2025-09-07T18:47:41
+PH557,Imphal East,ORS,Diarrhea,7,210.0,Govt,2025-09-15T07:09:41
+PH523,Shillong,Anti-diarrheal,Diarrhea,21,172.7,Govt,2025-09-25T22:49:41
+PH518,Shillong,Anti-diarrheal,Diarrhea,44,36.17,Rural,2025-09-20T17:20:41
+PH201,Ri-Bhoi,ORS,Diarrhea,45,337.64,Private,2025-09-15T06:00:41
+PH998,Imphal West,Antibiotics,Typhoid,2,61.51,Private,2025-09-04T08:43:41
+PH890,East Khasi Hills,ORS,Diarrhea,36,68.5,Private,2025-09-11T15:59:41
+PH330,Imphal East,Antibiotics,Typhoid,25,222.76,Govt,2025-09-16T19:31:41
+PH826,Jorhat,Antibiotics,Typhoid,29,384.83,Urban,2025-09-10T04:00:41
+PH562,West Khasi Hills,Anti-diarrheal,Diarrhea,22,120.29,Urban,2025-09-21T04:34:41
+PH450,Kamrup,Electrolyte Powder,Cholera,20,314.46,Govt,2025-09-05T06:50:41
+PH204,Barpeta,Antibiotics,Typhoid,19,292.65,Rural,2025-09-17T08:32:41
+PH757,Barpeta,Probiotics,Dysentery,34,463.21,Rural,2025-09-09T10:27:41
+PH798,Barpeta,Probiotics,Dysentery,19,84.58,Rural,2025-09-16T04:20:41
+PH494,Kamrup,Probiotics,Dysentery,37,81.14,Govt,2025-09-13T03:18:41
+PH580,Sonitpur,Antibiotics,Typhoid,12,461.8,Govt,2025-09-02T13:43:41
+PH764,East Khasi Hills,ORS,Diarrhea,19,387.71,Urban,2025-09-03T09:10:41
+PH968,Ri-Bhoi,ORS,Diarrhea,28,332.2,Rural,2025-09-16T07:48:41
+PH869,Aizawl,Probiotics,Dysentery,29,235.14,Private,2025-09-24T19:33:41
+PH919,Cachar,Probiotics,Dysentery,18,319.67,Govt,2025-09-13T10:20:41
+PH186,Jorhat,Anti-diarrheal,Diarrhea,32,351.63,Urban,2025-08-29T04:33:41
+PH671,Sonitpur,Probiotics,Dysentery,23,140.57,Urban,2025-09-15T14:09:41
+PH382,Ri-Bhoi,Paracetamol,Fever,3,403.24,Govt,2025-09-25T06:13:41
+PH964,Imphal East,Probiotics,Dysentery,31,424.17,Urban,2025-09-01T07:36:41
+PH563,Cachar,Probiotics,Dysentery,38,34.69,Private,2025-09-09T21:24:41
+PH334,Shillong,Electrolyte Powder,Cholera,9,461.27,Rural,2025-09-09T07:45:41
+PH600,Kamrup,Antibiotics,Typhoid,5,315.66,Rural,2025-09-15T03:23:41
+PH350,Aizawl,Anti-diarrheal,Diarrhea,49,252.33,Govt,2025-09-18T01:18:41
+PH193,East Khasi Hills,Antibiotics,Typhoid,47,441.87,Private,2025-09-14T12:01:41
+PH297,Kohima,Electrolyte Powder,Cholera,5,425.74,Urban,2025-09-21T16:22:41
+PH962,West Khasi Hills,Paracetamol,Fever,21,97.06,Govt,2025-09-11T06:39:41
+PH579,Kamrup,Antibiotics,Typhoid,19,371.22,Private,2025-09-02T20:46:41
+PH170,Kohima,Electrolyte Powder,Cholera,13,256.79,Private,2025-09-06T00:01:41
+PH236,Shillong,ORS,Diarrhea,3,360.73,Rural,2025-09-06T13:49:41
+PH354,Barpeta,Antibiotics,Typhoid,38,70.18,Private,2025-09-27T07:04:41
+PH536,Dibrugarh,Paracetamol,Fever,41,15.0,Govt,2025-09-07T08:42:41
+PH248,Cachar,Paracetamol,Fever,13,344.14,Private,2025-08-31T15:34:41
+PH758,Jorhat,Probiotics,Dysentery,36,359.54,Govt,2025-09-05T20:18:41
+PH141,Jorhat,Antibiotics,Typhoid,17,330.69,Rural,2025-09-11T01:58:41
+PH172,Imphal East,Antibiotics,Typhoid,45,415.25,Govt,2025-09-20T13:56:41
+PH451,Ri-Bhoi,Probiotics,Dysentery,19,51.72,Urban,2025-09-17T16:37:41
+PH561,Imphal West,Anti-diarrheal,Diarrhea,27,400.65,Govt,2025-09-16T14:52:41
+PH230,Kamrup,Anti-diarrheal,Diarrhea,1,167.64,Urban,2025-09-23T18:29:41
+PH878,Kamrup,ORS,Diarrhea,88,283.45,Rural,2025-09-05T10:19:41
+PH341,Jorhat,Anti-diarrheal,Diarrhea,38,264.26,Urban,2025-09-08T16:04:41
+PH720,Ri-Bhoi,ORS,Diarrhea,8,464.36,Rural,2025-09-03T00:45:41
+PH732,Kohima,Probiotics,Dysentery,8,281.21,Urban,2025-09-23T23:52:41
+PH394,Kamrup,ORS,Diarrhea,126,144.47,Govt,2025-09-20T08:48:41
+PH829,Barpeta,Paracetamol,Fever,24,147.53,Govt,2025-09-05T06:37:41
+PH474,Ri-Bhoi,Antibiotics,Typhoid,49,448.16,Govt,2025-09-18T11:23:41
+PH468,Cachar,Electrolyte Powder,Cholera,44,59.95,Rural,2025-09-19T20:39:41
+PH793,Ri-Bhoi,Paracetamol,Fever,33,198.84,Rural,2025-09-10T14:12:41
+PH354,West Khasi Hills,Paracetamol,Fever,27,67.49,Govt,2025-09-03T09:52:41
+PH479,Mokokchung,Anti-diarrheal,Diarrhea,7,400.35,Urban,2025-09-09T14:40:41
+PH462,Ri-Bhoi,Paracetamol,Fever,39,438.71,Urban,2025-08-28T10:20:41
+PH578,Ri-Bhoi,Paracetamol,Fever,46,61.44,Urban,2025-09-09T11:21:41
+PH519,Sonitpur,Antibiotics,Typhoid,14,276.84,Urban,2025-09-05T10:53:41
+PH199,Shillong,Probiotics,Dysentery,35,64.36,Private,2025-09-06T14:26:41
+PH574,Imphal East,Paracetamol,Fever,6,231.58,Private,2025-09-03T01:20:41
+PH315,Ri-Bhoi,Probiotics,Dysentery,45,308.32,Govt,2025-09-08T04:30:41
+PH940,Kamrup,Electrolyte Powder,Cholera,35,270.56,Urban,2025-09-02T03:50:41
+PH984,Imphal East,Probiotics,Dysentery,37,147.25,Rural,2025-09-17T06:48:41
+PH503,Ri-Bhoi,Antibiotics,Typhoid,36,90.29,Govt,2025-09-06T10:20:41
+PH753,Imphal East,Probiotics,Dysentery,32,88.49,Govt,2025-09-08T17:30:41
+PH217,Aizawl,Paracetamol,Fever,42,357.54,Govt,2025-09-02T18:03:41
+PH260,Kamrup,Probiotics,Dysentery,71,288.4,Rural,2025-09-08T16:44:41
+PH897,Jorhat,Electrolyte Powder,Cholera,5,444.09,Govt,2025-09-09T05:13:41
+PH373,Barpeta,Electrolyte Powder,Cholera,8,482.72,Private,2025-09-12T09:27:41
+PH964,Dibrugarh,Electrolyte Powder,Cholera,11,270.15,Govt,2025-09-23T12:30:41
+PH911,Cachar,Antibiotics,Typhoid,2,23.61,Rural,2025-09-15T19:19:41
+PH259,Dibrugarh,ORS,Diarrhea,11,225.44,Private,2025-09-03T23:57:41
+PH400,Shillong,Electrolyte Powder,Cholera,11,396.84,Rural,2025-09-17T06:56:41
+PH362,Mokokchung,ORS,Diarrhea,6,439.79,Rural,2025-09-02T15:38:41
+PH437,Aizawl,Probiotics,Dysentery,6,49.95,Private,2025-09-24T14:35:41
+PH530,Kohima,Antibiotics,Typhoid,34,61.07,Urban,2025-09-09T06:15:41
+PH677,Mokokchung,ORS,Diarrhea,45,141.66,Urban,2025-09-21T07:03:41
+PH596,Kamrup,Antibiotics,Typhoid,43,45.32,Urban,2025-09-02T15:22:41
+PH476,Dibrugarh,Electrolyte Powder,Cholera,106,488.47,Govt,2025-09-27T09:02:41
+PH900,Shillong,ORS,Diarrhea,19,215.97,Private,2025-09-08T21:54:41
+PH748,Mokokchung,Anti-diarrheal,Diarrhea,45,450.85,Urban,2025-09-10T11:33:41
+PH679,Jorhat,Electrolyte Powder,Cholera,30,443.48,Rural,2025-09-27T06:03:41
+PH893,Kohima,Antibiotics,Typhoid,22,68.42,Urban,2025-09-08T09:42:41
+PH160,Imphal East,ORS,Diarrhea,10,344.58,Urban,2025-09-22T01:14:41
+PH946,Kamrup,Electrolyte Powder,Cholera,89,218.96,Urban,2025-09-23T01:45:41
+PH171,Imphal West,Antibiotics,Typhoid,50,84.45,Rural,2025-09-21T04:40:41
+PH853,Ri-Bhoi,Probiotics,Dysentery,10,81.54,Urban,2025-08-29T08:30:41
+PH285,Aizawl,Probiotics,Dysentery,26,103.57,Private,2025-09-05T09:31:41
+PH377,Ri-Bhoi,Probiotics,Dysentery,48,306.79,Urban,2025-09-03T17:04:41
+PH157,Barpeta,Antibiotics,Typhoid,24,145.29,Govt,2025-09-18T03:51:41
+PH551,Imphal West,Probiotics,Dysentery,2,81.72,Rural,2025-09-06T02:16:41
+PH869,Mokokchung,Electrolyte Powder,Cholera,22,308.99,Private,2025-09-13T00:45:41
+PH306,Cachar,ORS,Diarrhea,32,106.11,Govt,2025-09-21T23:01:41
+PH661,Kamrup,Electrolyte Powder,Cholera,16,201.34,Private,2025-09-04T16:36:41
+PH743,Mokokchung,Antibiotics,Typhoid,40,235.33,Private,2025-09-25T18:25:41
+PH870,Cachar,Probiotics,Dysentery,19,80.02,Rural,2025-09-19T02:30:41
+PH631,Jorhat,ORS,Diarrhea,13,264.47,Urban,2025-09-25T08:23:41
+PH517,Kohima,Probiotics,Dysentery,34,243.33,Private,2025-09-21T20:45:41
+PH278,West Khasi Hills,Electrolyte Powder,Cholera,16,119.18,Urban,2025-09-19T18:20:41
+PH247,Imphal West,Probiotics,Dysentery,23,250.97,Urban,2025-08-31T01:37:41
+PH973,Shillong,Anti-diarrheal,Diarrhea,23,60.79,Private,2025-09-24T09:58:41
+PH259,Mokokchung,Paracetamol,Fever,29,46.06,Rural,2025-09-06T08:40:41
+PH417,Imphal East,Paracetamol,Fever,11,131.52,Private,2025-09-20T02:32:41
+PH285,West Khasi Hills,Electrolyte Powder,Cholera,42,236.11,Private,2025-09-02T03:51:41
+PH696,Ri-Bhoi,Electrolyte Powder,Cholera,19,208.99,Govt,2025-09-19T03:36:41
+PH405,Ri-Bhoi,Antibiotics,Typhoid,8,45.29,Urban,2025-09-26T13:02:41
+PH745,Barpeta,Anti-diarrheal,Diarrhea,13,493.97,Urban,2025-09-25T17:25:41
+PH271,Imphal East,Electrolyte Powder,Cholera,38,54.37,Govt,2025-09-01T11:53:41
+PH886,West Khasi Hills,Anti-diarrheal,Diarrhea,40,395.16,Urban,2025-09-20T17:06:41
+PH936,Cachar,Electrolyte Powder,Cholera,7,280.08,Govt,2025-09-17T06:48:41
+PH567,Kamrup,Probiotics,Dysentery,73,307.94,Private,2025-09-05T11:40:41
+PH340,Imphal West,Paracetamol,Fever,24,319.66,Urban,2025-09-25T08:46:41
+PH426,Barpeta,ORS,Diarrhea,14,498.86,Rural,2025-09-18T02:09:41
+PH304,Imphal West,Anti-diarrheal,Diarrhea,18,310.83,Govt,2025-09-21T10:45:41
+PH242,Ri-Bhoi,Electrolyte Powder,Cholera,13,157.86,Urban,2025-09-23T12:32:41
+PH616,Kohima,Probiotics,Dysentery,37,170.68,Private,2025-09-19T10:34:41
+PH963,Kohima,Probiotics,Dysentery,35,484.97,Private,2025-08-27T21:55:41
+PH405,Sonitpur,Antibiotics,Typhoid,42,133.9,Rural,2025-08-27T21:05:41
+PH285,Aizawl,Antibiotics,Typhoid,44,212.12,Govt,2025-09-22T20:47:41
+PH217,Aizawl,Electrolyte Powder,Cholera,38,293.84,Govt,2025-09-14T22:34:41
+PH978,Aizawl,Electrolyte Powder,Cholera,47,253.6,Urban,2025-09-16T15:46:41
+PH898,Cachar,Antibiotics,Typhoid,5,347.97,Urban,2025-09-01T04:12:41
+PH772,Jorhat,Electrolyte Powder,Cholera,10,427.68,Urban,2025-09-16T03:57:41
+PH764,Kamrup,ORS,Diarrhea,56,418.92,Rural,2025-09-04T06:40:41
+PH155,Ri-Bhoi,Probiotics,Dysentery,46,15.67,Govt,2025-09-05T02:03:41
+PH683,Kamrup,Paracetamol,Fever,62,174.55,Urban,2025-09-08T01:23:41
+PH681,East Khasi Hills,ORS,Diarrhea,50,99.38,Urban,2025-09-21T08:07:41
+PH315,Kohima,Probiotics,Dysentery,37,477.29,Urban,2025-09-06T04:10:41
+PH986,Barpeta,Electrolyte Powder,Cholera,32,341.04,Urban,2025-08-31T19:46:41
+PH258,East Khasi Hills,Electrolyte Powder,Cholera,9,125.6,Urban,2025-09-10T10:00:41
+PH357,West Khasi Hills,Probiotics,Dysentery,46,475.7,Urban,2025-09-10T20:38:41
+PH995,Cachar,Antibiotics,Typhoid,19,409.46,Govt,2025-09-08T21:13:41
+PH417,Mokokchung,Anti-diarrheal,Diarrhea,28,106.09,Private,2025-09-20T14:24:41
+PH464,Kohima,Anti-diarrheal,Diarrhea,50,25.32,Govt,2025-09-08T12:05:41
+PH915,Aizawl,Antibiotics,Typhoid,35,119.97,Urban,2025-08-28T07:01:41
+PH457,Dibrugarh,Probiotics,Dysentery,57,162.28,Rural,2025-09-06T04:44:41
+PH904,Jorhat,Antibiotics,Typhoid,33,492.58,Rural,2025-09-26T14:44:41
+PH829,Imphal East,Anti-diarrheal,Diarrhea,4,37.47,Urban,2025-09-17T22:07:41
+PH741,Mokokchung,Antibiotics,Typhoid,17,92.91,Rural,2025-09-15T21:20:41
+PH207,Imphal East,Paracetamol,Fever,49,110.89,Rural,2025-08-30T03:31:41
+PH827,Shillong,ORS,Diarrhea,28,349.87,Govt,2025-08-27T20:06:41
+PH451,East Khasi Hills,Anti-diarrheal,Diarrhea,23,90.56,Govt,2025-09-15T21:40:41
+PH133,Jorhat,Probiotics,Dysentery,11,416.78,Private,2025-09-12T11:22:41
+PH172,Shillong,Electrolyte Powder,Cholera,6,476.23,Rural,2025-09-20T17:17:41
+PH633,Mokokchung,Electrolyte Powder,Cholera,7,382.86,Govt,2025-09-19T00:40:41
+PH904,Kohima,Paracetamol,Fever,4,438.02,Urban,2025-09-03T06:34:41
+PH273,Mokokchung,Paracetamol,Fever,5,484.1,Urban,2025-09-20T22:05:41
+PH738,Jorhat,ORS,Diarrhea,38,326.99,Private,2025-09-10T10:06:41
+PH723,Dibrugarh,ORS,Diarrhea,11,307.27,Rural,2025-09-12T07:08:41
+PH652,Kamrup,ORS,Diarrhea,64,448.54,Private,2025-09-20T21:55:41
+PH951,Imphal West,Probiotics,Dysentery,44,243.98,Urban,2025-09-26T22:54:41
+PH552,Kamrup,Probiotics,Dysentery,44,226.61,Rural,2025-08-30T16:16:41
+PH246,Cachar,ORS,Diarrhea,48,495.39,Rural,2025-09-05T08:39:41
+PH297,Sonitpur,Antibiotics,Typhoid,47,226.32,Rural,2025-09-13T15:01:41
+PH569,Kamrup,Anti-diarrheal,Diarrhea,23,239.24,Private,2025-09-04T03:26:41
+PH175,Kohima,Antibiotics,Typhoid,9,499.76,Rural,2025-09-10T16:50:41
+PH784,Kohima,Probiotics,Dysentery,23,18.75,Urban,2025-09-24T20:21:41
+PH379,Kohima,Antibiotics,Typhoid,26,475.94,Private,2025-09-09T05:51:41
+PH479,Cachar,Paracetamol,Fever,19,162.78,Govt,2025-09-12T15:25:41
+PH542,Dibrugarh,Anti-diarrheal,Diarrhea,77,287.66,Govt,2025-09-21T07:56:41
+PH893,West Khasi Hills,Paracetamol,Fever,1,198.08,Rural,2025-09-15T13:19:41
+PH712,Imphal East,Paracetamol,Fever,4,123.34,Private,2025-09-03T11:23:41
+PH878,Sonitpur,Electrolyte Powder,Cholera,33,215.06,Private,2025-09-25T14:30:41
+PH269,Sonitpur,Antibiotics,Typhoid,2,486.09,Rural,2025-08-28T18:56:41
+PH907,East Khasi Hills,Anti-diarrheal,Diarrhea,27,279.99,Urban,2025-09-22T17:38:41
+PH467,Kohima,Probiotics,Dysentery,29,158.83,Private,2025-09-13T22:37:41
+PH100,Dibrugarh,Antibiotics,Typhoid,52,119.61,Urban,2025-09-22T21:16:41
+PH617,Sonitpur,Antibiotics,Typhoid,48,401.35,Govt,2025-09-19T10:51:41
+PH786,East Khasi Hills,Anti-diarrheal,Diarrhea,42,295.46,Govt,2025-09-05T16:48:41
+PH648,Imphal East,Anti-diarrheal,Diarrhea,25,131.89,Urban,2025-09-24T15:23:41
+PH643,Shillong,Electrolyte Powder,Cholera,4,190.41,Urban,2025-09-18T07:46:41
+PH791,Shillong,Paracetamol,Fever,35,472.03,Private,2025-09-12T15:17:41
+PH500,Dibrugarh,Probiotics,Dysentery,94,150.01,Govt,2025-09-18T16:19:41
+PH654,Mokokchung,Anti-diarrheal,Diarrhea,39,287.4,Urban,2025-08-28T07:21:41
+PH323,West Khasi Hills,ORS,Diarrhea,12,351.12,Urban,2025-09-18T12:27:41
+PH587,Barpeta,Anti-diarrheal,Diarrhea,48,257.46,Govt,2025-09-04T10:05:41
+PH122,Imphal East,Paracetamol,Fever,19,265.48,Urban,2025-09-26T13:26:41
+PH766,Shillong,Probiotics,Dysentery,18,134.44,Govt,2025-09-09T10:15:41
+PH923,Sonitpur,Anti-diarrheal,Diarrhea,32,88.36,Govt,2025-09-17T09:51:41
+PH961,Imphal East,Paracetamol,Fever,50,105.39,Govt,2025-08-29T23:05:41
+PH513,Dibrugarh,Antibiotics,Typhoid,27,437.1,Rural,2025-09-25T00:12:41
+PH907,Ri-Bhoi,ORS,Diarrhea,50,138.89,Rural,2025-09-24T13:06:41
+PH420,Aizawl,ORS,Diarrhea,19,452.6,Urban,2025-09-13T01:23:41
+PH900,Kohima,Paracetamol,Fever,18,69.08,Private,2025-09-20T05:37:41
+PH964,Kohima,ORS,Diarrhea,39,89.67,Urban,2025-08-31T01:15:41
+PH934,Shillong,Paracetamol,Fever,10,372.04,Urban,2025-09-08T15:16:41
+PH134,West Khasi Hills,Paracetamol,Fever,9,403.11,Private,2025-09-10T06:04:41
+PH870,Aizawl,Paracetamol,Fever,29,96.25,Urban,2025-09-19T20:59:41
+PH366,Shillong,Anti-diarrheal,Diarrhea,10,109.89,Rural,2025-08-29T06:59:41
+PH918,Sonitpur,Probiotics,Dysentery,11,207.59,Urban,2025-09-22T06:40:41
+PH893,Sonitpur,ORS,Diarrhea,11,388.08,Rural,2025-09-23T07:31:41
+PH933,East Khasi Hills,Antibiotics,Typhoid,4,15.99,Urban,2025-08-29T10:34:41
+PH268,Ri-Bhoi,Paracetamol,Fever,22,261.28,Rural,2025-09-01T01:13:41
+PH919,Imphal East,ORS,Diarrhea,10,286.78,Rural,2025-09-27T01:43:41
+PH166,Imphal East,Antibiotics,Typhoid,28,38.22,Govt,2025-09-07T21:32:41
+PH620,Kohima,Antibiotics,Typhoid,31,417.81,Rural,2025-09-03T18:10:41
+PH175,Imphal West,Anti-diarrheal,Diarrhea,15,463.88,Urban,2025-09-21T10:46:41
+PH615,Imphal East,Antibiotics,Typhoid,47,207.17,Govt,2025-09-26T20:43:41
+PH515,Cachar,Paracetamol,Fever,27,167.75,Private,2025-09-12T20:01:41
+PH345,West Khasi Hills,Electrolyte Powder,Cholera,7,246.95,Govt,2025-08-28T06:05:41
+PH632,Aizawl,Antibiotics,Typhoid,45,53.45,Urban,2025-09-22T18:50:41
+PH820,Barpeta,ORS,Diarrhea,39,431.0,Urban,2025-09-22T00:21:41
+PH369,West Khasi Hills,Probiotics,Dysentery,13,457.99,Govt,2025-09-06T08:22:41
+PH218,Sonitpur,ORS,Diarrhea,9,322.06,Govt,2025-09-19T07:24:41
+PH650,Cachar,Paracetamol,Fever,10,56.49,Rural,2025-09-16T16:51:41
+PH758,Dibrugarh,Antibiotics,Typhoid,106,317.64,Urban,2025-09-16T09:51:41
+PH431,Jorhat,Probiotics,Dysentery,50,390.93,Urban,2025-09-17T12:04:41
+PH584,Ri-Bhoi,Probiotics,Dysentery,4,192.78,Govt,2025-09-26T04:41:41
+PH925,Dibrugarh,Antibiotics,Typhoid,17,54.63,Private,2025-09-18T08:10:41
+PH262,Kohima,Anti-diarrheal,Diarrhea,12,335.34,Rural,2025-09-26T21:24:41
+PH831,Aizawl,Electrolyte Powder,Cholera,24,208.75,Private,2025-09-22T23:39:41
+PH785,Ri-Bhoi,Antibiotics,Typhoid,3,445.7,Rural,2025-09-12T22:37:41
+PH316,Jorhat,Paracetamol,Fever,49,138.6,Urban,2025-08-28T07:39:41
+PH227,East Khasi Hills,ORS,Diarrhea,1,280.08,Private,2025-09-13T17:09:41
+PH718,Jorhat,Probiotics,Dysentery,4,121.91,Rural,2025-09-12T21:40:41
+PH881,Jorhat,Probiotics,Dysentery,39,86.78,Urban,2025-09-01T14:29:41
+PH658,Sonitpur,Antibiotics,Typhoid,26,186.74,Govt,2025-09-19T05:26:41
+PH965,Cachar,ORS,Diarrhea,13,22.92,Urban,2025-09-03T18:42:41
+PH854,Kamrup,Electrolyte Powder,Cholera,30,46.4,Govt,2025-09-04T06:12:41
+PH689,East Khasi Hills,Antibiotics,Typhoid,18,358.55,Private,2025-09-18T00:42:41
+PH383,Aizawl,ORS,Diarrhea,49,101.09,Urban,2025-09-02T13:06:41
+PH587,Imphal East,Antibiotics,Typhoid,41,238.11,Private,2025-09-11T05:32:41
+PH768,Barpeta,Probiotics,Dysentery,10,493.23,Rural,2025-09-06T00:38:41
+PH113,Ri-Bhoi,Anti-diarrheal,Diarrhea,38,189.93,Private,2025-09-13T22:26:41
+PH178,Barpeta,Probiotics,Dysentery,30,233.19,Private,2025-09-03T20:59:41
+PH203,Jorhat,ORS,Diarrhea,39,399.5,Urban,2025-09-11T13:47:41
+PH712,Sonitpur,Antibiotics,Typhoid,48,218.04,Govt,2025-09-01T08:55:41
+PH468,Aizawl,Antibiotics,Typhoid,42,499.02,Urban,2025-09-23T08:10:41
+PH967,Sonitpur,Anti-diarrheal,Diarrhea,6,474.05,Urban,2025-09-14T21:09:41
+PH485,Imphal West,Antibiotics,Typhoid,31,343.16,Rural,2025-09-20T13:32:41
+PH631,Aizawl,ORS,Diarrhea,45,77.82,Govt,2025-09-24T01:37:41
+PH235,Imphal East,Anti-diarrheal,Diarrhea,17,439.29,Private,2025-09-19T09:21:41
+PH414,Dibrugarh,Probiotics,Dysentery,33,363.61,Urban,2025-09-05T11:20:41
+PH797,Jorhat,Paracetamol,Fever,16,303.8,Rural,2025-09-09T01:29:41
+PH237,Aizawl,Probiotics,Dysentery,20,420.17,Govt,2025-08-27T19:39:41
+PH102,East Khasi Hills,Electrolyte Powder,Cholera,38,358.75,Rural,2025-09-07T13:14:41
+PH221,Imphal East,ORS,Diarrhea,47,415.4,Rural,2025-09-01T02:01:41
+PH797,Cachar,Probiotics,Dysentery,17,418.18,Urban,2025-09-14T04:16:41
+PH574,Kamrup,Electrolyte Powder,Cholera,20,306.71,Private,2025-08-28T09:22:41
+PH228,Barpeta,Antibiotics,Typhoid,1,220.14,Urban,2025-09-13T14:39:41
+PH355,Ri-Bhoi,Anti-diarrheal,Diarrhea,16,475.12,Rural,2025-09-20T14:22:41
+PH210,Imphal East,ORS,Diarrhea,41,191.4,Private,2025-09-21T05:55:41
+PH690,Dibrugarh,ORS,Diarrhea,105,256.31,Urban,2025-09-17T14:22:41
+PH969,Jorhat,Probiotics,Dysentery,4,121.2,Govt,2025-09-08T03:20:41
+PH923,Aizawl,Anti-diarrheal,Diarrhea,8,29.7,Urban,2025-09-26T18:32:41
+PH884,Sonitpur,Electrolyte Powder,Cholera,5,369.98,Rural,2025-09-05T09:31:41
+PH671,Dibrugarh,Paracetamol,Fever,121,349.38,Govt,2025-09-09T19:42:41
+PH953,West Khasi Hills,Probiotics,Dysentery,38,397.18,Private,2025-09-26T09:35:41
+PH543,Jorhat,Probiotics,Dysentery,14,248.89,Urban,2025-09-07T12:24:41
+PH375,Imphal West,ORS,Diarrhea,47,443.39,Rural,2025-09-20T13:27:41
+PH888,Barpeta,Paracetamol,Fever,2,435.13,Urban,2025-09-19T13:51:41
+PH916,Imphal West,Paracetamol,Fever,25,350.92,Private,2025-08-28T07:17:41
+PH360,Shillong,ORS,Diarrhea,15,16.21,Urban,2025-08-31T05:02:41
+PH551,Kohima,Antibiotics,Typhoid,41,127.75,Govt,2025-09-20T13:39:41
+PH638,Imphal East,Anti-diarrheal,Diarrhea,23,438.38,Private,2025-09-08T20:57:41
+PH913,Sonitpur,Anti-diarrheal,Diarrhea,39,60.4,Rural,2025-08-31T23:46:41
+PH958,Kamrup,Anti-diarrheal,Diarrhea,22,382.6,Rural,2025-09-08T22:10:41
+PH968,Kohima,Paracetamol,Fever,26,143.97,Govt,2025-09-13T06:07:41
+PH807,Imphal West,ORS,Diarrhea,32,455.62,Private,2025-09-14T18:14:41
+PH665,Imphal West,ORS,Diarrhea,47,256.47,Rural,2025-09-21T10:47:41
+PH106,Sonitpur,Paracetamol,Fever,21,490.97,Private,2025-09-02T09:10:41
+PH580,Ri-Bhoi,Anti-diarrheal,Diarrhea,2,195.77,Govt,2025-08-28T20:11:41
+PH159,Cachar,Paracetamol,Fever,33,385.86,Rural,2025-09-05T12:19:41
+PH820,Barpeta,Probiotics,Dysentery,19,257.81,Rural,2025-09-02T06:56:41
+PH766,Kamrup,Electrolyte Powder,Cholera,58,79.91,Rural,2025-09-02T19:10:41
+PH521,Imphal West,Probiotics,Dysentery,20,498.03,Private,2025-09-27T08:48:41
+PH101,Kamrup,Antibiotics,Typhoid,42,453.53,Private,2025-09-11T15:23:41
+PH320,Cachar,Paracetamol,Fever,19,465.68,Urban,2025-09-19T14:50:41
+PH165,Imphal West,Probiotics,Dysentery,25,365.93,Private,2025-09-06T02:44:41
+PH131,West Khasi Hills,Paracetamol,Fever,10,38.12,Govt,2025-09-14T04:10:41
+PH592,Kohima,Anti-diarrheal,Diarrhea,7,100.25,Private,2025-09-22T15:25:41
+PH278,West Khasi Hills,Electrolyte Powder,Cholera,24,311.75,Urban,2025-09-05T06:37:41
+PH434,Imphal West,Electrolyte Powder,Cholera,16,190.37,Govt,2025-09-25T04:15:41
+PH412,Mokokchung,Electrolyte Powder,Cholera,8,24.35,Private,2025-09-22T19:17:41
+PH211,Shillong,Anti-diarrheal,Diarrhea,3,485.59,Govt,2025-09-03T07:58:41
+PH131,Kamrup,Paracetamol,Fever,49,335.83,Govt,2025-09-26T00:53:41
+PH480,Barpeta,Paracetamol,Fever,44,56.7,Private,2025-09-11T22:13:41
+PH991,East Khasi Hills,Probiotics,Dysentery,31,290.69,Private,2025-09-09T02:02:41
+PH880,Imphal West,ORS,Diarrhea,33,34.09,Govt,2025-09-27T05:16:41
+PH676,Imphal East,Paracetamol,Fever,8,451.96,Govt,2025-09-11T22:10:41
+PH942,West Khasi Hills,Electrolyte Powder,Cholera,41,82.22,Rural,2025-09-08T20:26:41
+PH301,Cachar,Antibiotics,Typhoid,22,50.22,Govt,2025-09-19T19:50:41
+PH666,Barpeta,Antibiotics,Typhoid,4,431.73,Urban,2025-09-03T13:31:41
+PH129,Cachar,ORS,Diarrhea,47,200.37,Govt,2025-09-05T19:44:41
+PH633,East Khasi Hills,Probiotics,Dysentery,50,356.91,Urban,2025-09-25T10:56:41
+PH154,Barpeta,Anti-diarrheal,Diarrhea,35,46.66,Private,2025-09-19T00:22:41
+PH819,Shillong,Anti-diarrheal,Diarrhea,21,15.37,Rural,2025-09-19T15:18:41
+PH218,Barpeta,Anti-diarrheal,Diarrhea,50,92.01,Rural,2025-09-05T19:08:41
+PH764,Barpeta,Antibiotics,Typhoid,27,15.68,Private,2025-09-10T20:17:41
+PH217,Barpeta,Electrolyte Powder,Cholera,38,296.92,Urban,2025-09-01T07:22:41
+PH341,East Khasi Hills,ORS,Diarrhea,9,280.75,Rural,2025-09-23T04:16:41
+PH360,Aizawl,Electrolyte Powder,Cholera,12,425.13,Private,2025-08-28T09:02:41
+PH294,Aizawl,Probiotics,Dysentery,50,432.01,Private,2025-09-19T09:42:41
+PH926,Ri-Bhoi,Probiotics,Dysentery,41,267.45,Urban,2025-08-31T04:43:41
+PH415,Mokokchung,ORS,Diarrhea,41,358.15,Rural,2025-09-04T06:49:41
+PH227,Shillong,Anti-diarrheal,Diarrhea,19,480.75,Govt,2025-09-18T10:19:41
+PH749,Imphal East,Paracetamol,Fever,14,475.81,Rural,2025-09-26T04:56:41
+PH459,Jorhat,Paracetamol,Fever,37,474.21,Private,2025-09-18T14:30:41
+PH210,Ri-Bhoi,Electrolyte Powder,Cholera,42,331.97,Urban,2025-09-06T08:43:41
+PH195,Sonitpur,Paracetamol,Fever,45,255.15,Govt,2025-09-24T14:39:41
+PH582,Ri-Bhoi,Probiotics,Dysentery,34,198.31,Urban,2025-09-09T12:31:41
+PH291,Sonitpur,Paracetamol,Fever,35,101.6,Urban,2025-09-19T19:50:41
+PH155,Imphal West,Electrolyte Powder,Cholera,40,301.0,Private,2025-09-20T02:22:41
+PH495,Imphal East,Paracetamol,Fever,48,491.51,Urban,2025-09-09T16:01:41
+PH696,East Khasi Hills,Probiotics,Dysentery,48,455.3,Private,2025-09-25T02:22:41
+PH382,Kamrup,Probiotics,Dysentery,16,273.22,Rural,2025-09-18T10:06:41
+PH350,Imphal West,Anti-diarrheal,Diarrhea,10,449.13,Rural,2025-08-28T01:52:41
+PH165,Dibrugarh,Paracetamol,Fever,61,167.2,Rural,2025-09-20T22:26:41
+PH402,Kamrup,Anti-diarrheal,Diarrhea,19,301.94,Rural,2025-09-16T05:48:41
+PH729,Cachar,Paracetamol,Fever,7,19.27,Private,2025-09-21T14:23:41
+PH979,Dibrugarh,Probiotics,Dysentery,21,494.85,Govt,2025-08-31T00:32:41
+PH947,Shillong,Anti-diarrheal,Diarrhea,43,490.19,Govt,2025-08-29T18:00:41
+PH788,Jorhat,Electrolyte Powder,Cholera,43,335.13,Urban,2025-09-08T02:53:41
+PH290,Imphal East,ORS,Diarrhea,10,350.9,Urban,2025-09-13T09:03:41
+PH711,Mokokchung,Anti-diarrheal,Diarrhea,36,307.53,Urban,2025-09-15T22:37:41
+PH303,Cachar,ORS,Diarrhea,27,64.91,Private,2025-09-11T21:39:41
+PH625,Mokokchung,Electrolyte Powder,Cholera,37,214.33,Private,2025-09-25T20:06:41
+PH254,Barpeta,Probiotics,Dysentery,5,305.28,Urban,2025-09-12T23:40:41
+PH950,East Khasi Hills,ORS,Diarrhea,33,482.4,Rural,2025-09-23T16:45:41
+PH981,East Khasi Hills,Electrolyte Powder,Cholera,30,355.06,Urban,2025-09-21T22:52:41
+PH718,Mokokchung,Electrolyte Powder,Cholera,1,422.2,Govt,2025-09-21T21:20:41
+PH470,Imphal East,Electrolyte Powder,Cholera,48,486.15,Govt,2025-09-06T18:47:41
+PH546,Mokokchung,ORS,Diarrhea,3,281.6,Govt,2025-08-30T19:18:41
+PH810,Kohima,Anti-diarrheal,Diarrhea,15,85.3,Urban,2025-09-19T05:53:41
+PH784,Kamrup,Probiotics,Dysentery,43,253.34,Rural,2025-09-06T01:55:41
+PH784,Aizawl,ORS,Diarrhea,33,208.62,Urban,2025-09-09T09:10:41
+PH547,Aizawl,Paracetamol,Fever,12,61.84,Govt,2025-09-08T21:37:41
+PH952,Shillong,Probiotics,Dysentery,24,249.75,Private,2025-09-01T19:52:41
+PH375,Ri-Bhoi,Electrolyte Powder,Cholera,26,195.24,Urban,2025-09-14T09:04:41
+PH922,Cachar,Probiotics,Dysentery,29,236.04,Rural,2025-09-09T07:07:41
+PH127,Mokokchung,Anti-diarrheal,Diarrhea,43,357.47,Rural,2025-09-22T15:18:41
+PH908,Jorhat,Antibiotics,Typhoid,37,262.39,Govt,2025-09-22T04:55:41
+PH988,Ri-Bhoi,Antibiotics,Typhoid,40,241.3,Govt,2025-09-25T19:21:41
+PH695,Kamrup,ORS,Diarrhea,9,312.35,Private,2025-09-01T03:40:41
+PH953,Shillong,Paracetamol,Fever,48,304.95,Private,2025-08-31T04:44:41
+PH593,Dibrugarh,Electrolyte Powder,Cholera,39,279.32,Urban,2025-09-15T14:55:41
+PH980,Ri-Bhoi,Electrolyte Powder,Cholera,9,147.72,Private,2025-09-06T08:38:41
+PH766,Imphal West,Paracetamol,Fever,9,73.02,Rural,2025-09-23T21:58:41
+PH548,Sonitpur,Anti-diarrheal,Diarrhea,40,202.5,Rural,2025-09-25T23:59:41
+PH440,Dibrugarh,ORS,Diarrhea,125,456.9,Govt,2025-08-29T09:28:41
+PH195,Kohima,ORS,Diarrhea,34,371.29,Govt,2025-09-13T17:55:41
+PH339,Shillong,Electrolyte Powder,Cholera,32,213.53,Urban,2025-09-22T05:43:41
+PH695,Kohima,Antibiotics,Typhoid,19,79.38,Urban,2025-09-27T06:03:41
+PH324,West Khasi Hills,Anti-diarrheal,Diarrhea,3,442.04,Private,2025-09-23T14:05:41
+PH709,West Khasi Hills,Antibiotics,Typhoid,18,380.79,Urban,2025-09-04T14:36:41
+PH422,Imphal East,ORS,Diarrhea,6,16.57,Rural,2025-09-07T21:54:41
+PH522,Sonitpur,Antibiotics,Typhoid,30,178.11,Private,2025-09-12T17:41:41
+PH714,Kohima,Electrolyte Powder,Cholera,31,326.34,Private,2025-08-27T18:07:41
+PH621,Imphal East,ORS,Diarrhea,28,34.46,Private,2025-09-13T01:21:41
+PH788,West Khasi Hills,Anti-diarrheal,Diarrhea,10,88.54,Rural,2025-09-23T06:25:41
+PH434,West Khasi Hills,Probiotics,Dysentery,48,63.75,Private,2025-09-06T09:12:41
+PH229,Shillong,Probiotics,Dysentery,17,431.17,Urban,2025-09-08T06:46:41
+PH387,Dibrugarh,Anti-diarrheal,Diarrhea,58,154.91,Urban,2025-08-30T15:45:41
+PH502,Mokokchung,Probiotics,Dysentery,48,138.81,Govt,2025-09-18T23:08:41
+PH345,Aizawl,Anti-diarrheal,Diarrhea,7,247.11,Govt,2025-09-19T08:40:41
+PH363,Dibrugarh,Probiotics,Dysentery,29,337.52,Private,2025-09-01T00:24:41
+PH398,West Khasi Hills,Anti-diarrheal,Diarrhea,24,87.34,Private,2025-08-29T23:49:41
+PH344,Kamrup,Probiotics,Dysentery,20,110.12,Urban,2025-09-16T22:01:41
+PH295,Kamrup,Paracetamol,Fever,2,322.95,Rural,2025-08-27T21:58:41
+PH507,Imphal West,Antibiotics,Typhoid,44,409.83,Rural,2025-09-19T07:52:41
+PH143,Kohima,Paracetamol,Fever,50,488.18,Govt,2025-08-29T00:45:41
+PH978,West Khasi Hills,Paracetamol,Fever,17,143.18,Govt,2025-08-30T08:21:41
+PH410,Dibrugarh,Antibiotics,Typhoid,72,112.3,Rural,2025-08-30T19:58:41
+PH972,Ri-Bhoi,Paracetamol,Fever,6,341.5,Urban,2025-08-30T23:14:41
+PH749,East Khasi Hills,Anti-diarrheal,Diarrhea,17,365.33,Rural,2025-09-02T13:25:41
+PH465,Ri-Bhoi,Anti-diarrheal,Diarrhea,30,483.91,Rural,2025-09-07T00:39:41
+PH407,Kohima,Probiotics,Dysentery,4,483.84,Urban,2025-09-17T23:54:41
+PH383,Dibrugarh,Electrolyte Powder,Cholera,29,446.75,Govt,2025-09-22T06:04:41
+PH641,Kamrup,Antibiotics,Typhoid,39,357.47,Rural,2025-09-08T01:46:41
+PH686,Dibrugarh,Paracetamol,Fever,7,256.81,Govt,2025-09-05T14:59:41
+PH723,Kamrup,Probiotics,Dysentery,107,86.44,Rural,2025-08-27T22:37:41
+PH845,Aizawl,Electrolyte Powder,Cholera,12,186.15,Rural,2025-08-30T22:30:41
+PH670,Cachar,Antibiotics,Typhoid,5,359.27,Private,2025-09-04T15:00:41
+PH547,Shillong,Paracetamol,Fever,24,154.23,Private,2025-09-05T14:05:41
+PH633,Kohima,ORS,Diarrhea,33,165.15,Govt,2025-09-14T01:46:41
+PH410,Dibrugarh,ORS,Diarrhea,55,203.42,Govt,2025-09-01T09:41:41
+PH121,Dibrugarh,Paracetamol,Fever,2,246.68,Rural,2025-09-08T04:51:41
+PH951,Barpeta,Antibiotics,Typhoid,27,131.48,Rural,2025-09-18T02:50:41
+PH836,Imphal West,ORS,Diarrhea,43,155.24,Govt,2025-09-14T14:26:41
+PH444,Jorhat,Probiotics,Dysentery,34,366.66,Govt,2025-09-11T16:03:41
+PH153,Dibrugarh,Antibiotics,Typhoid,46,326.48,Urban,2025-09-17T03:36:41
+PH902,Barpeta,ORS,Diarrhea,21,481.87,Rural,2025-09-24T16:24:41
+PH283,Mokokchung,Electrolyte Powder,Cholera,23,384.16,Urban,2025-09-24T21:20:41
+PH155,Aizawl,ORS,Diarrhea,29,201.82,Urban,2025-08-31T12:09:41
+PH317,Mokokchung,ORS,Diarrhea,10,150.76,Urban,2025-09-21T05:03:41
+PH939,Ri-Bhoi,Antibiotics,Typhoid,42,110.5,Rural,2025-09-18T08:01:41
+PH145,Kamrup,ORS,Diarrhea,110,59.6,Govt,2025-08-29T23:13:41
+PH759,Ri-Bhoi,Anti-diarrheal,Diarrhea,9,165.24,Rural,2025-09-11T08:23:41
+PH418,Shillong,Probiotics,Dysentery,24,341.92,Govt,2025-09-13T13:26:41
+PH275,Cachar,Probiotics,Dysentery,29,266.4,Private,2025-09-10T15:34:41
+PH476,Kohima,ORS,Diarrhea,10,299.96,Urban,2025-09-24T03:19:41
+PH990,Jorhat,Anti-diarrheal,Diarrhea,34,101.09,Private,2025-09-09T20:31:41
+PH701,West Khasi Hills,Electrolyte Powder,Cholera,49,98.12,Govt,2025-09-26T01:51:41
+PH554,Imphal East,Paracetamol,Fever,2,276.9,Private,2025-09-21T11:14:41
+PH732,Imphal West,Paracetamol,Fever,26,231.01,Urban,2025-09-25T06:10:41
+PH405,West Khasi Hills,Electrolyte Powder,Cholera,40,147.67,Private,2025-09-21T10:52:41
+PH117,Cachar,Electrolyte Powder,Cholera,2,151.92,Rural,2025-09-02T03:45:41
+PH170,East Khasi Hills,Electrolyte Powder,Cholera,31,78.44,Private,2025-09-24T06:22:41
+PH114,Aizawl,Electrolyte Powder,Cholera,50,361.28,Govt,2025-09-23T23:17:41
+PH422,Ri-Bhoi,Anti-diarrheal,Diarrhea,9,256.58,Rural,2025-09-14T23:10:41
+PH793,Imphal East,Anti-diarrheal,Diarrhea,17,408.93,Private,2025-09-17T19:03:41
+PH679,Ri-Bhoi,Electrolyte Powder,Cholera,7,352.81,Govt,2025-09-13T22:32:41
+PH637,Sonitpur,Probiotics,Dysentery,13,295.61,Rural,2025-09-13T02:35:41
+PH574,Jorhat,Anti-diarrheal,Diarrhea,14,90.28,Urban,2025-08-29T21:16:41
+PH585,Sonitpur,ORS,Diarrhea,8,319.86,Govt,2025-09-24T17:03:41
+PH794,Ri-Bhoi,Probiotics,Dysentery,20,58.33,Rural,2025-09-13T20:54:41
+PH416,West Khasi Hills,Probiotics,Dysentery,6,466.97,Urban,2025-09-23T03:30:41
+PH283,Aizawl,Paracetamol,Fever,3,208.57,Private,2025-09-06T23:22:41
+PH876,Cachar,Anti-diarrheal,Diarrhea,27,76.81,Private,2025-09-05T07:15:41
+PH343,Dibrugarh,Antibiotics,Typhoid,26,419.81,Rural,2025-09-02T06:57:41
+PH721,Cachar,Paracetamol,Fever,27,204.95,Govt,2025-09-20T18:10:41
+PH529,Ri-Bhoi,Anti-diarrheal,Diarrhea,50,123.27,Urban,2025-09-20T05:25:41
+PH944,Sonitpur,Probiotics,Dysentery,23,396.54,Govt,2025-09-14T02:24:41
+PH771,Imphal West,Anti-diarrheal,Diarrhea,40,49.54,Rural,2025-08-27T13:09:41
+PH129,Ri-Bhoi,Antibiotics,Typhoid,7,92.66,Urban,2025-09-07T00:55:41
+PH375,Cachar,Anti-diarrheal,Diarrhea,37,494.81,Rural,2025-09-01T23:18:41
+PH197,West Khasi Hills,Paracetamol,Fever,19,115.13,Rural,2025-09-10T22:12:41
+PH357,East Khasi Hills,ORS,Diarrhea,38,52.63,Urban,2025-09-10T21:25:41
+PH950,Aizawl,Paracetamol,Fever,20,364.4,Urban,2025-09-23T03:07:41
+PH670,Imphal West,Paracetamol,Fever,24,52.58,Govt,2025-08-28T16:31:41
+PH442,Mokokchung,Probiotics,Dysentery,7,226.29,Rural,2025-09-04T04:32:41
+PH592,East Khasi Hills,Antibiotics,Typhoid,37,407.75,Govt,2025-09-02T01:11:41
+PH375,Dibrugarh,Electrolyte Powder,Cholera,32,92.48,Rural,2025-09-06T17:31:41
+PH873,Ri-Bhoi,Probiotics,Dysentery,44,354.74,Urban,2025-09-12T04:26:41
+PH945,East Khasi Hills,Anti-diarrheal,Diarrhea,21,174.17,Private,2025-09-12T04:36:41
+PH511,Ri-Bhoi,Probiotics,Dysentery,26,293.46,Govt,2025-08-30T20:06:41
+PH598,Imphal East,Antibiotics,Typhoid,21,324.86,Private,2025-09-09T16:54:41
+PH481,Kohima,ORS,Diarrhea,36,272.93,Govt,2025-09-23T06:21:41
+PH857,Kamrup,Probiotics,Dysentery,3,395.05,Urban,2025-09-25T17:18:41
+PH624,West Khasi Hills,Probiotics,Dysentery,47,233.84,Urban,2025-09-25T08:56:41
+PH373,Sonitpur,Paracetamol,Fever,25,396.52,Rural,2025-09-13T04:28:41
+PH715,Dibrugarh,Electrolyte Powder,Cholera,43,108.37,Urban,2025-09-14T03:06:41
+PH271,Kohima,Antibiotics,Typhoid,49,158.63,Private,2025-09-17T07:38:41
+PH365,East Khasi Hills,Anti-diarrheal,Diarrhea,41,34.44,Private,2025-09-24T09:25:41
+PH192,Mokokchung,ORS,Diarrhea,27,466.81,Govt,2025-09-21T17:46:41
+PH717,Cachar,Paracetamol,Fever,9,50.31,Rural,2025-09-25T20:49:41
+PH499,Sonitpur,Anti-diarrheal,Diarrhea,20,261.96,Urban,2025-09-09T08:42:41
+PH806,Imphal East,Paracetamol,Fever,30,42.51,Rural,2025-08-27T13:00:41
+PH256,Imphal West,Antibiotics,Typhoid,22,88.06,Private,2025-08-27T23:28:41
+PH338,Cachar,Probiotics,Dysentery,13,318.3,Rural,2025-08-31T23:18:41
+PH684,Dibrugarh,Paracetamol,Fever,2,125.28,Private,2025-09-22T12:50:41
+PH188,Cachar,Paracetamol,Fever,34,199.71,Govt,2025-08-31T08:20:41
+PH501,Aizawl,Paracetamol,Fever,27,227.35,Govt,2025-09-25T05:59:41
+PH640,Dibrugarh,Anti-diarrheal,Diarrhea,69,14.7,Private,2025-09-14T19:53:41
+PH786,Barpeta,ORS,Diarrhea,34,389.4,Rural,2025-08-30T15:34:41
+PH864,West Khasi Hills,Electrolyte Powder,Cholera,50,93.53,Private,2025-08-31T15:58:41
+PH989,Imphal West,Probiotics,Dysentery,38,384.87,Urban,2025-09-21T17:00:41
+PH260,Aizawl,Electrolyte Powder,Cholera,39,140.96,Private,2025-08-28T18:16:41
+PH763,Dibrugarh,Antibiotics,Typhoid,109,318.02,Private,2025-08-31T16:35:41
+PH770,Kohima,Electrolyte Powder,Cholera,6,52.38,Urban,2025-09-22T15:40:41
+PH969,Jorhat,Probiotics,Dysentery,18,396.18,Urban,2025-09-18T01:24:41
+PH815,Barpeta,Paracetamol,Fever,4,142.64,Govt,2025-08-28T06:08:41
+PH830,Shillong,Paracetamol,Fever,30,498.69,Urban,2025-09-22T14:39:41
+PH389,Imphal East,Antibiotics,Typhoid,7,163.61,Rural,2025-09-12T05:25:41
+PH395,Mokokchung,Probiotics,Dysentery,5,398.57,Rural,2025-08-27T18:50:41
+PH340,Sonitpur,Probiotics,Dysentery,27,413.62,Govt,2025-09-17T02:59:41
+PH439,Sonitpur,Paracetamol,Fever,18,315.3,Rural,2025-09-22T11:16:41
+PH661,Aizawl,Anti-diarrheal,Diarrhea,15,443.91,Private,2025-08-30T02:44:41
+PH260,Jorhat,ORS,Diarrhea,8,286.62,Urban,2025-09-01T22:02:41
+PH826,Kohima,Antibiotics,Typhoid,45,244.28,Rural,2025-08-30T00:35:41
+PH473,Ri-Bhoi,Paracetamol,Fever,41,440.99,Urban,2025-09-21T06:39:41
+PH633,Aizawl,Probiotics,Dysentery,21,88.71,Govt,2025-09-14T06:57:41
+PH830,West Khasi Hills,Antibiotics,Typhoid,10,71.08,Private,2025-09-25T00:00:41
+PH381,Aizawl,Antibiotics,Typhoid,29,234.33,Urban,2025-09-02T03:15:41
+PH891,Dibrugarh,Anti-diarrheal,Diarrhea,18,249.13,Rural,2025-09-26T08:41:41
+PH921,Imphal East,Antibiotics,Typhoid,8,448.56,Rural,2025-09-15T19:15:41
+PH402,Jorhat,Probiotics,Dysentery,31,473.21,Urban,2025-08-31T18:20:41
+PH936,Ri-Bhoi,Probiotics,Dysentery,30,46.14,Urban,2025-08-27T12:07:41
+PH598,Mokokchung,ORS,Diarrhea,37,164.03,Rural,2025-08-29T01:49:41
+PH750,Kamrup,ORS,Diarrhea,38,354.0,Govt,2025-09-22T12:57:41
+PH988,Jorhat,Probiotics,Dysentery,43,103.49,Private,2025-09-05T03:07:41
+PH158,Barpeta,Anti-diarrheal,Diarrhea,9,331.8,Rural,2025-09-07T08:14:41
+PH335,Cachar,Electrolyte Powder,Cholera,22,174.32,Govt,2025-09-20T06:52:41
+PH122,Imphal East,ORS,Diarrhea,4,296.42,Govt,2025-08-28T12:19:41
+PH153,Aizawl,Anti-diarrheal,Diarrhea,39,239.09,Govt,2025-09-12T12:57:41
+PH569,Kohima,Antibiotics,Typhoid,45,413.02,Private,2025-09-17T15:04:41
+PH215,Imphal West,Antibiotics,Typhoid,22,119.07,Govt,2025-09-22T05:04:41
+PH654,West Khasi Hills,ORS,Diarrhea,12,158.89,Urban,2025-09-07T14:45:41
+PH928,Jorhat,Probiotics,Dysentery,8,266.11,Urban,2025-09-03T00:07:41
+PH572,Kamrup,ORS,Diarrhea,14,233.5,Rural,2025-09-16T10:39:41
+PH711,Imphal West,Antibiotics,Typhoid,45,347.23,Rural,2025-09-27T06:02:41
+PH509,Dibrugarh,Antibiotics,Typhoid,22,167.85,Urban,2025-09-04T21:44:41
+PH970,Barpeta,Anti-diarrheal,Diarrhea,45,337.37,Private,2025-09-07T08:52:41
+PH204,Ri-Bhoi,ORS,Diarrhea,23,263.48,Govt,2025-09-13T06:21:41
+PH579,Barpeta,Anti-diarrheal,Diarrhea,33,32.96,Rural,2025-08-31T01:38:41
+PH445,East Khasi Hills,Anti-diarrheal,Diarrhea,46,167.8,Private,2025-09-04T10:22:41
+PH392,Jorhat,ORS,Diarrhea,23,38.59,Private,2025-09-25T15:00:41
+PH624,Sonitpur,Paracetamol,Fever,22,92.28,Urban,2025-09-20T14:58:41
+PH610,Imphal East,Electrolyte Powder,Cholera,30,497.76,Govt,2025-09-14T08:53:41
+PH739,Sonitpur,Probiotics,Dysentery,50,226.37,Rural,2025-09-25T23:41:41
+PH335,Dibrugarh,Antibiotics,Typhoid,23,297.7,Private,2025-09-06T05:33:41
+PH901,Aizawl,Electrolyte Powder,Cholera,17,482.27,Rural,2025-09-13T02:53:41
+PH221,Dibrugarh,Anti-diarrheal,Diarrhea,20,496.78,Rural,2025-08-30T08:02:41
+PH379,Ri-Bhoi,Paracetamol,Fever,41,424.3,Rural,2025-09-22T04:11:41
+PH267,East Khasi Hills,Antibiotics,Typhoid,36,161.51,Rural,2025-09-07T13:52:41
+PH264,Kamrup,Electrolyte Powder,Cholera,43,163.06,Urban,2025-09-23T20:15:41
+PH988,Sonitpur,ORS,Diarrhea,18,121.73,Govt,2025-09-06T18:12:41
+PH521,Kamrup,Electrolyte Powder,Cholera,29,112.2,Govt,2025-08-29T10:36:41
+PH448,Cachar,Anti-diarrheal,Diarrhea,11,386.94,Urban,2025-09-08T01:30:41
+PH469,Imphal West,Paracetamol,Fever,35,34.7,Govt,2025-08-30T15:31:41
+PH992,Mokokchung,Paracetamol,Fever,26,360.89,Private,2025-08-30T04:40:41
+PH505,Kamrup,Anti-diarrheal,Diarrhea,20,88.79,Private,2025-09-21T18:56:41
+PH462,Ri-Bhoi,ORS,Diarrhea,4,110.71,Urban,2025-09-17T02:40:41
+PH239,Dibrugarh,ORS,Diarrhea,37,91.67,Urban,2025-09-21T09:33:41
+PH491,Ri-Bhoi,Paracetamol,Fever,4,121.07,Private,2025-09-03T16:49:41
+PH623,Jorhat,Antibiotics,Typhoid,20,59.94,Rural,2025-09-27T00:24:41
+PH911,Jorhat,ORS,Diarrhea,26,329.71,Govt,2025-09-16T20:15:41
+PH770,West Khasi Hills,Paracetamol,Fever,32,142.36,Rural,2025-08-31T09:57:41
+PH786,Ri-Bhoi,Antibiotics,Typhoid,6,365.0,Urban,2025-09-18T06:58:41
+PH189,West Khasi Hills,Paracetamol,Fever,19,358.45,Govt,2025-09-12T20:34:41
+PH285,Aizawl,Paracetamol,Fever,34,253.51,Rural,2025-09-10T10:07:41
+PH234,West Khasi Hills,Antibiotics,Typhoid,18,388.43,Private,2025-09-01T11:15:41
+PH773,Barpeta,ORS,Diarrhea,18,497.04,Govt,2025-09-01T11:15:41
+PH420,Mokokchung,ORS,Diarrhea,44,336.93,Private,2025-09-11T09:20:41
+PH196,Imphal West,Paracetamol,Fever,17,193.34,Govt,2025-09-02T22:59:41
+PH755,Barpeta,Antibiotics,Typhoid,7,429.09,Rural,2025-09-05T23:16:41
+PH170,Mokokchung,Paracetamol,Fever,16,425.61,Urban,2025-09-15T05:09:41
+PH274,Imphal West,Electrolyte Powder,Cholera,38,29.24,Rural,2025-09-19T16:19:41
+PH853,Jorhat,Paracetamol,Fever,26,134.61,Rural,2025-08-28T15:10:41
+PH173,Kohima,Probiotics,Dysentery,40,399.97,Rural,2025-09-09T03:05:41
+PH387,Kohima,Electrolyte Powder,Cholera,26,34.37,Private,2025-09-18T01:13:41
+PH476,Kamrup,Probiotics,Dysentery,119,90.54,Urban,2025-09-01T02:16:41
+PH836,Cachar,Antibiotics,Typhoid,50,454.49,Rural,2025-09-21T13:28:41
+PH128,Cachar,Paracetamol,Fever,40,489.0,Rural,2025-09-08T21:29:41
+PH749,Aizawl,Anti-diarrheal,Diarrhea,29,155.3,Private,2025-09-26T08:27:41
+PH945,Ri-Bhoi,Probiotics,Dysentery,38,264.29,Private,2025-09-19T10:11:41
+PH860,Ri-Bhoi,Probiotics,Dysentery,40,171.35,Govt,2025-09-01T12:20:41
+PH217,Kamrup,Electrolyte Powder,Cholera,109,56.64,Urban,2025-09-06T19:01:41
+PH221,Imphal East,Antibiotics,Typhoid,5,381.85,Urban,2025-09-14T17:21:41
+PH689,Barpeta,Anti-diarrheal,Diarrhea,1,44.62,Govt,2025-09-06T05:45:41
+PH640,Dibrugarh,Paracetamol,Fever,48,406.94,Private,2025-09-05T18:54:41
+PH681,West Khasi Hills,Paracetamol,Fever,30,291.43,Rural,2025-09-19T19:01:41
+PH553,East Khasi Hills,Electrolyte Powder,Cholera,2,360.89,Urban,2025-09-09T19:36:41
+PH827,Aizawl,Probiotics,Dysentery,16,31.8,Govt,2025-09-03T02:28:41
+PH774,East Khasi Hills,Electrolyte Powder,Cholera,26,360.75,Govt,2025-09-08T07:14:41
+PH331,Sonitpur,Probiotics,Dysentery,11,216.36,Private,2025-08-28T20:18:41
+PH738,Aizawl,Electrolyte Powder,Cholera,20,159.64,Urban,2025-09-05T08:55:41
+PH737,East Khasi Hills,Anti-diarrheal,Diarrhea,5,275.95,Rural,2025-09-26T23:52:41
+PH775,Ri-Bhoi,Anti-diarrheal,Diarrhea,10,315.61,Urban,2025-08-29T06:58:41
+PH564,Cachar,Antibiotics,Typhoid,17,391.67,Rural,2025-08-31T04:21:41
+PH419,Barpeta,Probiotics,Dysentery,23,136.32,Private,2025-09-09T06:21:41
+PH852,Kohima,Electrolyte Powder,Cholera,9,241.4,Urban,2025-09-04T11:48:41
+PH353,Kohima,Probiotics,Dysentery,23,458.26,Private,2025-09-25T02:16:41
+PH829,Jorhat,Probiotics,Dysentery,25,78.37,Private,2025-09-08T12:23:41
+PH346,East Khasi Hills,Anti-diarrheal,Diarrhea,7,52.9,Rural,2025-09-15T10:48:41
+PH504,Cachar,Probiotics,Dysentery,39,476.32,Govt,2025-09-07T13:20:41
+PH304,Dibrugarh,ORS,Diarrhea,2,93.11,Urban,2025-09-18T16:35:41
+PH365,Dibrugarh,ORS,Diarrhea,15,168.95,Govt,2025-09-16T17:42:41
+PH895,Imphal West,Electrolyte Powder,Cholera,48,219.54,Rural,2025-09-08T10:43:41
+PH854,East Khasi Hills,Electrolyte Powder,Cholera,36,141.91,Govt,2025-09-11T21:37:41
+PH689,East Khasi Hills,Electrolyte Powder,Cholera,15,290.52,Private,2025-09-08T11:36:41
+PH519,Shillong,Probiotics,Dysentery,27,267.62,Private,2025-09-05T00:15:41
+PH466,Aizawl,Probiotics,Dysentery,14,404.85,Rural,2025-09-11T16:59:41
+PH797,Ri-Bhoi,ORS,Diarrhea,13,49.16,Rural,2025-09-04T11:14:41
+PH594,Mokokchung,Probiotics,Dysentery,30,445.46,Urban,2025-09-02T13:40:41
+PH935,Kamrup,Anti-diarrheal,Diarrhea,10,47.34,Govt,2025-08-29T19:36:41
+PH635,Dibrugarh,Paracetamol,Fever,39,347.02,Govt,2025-08-31T21:12:41
+PH996,Sonitpur,ORS,Diarrhea,24,75.77,Rural,2025-09-08T02:43:41
+PH290,Barpeta,Antibiotics,Typhoid,35,19.79,Urban,2025-09-20T00:57:41
+PH890,Imphal East,Paracetamol,Fever,40,207.99,Urban,2025-09-03T17:38:41
+PH504,West Khasi Hills,ORS,Diarrhea,45,118.06,Urban,2025-09-10T19:24:41
+PH985,Ri-Bhoi,ORS,Diarrhea,18,167.69,Govt,2025-09-12T10:33:41
+PH127,Ri-Bhoi,ORS,Diarrhea,43,102.32,Govt,2025-09-11T15:36:41
+PH650,Kamrup,Antibiotics,Typhoid,15,426.78,Urban,2025-09-09T05:51:41
+PH818,East Khasi Hills,Electrolyte Powder,Cholera,11,332.14,Govt,2025-09-04T06:23:41
+PH785,Imphal West,Electrolyte Powder,Cholera,29,240.88,Urban,2025-08-27T14:52:41
+PH628,Cachar,Paracetamol,Fever,32,435.22,Rural,2025-09-24T14:13:41
+PH386,Ri-Bhoi,Anti-diarrheal,Diarrhea,38,28.46,Urban,2025-09-16T22:57:41
+PH215,Dibrugarh,Electrolyte Powder,Cholera,49,225.82,Rural,2025-09-04T04:28:41
+PH280,Imphal West,Anti-diarrheal,Diarrhea,32,130.95,Govt,2025-09-27T05:54:41
+PH589,Barpeta,Probiotics,Dysentery,11,306.25,Private,2025-09-12T16:56:41
+PH138,Mokokchung,ORS,Diarrhea,38,377.09,Urban,2025-09-01T08:04:41
+PH278,Imphal East,Probiotics,Dysentery,12,215.66,Govt,2025-09-16T09:38:41
+PH852,Cachar,Antibiotics,Typhoid,4,136.59,Rural,2025-09-13T05:13:41
+PH450,Ri-Bhoi,Electrolyte Powder,Cholera,6,303.79,Urban,2025-09-23T05:36:41
+PH900,Cachar,Antibiotics,Typhoid,30,292.06,Private,2025-09-03T18:38:41
+PH595,Barpeta,Antibiotics,Typhoid,10,416.57,Private,2025-09-11T12:06:41
+PH374,Ri-Bhoi,Antibiotics,Typhoid,48,478.32,Urban,2025-09-24T15:02:41
+PH494,West Khasi Hills,Probiotics,Dysentery,17,47.68,Urban,2025-09-12T18:49:41
+PH935,Ri-Bhoi,Anti-diarrheal,Diarrhea,40,281.52,Urban,2025-09-05T22:11:41
+PH713,Mokokchung,Probiotics,Dysentery,48,38.72,Private,2025-09-16T00:21:41
+PH389,Sonitpur,Probiotics,Dysentery,1,407.06,Rural,2025-09-05T04:11:41
+PH879,Kohima,Probiotics,Dysentery,19,364.69,Private,2025-09-09T02:36:41
+PH978,Dibrugarh,Anti-diarrheal,Diarrhea,81,178.78,Private,2025-09-08T17:13:41
+PH760,East Khasi Hills,Paracetamol,Fever,23,78.48,Govt,2025-09-08T00:12:41
+PH498,Mokokchung,ORS,Diarrhea,13,289.53,Rural,2025-09-20T16:58:41
+PH968,Cachar,Electrolyte Powder,Cholera,35,400.46,Govt,2025-09-24T10:06:41
+PH532,West Khasi Hills,Paracetamol,Fever,27,382.47,Rural,2025-09-02T03:57:41
+PH577,Kamrup,ORS,Diarrhea,8,471.33,Govt,2025-09-04T09:02:41
+PH280,Imphal West,Paracetamol,Fever,13,419.18,Urban,2025-09-10T05:18:41
+PH903,Aizawl,Antibiotics,Typhoid,44,486.41,Private,2025-09-12T07:19:41
+PH289,Sonitpur,Paracetamol,Fever,32,242.73,Rural,2025-09-03T16:59:41
+PH929,Cachar,ORS,Diarrhea,4,243.49,Rural,2025-09-19T21:46:41
+PH129,Cachar,Electrolyte Powder,Cholera,26,210.56,Rural,2025-09-12T17:49:41
+PH543,Imphal East,Probiotics,Dysentery,12,356.67,Govt,2025-08-27T11:38:41
+PH369,Mokokchung,Antibiotics,Typhoid,31,262.84,Urban,2025-09-07T06:45:41
+PH662,Imphal East,Paracetamol,Fever,3,325.94,Govt,2025-09-04T23:46:41
+PH979,Kohima,Antibiotics,Typhoid,28,49.35,Rural,2025-09-24T16:50:41
+PH807,West Khasi Hills,Anti-diarrheal,Diarrhea,3,159.99,Govt,2025-09-25T01:01:41
+PH637,Ri-Bhoi,ORS,Diarrhea,35,45.5,Rural,2025-09-12T00:48:41
+PH458,Sonitpur,ORS,Diarrhea,2,264.55,Rural,2025-09-03T02:23:41
+PH124,Cachar,Probiotics,Dysentery,16,39.81,Rural,2025-09-22T05:26:41
+PH129,Barpeta,Antibiotics,Typhoid,34,187.85,Private,2025-09-18T20:09:41
+PH349,Sonitpur,Probiotics,Dysentery,9,481.99,Urban,2025-09-27T07:34:41
+PH831,Jorhat,ORS,Diarrhea,16,78.15,Private,2025-09-10T06:36:41
+PH139,Kohima,Probiotics,Dysentery,38,15.33,Govt,2025-09-27T09:31:41
+PH274,Aizawl,Anti-diarrheal,Diarrhea,4,39.22,Rural,2025-09-05T16:35:41
+PH636,East Khasi Hills,Probiotics,Dysentery,17,263.09,Govt,2025-09-21T22:28:41
+PH339,East Khasi Hills,Probiotics,Dysentery,21,481.07,Rural,2025-08-30T15:35:41
+PH209,Imphal East,Paracetamol,Fever,28,383.15,Rural,2025-09-24T09:24:41
+PH631,Jorhat,Probiotics,Dysentery,10,377.67,Private,2025-08-30T08:11:41
+PH465,East Khasi Hills,Antibiotics,Typhoid,36,403.12,Private,2025-09-12T02:24:41
+PH258,Jorhat,ORS,Diarrhea,14,98.31,Rural,2025-09-08T18:31:41
+PH837,Sonitpur,Paracetamol,Fever,12,208.21,Govt,2025-09-12T06:28:41
+PH774,West Khasi Hills,Anti-diarrheal,Diarrhea,4,396.03,Private,2025-09-06T17:50:41
+PH150,Sonitpur,Antibiotics,Typhoid,19,211.87,Rural,2025-09-13T21:27:41
+PH576,Dibrugarh,Antibiotics,Typhoid,71,255.78,Rural,2025-09-08T17:44:41
+PH450,Imphal East,Probiotics,Dysentery,34,74.92,Urban,2025-09-09T13:53:41
+PH376,Imphal West,Anti-diarrheal,Diarrhea,41,380.77,Rural,2025-09-20T21:42:41
+PH957,Aizawl,Paracetamol,Fever,3,139.1,Private,2025-09-23T04:52:41
+PH161,Aizawl,Probiotics,Dysentery,45,170.11,Private,2025-09-19T10:23:41
+PH667,Barpeta,Electrolyte Powder,Cholera,25,146.35,Govt,2025-09-21T16:58:41
+PH436,Mokokchung,Antibiotics,Typhoid,33,291.25,Private,2025-09-04T08:00:41
+PH881,East Khasi Hills,Antibiotics,Typhoid,21,37.03,Govt,2025-09-06T22:24:41
+PH108,East Khasi Hills,Antibiotics,Typhoid,49,227.28,Rural,2025-09-07T09:20:41
+PH815,Cachar,ORS,Diarrhea,38,40.18,Govt,2025-08-29T21:51:41
+PH476,Mokokchung,Paracetamol,Fever,14,360.36,Govt,2025-09-25T01:38:41
+PH585,Aizawl,Anti-diarrheal,Diarrhea,48,467.11,Rural,2025-09-23T19:25:41
+PH742,Jorhat,Probiotics,Dysentery,50,240.74,Urban,2025-09-26T01:20:41
+PH868,Jorhat,Antibiotics,Typhoid,2,444.11,Private,2025-09-20T14:52:41
+PH782,East Khasi Hills,Electrolyte Powder,Cholera,11,105.8,Urban,2025-08-28T00:28:41
+PH814,Kohima,Paracetamol,Fever,4,38.13,Rural,2025-09-10T01:16:41
+PH458,Imphal East,Probiotics,Dysentery,30,237.49,Private,2025-09-09T18:10:41
+PH708,West Khasi Hills,Anti-diarrheal,Diarrhea,31,437.13,Urban,2025-09-16T18:47:41
+PH476,West Khasi Hills,ORS,Diarrhea,31,440.6,Rural,2025-09-22T17:27:41
+PH454,East Khasi Hills,Anti-diarrheal,Diarrhea,25,344.87,Private,2025-08-31T10:29:41
+PH927,Ri-Bhoi,Electrolyte Powder,Cholera,22,26.16,Govt,2025-09-05T20:46:41
+PH940,Dibrugarh,Electrolyte Powder,Cholera,13,385.93,Private,2025-09-12T18:38:41
+PH863,Imphal West,Anti-diarrheal,Diarrhea,34,226.49,Private,2025-08-30T16:01:41
+PH342,Shillong,Paracetamol,Fever,12,481.14,Govt,2025-09-14T16:51:41
+PH169,Aizawl,Probiotics,Dysentery,37,365.25,Govt,2025-09-14T22:12:41
+PH352,Dibrugarh,Probiotics,Dysentery,124,173.57,Rural,2025-09-17T05:22:41
+PH840,Shillong,Paracetamol,Fever,44,359.74,Rural,2025-09-04T18:34:41
+PH342,Imphal East,Anti-diarrheal,Diarrhea,8,422.43,Rural,2025-09-26T17:02:41
+PH513,Ri-Bhoi,Electrolyte Powder,Cholera,13,215.67,Govt,2025-09-09T04:44:41
+PH809,Shillong,ORS,Diarrhea,10,256.19,Rural,2025-09-22T09:19:41
+PH946,Jorhat,Paracetamol,Fever,22,248.24,Govt,2025-09-20T14:32:41
+PH816,Shillong,Probiotics,Dysentery,22,445.95,Rural,2025-09-12T12:13:41
+PH772,Imphal East,Anti-diarrheal,Diarrhea,2,134.29,Private,2025-09-25T12:52:41
+PH842,Kamrup,Probiotics,Dysentery,22,253.38,Urban,2025-09-06T06:55:41
+PH919,Ri-Bhoi,ORS,Diarrhea,50,499.74,Rural,2025-09-23T19:37:41
+PH722,Aizawl,Antibiotics,Typhoid,13,305.83,Urban,2025-09-05T03:06:41
+PH908,Imphal East,Anti-diarrheal,Diarrhea,29,257.08,Govt,2025-09-26T12:26:41
+PH202,Imphal West,ORS,Diarrhea,2,487.73,Rural,2025-08-30T11:55:41
+PH999,Kamrup,Electrolyte Powder,Cholera,48,270.9,Govt,2025-09-26T02:08:41
+PH319,Imphal West,Electrolyte Powder,Cholera,3,28.73,Urban,2025-08-29T09:35:41
+PH856,Sonitpur,Paracetamol,Fever,12,411.88,Private,2025-09-23T09:49:41
+PH925,Aizawl,Paracetamol,Fever,30,341.71,Govt,2025-08-31T00:28:41
+PH269,Imphal West,Paracetamol,Fever,41,430.93,Urban,2025-09-02T17:58:41
+PH364,Imphal East,Anti-diarrheal,Diarrhea,19,327.43,Govt,2025-09-17T11:03:41
+PH384,Aizawl,Paracetamol,Fever,38,325.61,Govt,2025-09-24T11:37:41
+PH513,Imphal East,ORS,Diarrhea,25,345.64,Rural,2025-09-15T06:46:41
+PH776,West Khasi Hills,Electrolyte Powder,Cholera,42,124.94,Rural,2025-09-10T19:13:41
+PH276,Barpeta,Electrolyte Powder,Cholera,21,220.6,Urban,2025-09-13T14:24:41
+PH320,Imphal West,ORS,Diarrhea,16,163.3,Rural,2025-09-10T23:32:41
+PH823,Sonitpur,ORS,Diarrhea,10,144.02,Govt,2025-09-05T04:27:41
+PH768,Barpeta,ORS,Diarrhea,10,168.22,Urban,2025-09-15T13:15:41
+PH523,Imphal East,Probiotics,Dysentery,46,364.66,Govt,2025-09-06T06:55:41
+PH816,Shillong,Paracetamol,Fever,2,373.57,Urban,2025-09-24T23:06:41
+PH683,Shillong,Electrolyte Powder,Cholera,14,325.84,Rural,2025-08-29T22:08:41
+PH565,Barpeta,ORS,Diarrhea,26,165.63,Urban,2025-09-10T13:04:41
+PH778,Kamrup,Paracetamol,Fever,95,493.59,Rural,2025-09-09T22:43:41
+PH608,Mokokchung,Probiotics,Dysentery,32,316.54,Private,2025-09-24T05:40:41
+PH832,Jorhat,Paracetamol,Fever,33,41.87,Rural,2025-08-29T04:58:41
+PH898,Imphal West,Electrolyte Powder,Cholera,48,421.9,Govt,2025-09-20T02:00:41
+PH514,West Khasi Hills,Electrolyte Powder,Cholera,12,327.44,Govt,2025-08-28T23:55:41
+PH543,Barpeta,Anti-diarrheal,Diarrhea,4,490.51,Private,2025-09-04T07:37:41
+PH255,Jorhat,Electrolyte Powder,Cholera,4,297.84,Rural,2025-08-29T01:23:41
+PH792,Kamrup,Antibiotics,Typhoid,48,281.14,Urban,2025-09-17T09:05:41
+PH805,Ri-Bhoi,Probiotics,Dysentery,18,201.69,Private,2025-09-06T17:03:41
+PH563,East Khasi Hills,Electrolyte Powder,Cholera,29,117.17,Rural,2025-09-10T09:01:41
+PH835,Ri-Bhoi,Anti-diarrheal,Diarrhea,1,130.45,Rural,2025-09-27T08:57:41
+PH996,Jorhat,Probiotics,Dysentery,3,127.45,Urban,2025-09-01T05:25:41
+PH234,Shillong,Antibiotics,Typhoid,40,65.89,Urban,2025-08-29T06:31:41
+PH728,Kamrup,Antibiotics,Typhoid,45,140.47,Urban,2025-09-05T13:32:41
+PH100,Mokokchung,Anti-diarrheal,Diarrhea,3,235.3,Private,2025-09-18T09:20:41
+PH351,Jorhat,Antibiotics,Typhoid,26,102.15,Urban,2025-09-20T14:23:41
+PH809,Cachar,Electrolyte Powder,Cholera,2,165.64,Rural,2025-09-06T06:33:41
+PH326,Aizawl,ORS,Diarrhea,23,99.44,Govt,2025-09-23T23:21:41
+PH811,Barpeta,ORS,Diarrhea,27,416.78,Urban,2025-09-19T00:15:41
+PH364,Cachar,Anti-diarrheal,Diarrhea,36,142.16,Urban,2025-09-10T00:02:41
+PH534,Sonitpur,Antibiotics,Typhoid,44,461.84,Urban,2025-09-16T06:06:41
+PH874,Kohima,ORS,Diarrhea,1,475.61,Rural,2025-09-17T06:15:41
+PH480,Cachar,Probiotics,Dysentery,30,167.66,Private,2025-09-13T15:54:41
+PH595,West Khasi Hills,Antibiotics,Typhoid,32,40.22,Rural,2025-09-14T02:57:41
+PH941,Shillong,Anti-diarrheal,Diarrhea,31,116.68,Urban,2025-09-07T00:53:41
+PH857,Shillong,Anti-diarrheal,Diarrhea,42,31.93,Govt,2025-08-29T03:05:41
+PH631,East Khasi Hills,Electrolyte Powder,Cholera,6,137.45,Private,2025-09-13T15:21:41
+PH188,Shillong,Anti-diarrheal,Diarrhea,18,66.41,Private,2025-09-01T06:43:41
+PH137,Kamrup,Paracetamol,Fever,110,497.24,Urban,2025-09-12T18:01:41
+PH709,Aizawl,Anti-diarrheal,Diarrhea,50,265.23,Urban,2025-09-19T13:36:41
+PH761,Cachar,ORS,Diarrhea,39,81.54,Govt,2025-09-22T09:43:41
+PH535,Imphal East,Probiotics,Dysentery,21,492.95,Rural,2025-08-31T00:16:41
+PH308,Dibrugarh,Probiotics,Dysentery,48,56.72,Private,2025-09-21T02:42:41
+PH320,Sonitpur,Paracetamol,Fever,4,462.7,Govt,2025-09-03T08:27:41
+PH761,Imphal East,Electrolyte Powder,Cholera,38,189.12,Urban,2025-09-11T12:31:41
+PH590,Ri-Bhoi,Electrolyte Powder,Cholera,23,211.05,Rural,2025-09-16T18:49:41
+PH643,Kamrup,ORS,Diarrhea,31,419.84,Urban,2025-09-13T02:19:41
+PH437,Ri-Bhoi,Electrolyte Powder,Cholera,22,57.09,Govt,2025-09-14T23:30:41
+PH150,Ri-Bhoi,ORS,Diarrhea,49,157.14,Urban,2025-09-05T14:36:41
+PH809,Kamrup,Paracetamol,Fever,37,127.72,Urban,2025-09-15T03:42:41
+PH982,Barpeta,Anti-diarrheal,Diarrhea,13,395.78,Urban,2025-09-06T19:02:41
+PH583,Imphal East,Electrolyte Powder,Cholera,29,93.37,Urban,2025-08-31T07:22:41
+PH255,Aizawl,Paracetamol,Fever,30,244.87,Urban,2025-09-08T20:45:41
+PH454,Imphal West,Probiotics,Dysentery,34,426.56,Urban,2025-09-23T18:32:41
+PH218,Ri-Bhoi,Anti-diarrheal,Diarrhea,46,464.5,Rural,2025-09-17T03:16:41
+PH704,Sonitpur,ORS,Diarrhea,45,374.53,Govt,2025-09-01T01:37:41
+PH357,Jorhat,Electrolyte Powder,Cholera,32,412.9,Govt,2025-09-23T23:26:41
+PH976,East Khasi Hills,ORS,Diarrhea,2,203.2,Rural,2025-09-14T00:15:41
+PH712,Dibrugarh,Anti-diarrheal,Diarrhea,26,468.57,Govt,2025-09-25T02:04:41
+PH845,Mokokchung,Anti-diarrheal,Diarrhea,13,451.74,Private,2025-09-05T16:24:41
+PH319,Barpeta,Antibiotics,Typhoid,5,378.96,Private,2025-09-16T21:33:41
+PH874,Imphal East,Anti-diarrheal,Diarrhea,28,322.46,Rural,2025-09-09T00:26:41
+PH790,Kohima,Anti-diarrheal,Diarrhea,22,18.36,Govt,2025-09-21T01:00:41
+PH684,Barpeta,Anti-diarrheal,Diarrhea,15,21.51,Rural,2025-09-23T13:12:41
+PH950,Shillong,Anti-diarrheal,Diarrhea,20,42.15,Govt,2025-09-21T19:23:41
+PH563,Ri-Bhoi,Electrolyte Powder,Cholera,41,403.69,Urban,2025-08-29T22:17:41
+PH380,Imphal East,Antibiotics,Typhoid,31,458.38,Rural,2025-09-05T22:41:41
+PH873,Ri-Bhoi,Anti-diarrheal,Diarrhea,30,185.44,Rural,2025-09-18T01:48:41
+PH836,Dibrugarh,Anti-diarrheal,Diarrhea,12,94.78,Govt,2025-09-06T09:43:41
+PH745,East Khasi Hills,Anti-diarrheal,Diarrhea,15,259.65,Private,2025-09-14T02:37:41
+PH936,Aizawl,Probiotics,Dysentery,16,480.52,Private,2025-09-18T23:13:41
+PH150,Imphal East,Antibiotics,Typhoid,3,468.82,Govt,2025-09-09T07:45:41
+PH306,Aizawl,Antibiotics,Typhoid,13,243.54,Private,2025-09-25T08:32:41
+PH580,Imphal East,Anti-diarrheal,Diarrhea,34,179.22,Urban,2025-09-24T09:35:41
+PH825,Dibrugarh,Anti-diarrheal,Diarrhea,19,275.88,Private,2025-09-04T14:36:41
+PH144,East Khasi Hills,ORS,Diarrhea,3,395.13,Urban,2025-09-07T04:28:41
+PH539,Kohima,Paracetamol,Fever,18,444.69,Govt,2025-09-26T23:28:41
+PH900,Dibrugarh,Probiotics,Dysentery,16,316.89,Govt,2025-09-15T07:12:41
+PH249,East Khasi Hills,Electrolyte Powder,Cholera,27,287.66,Private,2025-09-01T11:42:41
+PH623,East Khasi Hills,Anti-diarrheal,Diarrhea,27,477.7,Rural,2025-08-29T14:19:41
+PH181,Ri-Bhoi,Probiotics,Dysentery,33,164.21,Rural,2025-09-16T15:50:41
+PH631,Ri-Bhoi,ORS,Diarrhea,23,359.35,Urban,2025-09-04T08:41:41
+PH458,East Khasi Hills,Paracetamol,Fever,34,142.65,Rural,2025-09-07T19:27:41
+PH217,Cachar,Paracetamol,Fever,22,452.44,Urban,2025-08-29T18:37:41
+PH366,Kohima,Paracetamol,Fever,22,111.76,Private,2025-08-31T00:11:41
+PH734,Dibrugarh,Antibiotics,Typhoid,105,35.13,Govt,2025-08-28T15:25:41
+PH902,Barpeta,Electrolyte Powder,Cholera,16,55.88,Private,2025-09-03T21:18:41
+PH744,Mokokchung,Electrolyte Powder,Cholera,22,181.97,Rural,2025-09-03T04:25:41
+PH195,Barpeta,Probiotics,Dysentery,6,186.82,Urban,2025-09-11T00:26:41
+PH590,Kohima,Probiotics,Dysentery,47,201.3,Private,2025-09-12T00:57:41
+PH832,Imphal West,Probiotics,Dysentery,16,202.32,Rural,2025-09-27T06:50:41
+PH131,West Khasi Hills,Paracetamol,Fever,7,15.42,Govt,2025-09-16T18:53:41
+PH341,Cachar,Antibiotics,Typhoid,39,37.29,Govt,2025-09-21T11:43:41
+PH878,Jorhat,Paracetamol,Fever,38,488.88,Urban,2025-09-24T16:16:41
+PH395,Jorhat,Antibiotics,Typhoid,31,282.52,Private,2025-09-24T11:48:41
+PH407,Ri-Bhoi,Anti-diarrheal,Diarrhea,3,261.72,Rural,2025-09-09T06:21:41
+PH759,Imphal West,Anti-diarrheal,Diarrhea,49,377.93,Rural,2025-09-21T16:30:41
+PH137,Ri-Bhoi,ORS,Diarrhea,37,498.6,Govt,2025-09-22T15:17:41
+PH510,Aizawl,Probiotics,Dysentery,4,254.68,Private,2025-09-18T02:11:41
+PH949,Kohima,Paracetamol,Fever,31,217.15,Urban,2025-08-31T09:12:41
+PH364,Sonitpur,Paracetamol,Fever,20,193.31,Urban,2025-09-22T04:25:41
+PH308,East Khasi Hills,Paracetamol,Fever,10,385.11,Urban,2025-08-29T23:33:41
+PH269,Kamrup,ORS,Diarrhea,18,190.73,Govt,2025-09-24T05:52:41
+PH143,Kohima,Antibiotics,Typhoid,13,195.44,Rural,2025-09-05T14:57:41
+PH725,Barpeta,Electrolyte Powder,Cholera,15,45.64,Rural,2025-09-09T17:23:41
+PH738,Imphal West,Electrolyte Powder,Cholera,46,361.25,Rural,2025-09-25T22:32:41
+PH208,Imphal West,ORS,Diarrhea,1,484.5,Urban,2025-09-14T03:36:41
+PH335,East Khasi Hills,Antibiotics,Typhoid,3,194.83,Govt,2025-09-07T14:14:41
+PH300,Jorhat,Paracetamol,Fever,32,254.55,Private,2025-09-06T12:52:41
+PH840,Imphal East,Antibiotics,Typhoid,25,146.05,Urban,2025-09-03T02:26:41
+PH762,Dibrugarh,Antibiotics,Typhoid,47,116.78,Urban,2025-09-06T09:34:41
+PH537,Jorhat,Electrolyte Powder,Cholera,22,138.55,Govt,2025-09-11T17:41:41
+PH446,Imphal West,Electrolyte Powder,Cholera,37,206.86,Private,2025-09-26T14:21:41
+PH448,Cachar,Antibiotics,Typhoid,48,293.29,Urban,2025-09-24T08:17:41
+PH503,Imphal East,Anti-diarrheal,Diarrhea,17,483.45,Urban,2025-09-03T02:10:41
+PH246,West Khasi Hills,Electrolyte Powder,Cholera,43,389.49,Rural,2025-08-29T01:46:41
+PH231,Barpeta,ORS,Diarrhea,37,95.08,Private,2025-09-26T12:35:41
+PH129,West Khasi Hills,Electrolyte Powder,Cholera,22,38.68,Urban,2025-09-04T09:10:41
+PH770,West Khasi Hills,Probiotics,Dysentery,36,416.86,Govt,2025-09-04T13:32:41
+PH171,West Khasi Hills,Paracetamol,Fever,32,135.33,Rural,2025-08-31T14:28:41
+PH415,West Khasi Hills,Electrolyte Powder,Cholera,22,74.77,Govt,2025-09-23T00:16:41
+PH550,Dibrugarh,Electrolyte Powder,Cholera,8,385.5,Urban,2025-09-24T20:47:41
+PH159,Imphal East,ORS,Diarrhea,18,497.47,Govt,2025-09-26T14:23:41
+PH224,Ri-Bhoi,Probiotics,Dysentery,1,79.52,Private,2025-08-30T21:04:41
+PH723,Mokokchung,Electrolyte Powder,Cholera,25,187.59,Private,2025-09-01T13:21:41
+PH817,Jorhat,Antibiotics,Typhoid,34,274.8,Govt,2025-08-28T12:38:41
+PH405,Dibrugarh,Electrolyte Powder,Cholera,50,226.34,Rural,2025-09-14T04:54:41
+PH403,Sonitpur,Antibiotics,Typhoid,46,425.8,Private,2025-09-18T01:44:41
+PH115,Imphal East,Antibiotics,Typhoid,38,173.13,Private,2025-09-23T00:29:41
+PH178,Barpeta,ORS,Diarrhea,38,219.24,Govt,2025-08-31T11:12:41
+PH715,Imphal East,Antibiotics,Typhoid,32,288.83,Private,2025-08-28T06:39:41
+PH818,Sonitpur,Probiotics,Dysentery,28,262.14,Govt,2025-08-31T02:45:41
+PH620,Cachar,Antibiotics,Typhoid,47,55.03,Urban,2025-09-10T20:48:41
+PH264,West Khasi Hills,Electrolyte Powder,Cholera,26,35.03,Govt,2025-09-18T05:09:41
+PH561,Jorhat,Anti-diarrheal,Diarrhea,50,200.08,Private,2025-09-02T07:12:41
+PH402,Ri-Bhoi,ORS,Diarrhea,35,10.93,Urban,2025-09-17T09:33:41
+PH124,Kamrup,Anti-diarrheal,Diarrhea,2,264.02,Rural,2025-09-26T06:50:41
+PH963,East Khasi Hills,Electrolyte Powder,Cholera,37,120.28,Govt,2025-09-16T05:02:41
+PH193,East Khasi Hills,Antibiotics,Typhoid,40,452.81,Urban,2025-09-23T08:29:41
+PH190,Mokokchung,Electrolyte Powder,Cholera,32,28.3,Urban,2025-09-01T20:47:41
+PH847,Aizawl,ORS,Diarrhea,48,396.32,Govt,2025-09-03T14:35:41
+PH648,Imphal East,Electrolyte Powder,Cholera,46,375.1,Private,2025-09-03T04:15:41
+PH452,Sonitpur,Antibiotics,Typhoid,41,155.63,Urban,2025-09-21T22:41:41
+PH877,Sonitpur,ORS,Diarrhea,21,236.85,Private,2025-09-19T01:42:41
+PH516,West Khasi Hills,Paracetamol,Fever,33,409.93,Private,2025-09-24T05:57:41
+PH638,Dibrugarh,Anti-diarrheal,Diarrhea,60,471.77,Urban,2025-09-25T10:06:41

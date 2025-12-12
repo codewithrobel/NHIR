@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Global utilities */
+.glass-card {
+    @apply bg-white/70 backdrop-blur-lg border border-slate-200/50 rounded-2xl shadow-xl p-5;
+  }
+.dropdown-portal {
+  position: relative;
+  z-index: 9999;
+}
+
+  
+  .section-title {
+    @apply text-slate-700 font-semibold mb-3 text-lg flex items-center gap-2;
+  }
+  
+/* Layout: fixed sidebar shell */
+.app-shell { @apply flex min-h-screen; }
+.app-sidebar { @apply fixed left-0 top-0 bottom-0 w-64 z-50; }
+.app-content { margin-left: 16rem; }
+  

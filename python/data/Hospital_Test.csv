@@ -1,0 +1,1501 @@
+patientId,district,hospitalId,doctorId,age,gender,symptoms,diagnosis,severity,reportedBy,outcome,visitDate
+P0001,Barpeta,H419,D1066,40,Other,Abdominal pain,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-24T08:24:41
+P0002,Jorhat,H974,D8590,89,Other,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-26T07:52:41
+P0003,Barpeta,H487,D8360,78,Male,Watery diarrhea,Cholera,High,Clinic,Recovered,2025-09-17T22:46:41
+P0004,Imphal East,H504,D9721,26,Male,Abdominal pain,Typhoid,High,Hospital,Hospitalized,2025-09-03T04:11:41
+P0005,Shillong,H276,D2776,59,Other,Fever,Dysentery,High,Clinic,Hospitalized,2025-09-08T19:27:41
+P0006,Jorhat,H412,D4654,82,Other,Abdominal pain,Dysentery,Medium,Clinic,Hospitalized,2025-09-06T12:29:41
+P0007,Cachar,H676,D5754,7,Male,Dark urine,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-02T04:02:41
+P0008,Aizawl,H555,D6920,90,Male,Jaundice,Hepatitis A,Medium,Clinic,Deceased,2025-08-28T05:38:41
+P0009,Barpeta,H832,D3311,73,Other,Jaundice,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-20T22:40:41
+P0010,Cachar,H647,D9540,87,Male,Dark urine,Hepatitis A,Low,Hospital,Recovered,2025-09-13T01:37:41
+P0011,West Khasi Hills,H355,D6369,51,Male,Fever,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-22T11:52:41
+P0012,Kamrup,H608,D5037,1,Other,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-11T23:03:41
+P0013,Kamrup,H862,D8449,73,Other,Bloody diarrhea,Dysentery,High,Hospital,Hospitalized,2025-09-03T01:53:41
+P0014,Ri-Bhoi,H232,D6300,88,Male,Dehydration,Diarrhea,Low,Hospital,Deceased,2025-08-31T20:39:41
+P0015,Aizawl,H854,D5679,21,Female,Dark urine,Hepatitis A,Low,ASHA Worker,Hospitalized,2025-09-04T20:31:41
+P0016,Shillong,H766,D1668,41,Female,Jaundice,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-10T21:25:41
+P0017,West Khasi Hills,H833,D9321,6,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Recovered,2025-09-21T19:27:41
+P0018,West Khasi Hills,H863,D3430,50,Female,Fatigue,Hepatitis A,High,Clinic,Hospitalized,2025-09-10T19:12:41
+P0019,Mokokchung,H522,D7559,72,Female,Fever,Typhoid,Low,ASHA Worker,Recovered,2025-09-01T15:03:41
+P0020,Barpeta,H228,D7434,33,Male,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-09-23T13:19:41
+P0021,West Khasi Hills,H175,D8042,82,Other,Abdominal pain,Dysentery,Medium,Hospital,Hospitalized,2025-09-04T16:07:41
+P0022,West Khasi Hills,H794,D9105,26,Male,Watery diarrhea,Cholera,Low,Clinic,Recovered,2025-09-14T08:41:41
+P0023,Imphal West,H729,D6066,41,Other,Loose stools,Diarrhea,High,Hospital,Hospitalized,2025-09-06T01:04:41
+P0024,Cachar,H532,D7521,86,Female,Fatigue,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-22T06:04:41
+P0025,Imphal East,H600,D2816,78,Female,Fatigue,Hepatitis A,High,Clinic,Deceased,2025-09-12T07:24:41
+P0026,Kamrup,H782,D6091,60,Male,Fever,Dysentery,High,Hospital,Deceased,2025-09-09T09:18:41
+P0027,Kamrup,H681,D5977,47,Female,Abdominal pain,Typhoid,High,ASHA Worker,Deceased,2025-09-18T01:24:41
+P0028,Imphal West,H338,D4983,34,Other,Dark urine,Hepatitis A,High,ASHA Worker,Recovered,2025-09-22T18:20:41
+P0029,East Khasi Hills,H793,D4394,79,Female,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-15T08:42:41
+P0030,Imphal West,H995,D5076,19,Female,Abdominal pain,Typhoid,High,Hospital,Recovered,2025-09-12T23:23:41
+P0031,Mokokchung,H503,D2806,23,Other,Severe dehydration,Cholera,Low,Clinic,Recovered,2025-09-15T01:48:41
+P0032,Imphal West,H828,D5594,80,Other,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-08-29T22:47:41
+P0033,Imphal West,H549,D8908,28,Other,Fever,Dysentery,Low,Hospital,Deceased,2025-08-29T16:03:41
+P0034,East Khasi Hills,H535,D4037,48,Female,Jaundice,Hepatitis A,High,ASHA Worker,Recovered,2025-09-18T05:03:41
+P0035,Aizawl,H193,D3761,85,Female,Stomach cramps,Diarrhea,Low,Clinic,Deceased,2025-08-28T06:38:41
+P0036,East Khasi Hills,H941,D4159,42,Other,Dark urine,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-19T11:43:41
+P0037,East Khasi Hills,H836,D8017,48,Male,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-08T06:36:41
+P0038,Ri-Bhoi,H247,D7148,62,Female,Watery diarrhea,Cholera,Medium,Clinic,Hospitalized,2025-09-26T05:29:41
+P0039,Imphal East,H640,D9149,52,Other,Dark urine,Hepatitis A,Medium,Hospital,Deceased,2025-09-11T03:41:41
+P0040,Imphal East,H999,D1381,17,Other,Watery diarrhea,Cholera,High,Hospital,Recovered,2025-09-09T03:05:41
+P0041,Kohima,H514,D4470,32,Other,Abdominal pain,Typhoid,Medium,Hospital,Hospitalized,2025-09-22T02:38:41
+P0042,Kohima,H530,D2933,45,Male,Stomach cramps,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-18T20:55:41
+P0043,Sonitpur,H795,D9111,37,Male,Dehydration,Diarrhea,Low,Hospital,Deceased,2025-09-03T05:53:41
+P0044,Imphal East,H629,D6061,87,Other,Muscle cramps,Cholera,Low,Clinic,Recovered,2025-09-16T17:16:41
+P0045,Aizawl,H673,D1040,72,Male,Severe dehydration,Cholera,Low,Clinic,Hospitalized,2025-09-22T23:21:41
+P0046,West Khasi Hills,H429,D3217,50,Male,Severe dehydration,Cholera,High,ASHA Worker,Hospitalized,2025-09-05T17:50:41
+P0047,Dibrugarh,H447,D5093,16,Female,Loose stools,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-14T18:20:41
+P0048,Imphal East,H474,D8767,70,Other,Abdominal pain,Typhoid,High,Hospital,Hospitalized,2025-09-15T18:23:41
+P0049,Imphal West,H518,D3601,77,Male,Abdominal pain,Dysentery,Medium,Clinic,Recovered,2025-09-05T18:29:41
+P0050,Aizawl,H350,D6483,72,Female,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-09-21T01:26:41
+P0051,Barpeta,H679,D6239,5,Female,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-13T04:10:41
+P0052,Jorhat,H296,D2790,35,Male,Loose stools,Diarrhea,Medium,Hospital,Recovered,2025-09-24T18:31:41
+P0053,Mokokchung,H528,D9335,13,Female,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-09-09T10:58:41
+P0054,Sonitpur,H291,D5780,79,Male,Abdominal pain,Typhoid,Medium,ASHA Worker,Deceased,2025-09-25T06:01:41
+P0055,Dibrugarh,H728,D6330,3,Male,Abdominal pain,Typhoid,Medium,Clinic,Hospitalized,2025-08-30T05:03:41
+P0056,Cachar,H415,D6067,12,Male,Loose stools,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-17T14:32:41
+P0057,Dibrugarh,H977,D1676,57,Other,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-15T16:52:41
+P0058,Imphal East,H704,D4810,58,Female,Nausea,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-26T11:27:41
+P0059,Shillong,H950,D5470,38,Female,Vomiting,Cholera,Medium,Hospital,Deceased,2025-09-20T07:40:41
+P0060,Jorhat,H681,D7133,89,Other,Weakness,Typhoid,Low,Clinic,Deceased,2025-09-14T17:19:41
+P0061,Shillong,H711,D2250,62,Male,Abdominal pain,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-13T12:29:41
+P0062,Imphal West,H309,D8916,81,Female,Dehydration,Diarrhea,Medium,Clinic,Recovered,2025-09-14T14:33:41
+P0063,Sonitpur,H443,D3918,89,Other,Severe dehydration,Cholera,Low,Clinic,Deceased,2025-09-22T15:12:41
+P0064,Jorhat,H341,D8900,46,Female,Fever,Typhoid,High,Clinic,Hospitalized,2025-09-01T05:27:41
+P0065,Aizawl,H937,D3826,71,Other,Stomach cramps,Diarrhea,Low,Clinic,Hospitalized,2025-09-02T19:55:41
+P0066,Shillong,H434,D1090,65,Other,Fever,Typhoid,Medium,Hospital,Deceased,2025-09-02T17:15:41
+P0067,Jorhat,H545,D1004,2,Female,Vomiting,Cholera,Low,Hospital,Recovered,2025-09-19T21:00:41
+P0068,Jorhat,H789,D8152,57,Other,Dehydration,Diarrhea,High,Hospital,Deceased,2025-09-01T07:05:41
+P0069,Dibrugarh,H493,D2515,26,Female,Jaundice,Hepatitis A,Medium,Clinic,Deceased,2025-09-03T06:09:41
+P0070,Sonitpur,H643,D9835,52,Other,Bloody diarrhea,Dysentery,Low,ASHA Worker,Recovered,2025-09-23T00:59:41
+P0071,Jorhat,H815,D3357,89,Male,Abdominal pain,Typhoid,High,Hospital,Deceased,2025-08-29T10:48:41
+P0072,Imphal East,H433,D9504,59,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Hospitalized,2025-08-28T21:06:41
+P0073,East Khasi Hills,H850,D2804,46,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Recovered,2025-09-07T21:14:41
+P0074,East Khasi Hills,H937,D6758,60,Female,Fatigue,Hepatitis A,Low,Clinic,Recovered,2025-09-09T06:21:41
+P0075,Kohima,H113,D6596,32,Other,Jaundice,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-02T23:24:41
+P0076,Kohima,H997,D8655,14,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Deceased,2025-09-27T04:55:41
+P0077,Cachar,H264,D8162,33,Other,Muscle cramps,Cholera,Medium,ASHA Worker,Deceased,2025-09-02T19:00:41
+P0078,East Khasi Hills,H706,D2155,53,Male,Nausea,Hepatitis A,Medium,Clinic,Recovered,2025-09-19T12:21:41
+P0079,Aizawl,H612,D9710,3,Female,Fatigue,Hepatitis A,High,Hospital,Hospitalized,2025-09-23T19:29:41
+P0080,East Khasi Hills,H231,D3133,41,Female,Headache,Typhoid,Low,Clinic,Recovered,2025-08-27T11:38:41
+P0081,Barpeta,H153,D7001,8,Female,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-09-15T06:56:41
+P0082,Imphal West,H875,D3358,90,Female,Jaundice,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-20T13:45:41
+P0083,Imphal East,H638,D5164,37,Male,Weakness,Typhoid,Low,Clinic,Deceased,2025-09-01T15:37:41
+P0084,Ri-Bhoi,H450,D9384,6,Female,Dark urine,Hepatitis A,High,Hospital,Hospitalized,2025-09-16T04:26:41
+P0085,West Khasi Hills,H182,D4998,57,Female,Vomiting,Cholera,Medium,ASHA Worker,Deceased,2025-08-31T20:05:41
+P0086,Imphal West,H901,D2580,57,Female,Dark urine,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-24T19:01:41
+P0087,Imphal West,H820,D2551,80,Other,Jaundice,Hepatitis A,High,Clinic,Deceased,2025-09-08T04:51:41
+P0088,Ri-Bhoi,H688,D3580,44,Female,Headache,Typhoid,Low,ASHA Worker,Recovered,2025-09-13T18:21:41
+P0089,Barpeta,H485,D9182,9,Other,Stomach cramps,Diarrhea,Medium,ASHA Worker,Deceased,2025-08-27T17:39:41
+P0090,East Khasi Hills,H672,D4408,33,Female,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-03T21:26:41
+P0091,Imphal West,H324,D1034,41,Other,Fatigue,Hepatitis A,Medium,Clinic,Deceased,2025-09-22T15:57:41
+P0092,Kohima,H931,D3959,64,Female,Weakness,Typhoid,Low,Clinic,Hospitalized,2025-09-19T20:43:41
+P0093,Aizawl,H258,D9497,33,Other,Fever,Typhoid,High,ASHA Worker,Hospitalized,2025-09-26T20:59:41
+P0094,Dibrugarh,H700,D5210,44,Other,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-09-16T08:26:41
+P0095,Imphal West,H686,D8474,42,Other,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-09-12T17:54:41
+P0096,West Khasi Hills,H128,D1149,6,Other,Dehydration,Diarrhea,Medium,Clinic,Hospitalized,2025-09-02T15:52:41
+P0097,Shillong,H521,D4252,5,Female,Severe dehydration,Cholera,Medium,Hospital,Deceased,2025-08-31T17:29:41
+P0098,Imphal West,H588,D4636,22,Other,Loose stools,Diarrhea,Medium,Hospital,Hospitalized,2025-09-14T12:23:41
+P0099,Imphal West,H259,D9552,16,Male,Loose stools,Diarrhea,High,Clinic,Hospitalized,2025-08-30T14:05:41
+P0100,Cachar,H368,D3939,43,Male,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-08-31T14:55:41
+P0101,Kohima,H769,D6269,49,Other,Abdominal pain,Dysentery,Low,Hospital,Hospitalized,2025-09-13T19:18:41
+P0102,West Khasi Hills,H393,D6213,17,Female,Fever,Dysentery,High,ASHA Worker,Hospitalized,2025-09-19T01:47:41
+P0103,Jorhat,H569,D5074,26,Female,Severe dehydration,Cholera,Medium,ASHA Worker,Recovered,2025-08-31T02:22:41
+P0104,Imphal West,H559,D5553,68,Other,Fatigue,Hepatitis A,Medium,ASHA Worker,Deceased,2025-08-28T02:58:41
+P0105,Dibrugarh,H342,D8035,42,Male,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-06T02:41:41
+P0106,Kohima,H521,D5052,89,Male,Fever,Typhoid,High,Hospital,Deceased,2025-09-12T06:54:41
+P0107,West Khasi Hills,H992,D8348,83,Other,Headache,Typhoid,Low,Hospital,Recovered,2025-09-25T10:19:41
+P0108,Kamrup,H244,D9622,73,Other,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-01T03:35:41
+P0109,West Khasi Hills,H232,D2766,19,Female,Severe dehydration,Cholera,Low,Hospital,Recovered,2025-08-28T18:30:41
+P0110,East Khasi Hills,H712,D7959,82,Female,Weakness,Typhoid,High,Clinic,Hospitalized,2025-09-18T08:42:41
+P0111,Kohima,H839,D5942,11,Male,Abdominal pain,Typhoid,Medium,Clinic,Deceased,2025-09-08T23:15:41
+P0112,Mokokchung,H576,D8460,87,Male,Fatigue,Hepatitis A,High,Hospital,Hospitalized,2025-09-08T22:11:41
+P0113,West Khasi Hills,H416,D7571,37,Other,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-04T01:35:41
+P0114,Aizawl,H932,D7634,28,Male,Fever,Dysentery,Medium,ASHA Worker,Recovered,2025-09-18T12:58:41
+P0115,Aizawl,H430,D8607,43,Female,Weakness,Typhoid,High,Clinic,Hospitalized,2025-09-19T10:25:41
+P0116,Dibrugarh,H973,D3498,80,Female,Abdominal pain,Typhoid,High,Hospital,Hospitalized,2025-09-18T23:57:41
+P0117,Jorhat,H728,D7397,50,Other,Jaundice,Hepatitis A,Low,Hospital,Hospitalized,2025-09-20T21:07:41
+P0118,Imphal East,H167,D3635,24,Other,Stomach cramps,Diarrhea,High,Clinic,Recovered,2025-09-02T20:27:41
+P0119,Barpeta,H640,D2556,46,Female,Fever,Typhoid,Low,ASHA Worker,Recovered,2025-08-29T07:10:41
+P0120,East Khasi Hills,H391,D6907,74,Female,Severe dehydration,Cholera,Low,Hospital,Hospitalized,2025-09-12T01:41:41
+P0121,Barpeta,H397,D2213,55,Male,Severe dehydration,Cholera,Low,Hospital,Hospitalized,2025-09-02T12:35:41
+P0122,Kamrup,H375,D4449,30,Other,Abdominal pain,Dysentery,High,ASHA Worker,Recovered,2025-09-24T08:38:41
+P0123,West Khasi Hills,H252,D5883,47,Other,Stomach cramps,Diarrhea,High,Hospital,Recovered,2025-09-19T08:41:41
+P0124,Cachar,H847,D5085,43,Other,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-08-30T16:59:41
+P0125,Imphal East,H498,D4951,15,Other,Fever,Typhoid,Medium,Hospital,Deceased,2025-09-14T04:07:41
+P0126,West Khasi Hills,H553,D5967,72,Male,Fatigue,Hepatitis A,Medium,Hospital,Deceased,2025-09-17T04:06:41
+P0127,Jorhat,H161,D9078,32,Other,Muscle cramps,Cholera,High,Clinic,Recovered,2025-08-31T10:31:41
+P0128,Aizawl,H141,D4386,28,Other,Fever,Dysentery,High,Hospital,Recovered,2025-09-19T06:14:41
+P0129,Barpeta,H387,D4345,63,Female,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-09-21T18:55:41
+P0130,Imphal West,H897,D5654,7,Male,Abdominal pain,Dysentery,High,Hospital,Recovered,2025-09-25T22:57:41
+P0131,West Khasi Hills,H985,D6516,18,Other,Abdominal pain,Dysentery,Medium,ASHA Worker,Recovered,2025-09-23T11:55:41
+P0132,Kamrup,H806,D4191,71,Female,Nausea,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-09T05:14:41
+P0133,Barpeta,H790,D9643,55,Other,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-09-19T09:12:41
+P0134,Cachar,H454,D4647,49,Male,Bloody diarrhea,Dysentery,Low,ASHA Worker,Hospitalized,2025-08-30T21:03:41
+P0135,Imphal West,H687,D6967,53,Male,Stomach cramps,Diarrhea,Low,Clinic,Recovered,2025-08-28T11:35:41
+P0136,Jorhat,H526,D3856,14,Male,Severe dehydration,Cholera,High,Clinic,Recovered,2025-09-05T01:51:41
+P0137,Imphal West,H853,D3875,90,Other,Abdominal pain,Dysentery,High,ASHA Worker,Hospitalized,2025-09-23T00:34:41
+P0138,Sonitpur,H439,D3539,52,Male,Stomach cramps,Diarrhea,Medium,Hospital,Hospitalized,2025-09-12T07:33:41
+P0139,Shillong,H192,D5730,55,Male,Abdominal pain,Typhoid,Medium,Hospital,Deceased,2025-09-26T00:29:41
+P0140,Sonitpur,H197,D5213,35,Male,Loose stools,Diarrhea,Medium,Hospital,Hospitalized,2025-09-22T03:04:41
+P0141,Cachar,H505,D6656,78,Male,Watery diarrhea,Cholera,High,Clinic,Hospitalized,2025-09-12T07:48:41
+P0142,Imphal East,H778,D5117,7,Male,Loose stools,Diarrhea,Medium,Clinic,Recovered,2025-09-25T09:41:41
+P0143,Imphal East,H908,D1487,82,Male,Loose stools,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-09T18:34:41
+P0144,Cachar,H906,D6257,30,Male,Dehydration,Diarrhea,Low,Clinic,Hospitalized,2025-09-13T06:31:41
+P0145,Barpeta,H427,D1133,70,Male,Loose stools,Diarrhea,Medium,Hospital,Deceased,2025-09-25T03:19:41
+P0146,Barpeta,H574,D7119,59,Other,Abdominal pain,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-08T16:31:41
+P0147,Mokokchung,H606,D9468,30,Male,Headache,Typhoid,Medium,Clinic,Recovered,2025-09-12T08:27:41
+P0148,Imphal East,H728,D5470,64,Male,Loose stools,Diarrhea,High,Hospital,Hospitalized,2025-09-09T19:52:41
+P0149,Cachar,H763,D4763,61,Female,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-09-05T07:29:41
+P0150,Shillong,H941,D3793,58,Female,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-23T18:42:41
+P0151,Aizawl,H323,D1410,76,Male,Muscle cramps,Cholera,High,Hospital,Hospitalized,2025-09-06T07:53:41
+P0152,West Khasi Hills,H907,D6721,77,Female,Abdominal pain,Dysentery,Low,Hospital,Recovered,2025-09-11T11:03:41
+P0153,East Khasi Hills,H238,D3431,3,Male,Stomach cramps,Diarrhea,Low,Clinic,Deceased,2025-09-15T07:49:41
+P0154,Barpeta,H224,D5913,13,Male,Bloody diarrhea,Dysentery,High,ASHA Worker,Deceased,2025-09-15T19:35:41
+P0155,Kamrup,H570,D2014,45,Other,Vomiting,Cholera,Medium,Hospital,Hospitalized,2025-08-31T15:53:41
+P0156,Aizawl,H320,D1496,1,Female,Weakness,Typhoid,Medium,Clinic,Recovered,2025-09-12T06:40:41
+P0157,Aizawl,H704,D8187,8,Other,Fatigue,Hepatitis A,High,Clinic,Recovered,2025-09-13T21:41:41
+P0158,West Khasi Hills,H502,D9593,1,Male,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-08-27T22:07:41
+P0159,West Khasi Hills,H748,D3770,89,Male,Dark urine,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-05T07:42:41
+P0160,Sonitpur,H225,D2601,57,Male,Fever,Typhoid,Low,ASHA Worker,Deceased,2025-09-19T19:13:41
+P0161,Kohima,H339,D2585,17,Female,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-09-03T04:39:41
+P0162,Dibrugarh,H936,D2875,79,Female,Stomach cramps,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-07T12:31:41
+P0163,Sonitpur,H529,D5209,6,Other,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-15T03:46:41
+P0164,Dibrugarh,H149,D1579,57,Male,Fatigue,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-18T09:55:41
+P0165,West Khasi Hills,H374,D8652,22,Female,Fever,Typhoid,Medium,ASHA Worker,Deceased,2025-08-31T17:46:41
+P0166,Kamrup,H686,D7584,61,Male,Weakness,Typhoid,High,Hospital,Hospitalized,2025-09-01T10:09:41
+P0167,West Khasi Hills,H834,D7327,3,Female,Headache,Typhoid,Low,ASHA Worker,Recovered,2025-09-11T15:53:41
+P0168,Sonitpur,H883,D3168,89,Male,Stomach cramps,Diarrhea,Low,Hospital,Recovered,2025-09-02T13:09:41
+P0169,Kamrup,H627,D9595,2,Male,Loose stools,Diarrhea,Low,ASHA Worker,Deceased,2025-09-16T07:21:41
+P0170,Imphal West,H717,D1903,1,Other,Weakness,Typhoid,Medium,Clinic,Recovered,2025-09-10T23:38:41
+P0171,Mokokchung,H660,D7028,81,Female,Fever,Typhoid,Low,ASHA Worker,Recovered,2025-09-20T23:18:41
+P0172,Imphal West,H629,D6717,71,Other,Watery diarrhea,Cholera,High,ASHA Worker,Hospitalized,2025-09-07T19:23:41
+P0173,Aizawl,H151,D4039,40,Other,Dark urine,Hepatitis A,Medium,Clinic,Deceased,2025-09-18T01:34:41
+P0174,West Khasi Hills,H266,D9331,47,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-19T11:18:41
+P0175,Imphal East,H566,D4187,76,Other,Vomiting,Cholera,High,Hospital,Recovered,2025-09-25T04:03:41
+P0176,Barpeta,H253,D8505,7,Other,Vomiting,Cholera,Low,Clinic,Deceased,2025-09-10T13:08:41
+P0177,Imphal East,H969,D3920,4,Female,Fever,Typhoid,Low,Hospital,Recovered,2025-09-26T05:06:41
+P0178,Cachar,H479,D8865,43,Other,Bloody diarrhea,Dysentery,High,Clinic,Hospitalized,2025-09-21T16:34:41
+P0179,Imphal East,H230,D9570,72,Female,Dark urine,Hepatitis A,Low,Clinic,Recovered,2025-09-04T03:32:41
+P0180,Jorhat,H399,D4207,31,Male,Fever,Dysentery,High,Clinic,Recovered,2025-09-09T14:55:41
+P0181,Barpeta,H389,D9195,70,Male,Severe dehydration,Cholera,Low,Clinic,Recovered,2025-09-11T16:11:41
+P0182,Kamrup,H268,D9231,75,Female,Nausea,Hepatitis A,Low,Clinic,Hospitalized,2025-09-13T10:59:41
+P0183,Barpeta,H268,D7487,14,Other,Nausea,Hepatitis A,Low,Hospital,Hospitalized,2025-09-03T16:26:41
+P0184,Ri-Bhoi,H246,D3127,1,Female,Watery diarrhea,Cholera,High,Hospital,Recovered,2025-09-13T03:33:41
+P0185,Kamrup,H488,D6987,42,Female,Vomiting,Cholera,High,Clinic,Recovered,2025-09-13T19:25:41
+P0186,Imphal East,H990,D7852,67,Other,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-08-31T08:46:41
+P0187,Imphal East,H933,D1787,62,Female,Fatigue,Hepatitis A,Low,Clinic,Deceased,2025-09-26T02:32:41
+P0188,Sonitpur,H578,D1212,31,Female,Fever,Typhoid,High,ASHA Worker,Deceased,2025-09-07T15:23:41
+P0189,Cachar,H688,D5287,44,Other,Severe dehydration,Cholera,Low,Clinic,Deceased,2025-09-16T06:00:41
+P0190,West Khasi Hills,H758,D6157,28,Male,Fever,Typhoid,Low,Hospital,Hospitalized,2025-09-22T01:09:41
+P0191,West Khasi Hills,H952,D8376,85,Female,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-09-24T01:41:41
+P0192,Imphal West,H790,D7007,85,Male,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-09-06T00:52:41
+P0193,Cachar,H148,D6234,36,Male,Abdominal pain,Dysentery,High,Clinic,Recovered,2025-09-07T07:32:41
+P0194,Imphal West,H493,D6734,71,Female,Watery diarrhea,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-24T10:50:41
+P0195,Cachar,H805,D7017,43,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-22T00:44:41
+P0196,Aizawl,H501,D5984,31,Female,Dark urine,Hepatitis A,Low,ASHA Worker,Recovered,2025-08-30T12:09:41
+P0197,Cachar,H302,D6698,16,Female,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-14T22:09:41
+P0198,Mokokchung,H187,D7693,49,Other,Severe dehydration,Cholera,High,ASHA Worker,Recovered,2025-09-09T20:08:41
+P0199,Sonitpur,H670,D7188,27,Female,Severe dehydration,Cholera,High,Clinic,Recovered,2025-09-15T02:19:41
+P0200,Shillong,H183,D4463,7,Other,Stomach cramps,Diarrhea,High,Hospital,Deceased,2025-09-13T04:46:41
+P0201,Dibrugarh,H362,D4989,70,Female,Fever,Dysentery,Low,Clinic,Recovered,2025-09-16T06:18:41
+P0202,Kohima,H668,D8514,89,Male,Dark urine,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-13T13:42:41
+P0203,Kohima,H980,D8566,68,Female,Dark urine,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-10T10:53:41
+P0204,Mokokchung,H431,D9622,14,Other,Fever,Typhoid,Medium,Hospital,Recovered,2025-09-13T02:20:41
+P0205,West Khasi Hills,H555,D7358,17,Female,Vomiting,Cholera,High,Clinic,Recovered,2025-09-07T10:24:41
+P0206,East Khasi Hills,H797,D3050,53,Male,Abdominal pain,Dysentery,Medium,Clinic,Hospitalized,2025-09-12T11:45:41
+P0207,Kamrup,H968,D9913,87,Other,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-09-21T22:02:41
+P0208,East Khasi Hills,H755,D8147,41,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-05T13:28:41
+P0209,Imphal East,H481,D4378,26,Other,Fatigue,Hepatitis A,High,ASHA Worker,Deceased,2025-09-10T09:54:41
+P0210,Jorhat,H577,D5273,17,Other,Fatigue,Hepatitis A,High,ASHA Worker,Recovered,2025-09-05T02:29:41
+P0211,Imphal East,H157,D9323,2,Female,Muscle cramps,Cholera,Medium,Hospital,Hospitalized,2025-09-07T16:46:41
+P0212,Jorhat,H381,D8580,79,Other,Loose stools,Diarrhea,Low,Clinic,Deceased,2025-08-28T23:57:41
+P0213,Jorhat,H247,D4365,16,Male,Weakness,Typhoid,High,ASHA Worker,Recovered,2025-09-12T19:49:41
+P0214,Aizawl,H658,D2818,63,Female,Abdominal pain,Typhoid,Low,ASHA Worker,Recovered,2025-08-29T00:58:41
+P0215,East Khasi Hills,H100,D2737,21,Other,Fever,Typhoid,Medium,ASHA Worker,Recovered,2025-09-11T15:34:41
+P0216,Mokokchung,H267,D1285,42,Male,Bloody diarrhea,Dysentery,Low,ASHA Worker,Deceased,2025-09-14T18:14:41
+P0217,Barpeta,H233,D4229,27,Male,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-08-29T21:49:41
+P0218,Imphal West,H863,D3512,62,Male,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-27T05:48:41
+P0219,Cachar,H463,D2868,6,Male,Fever,Dysentery,High,Hospital,Recovered,2025-09-25T00:12:41
+P0220,Mokokchung,H800,D7797,90,Female,Dehydration,Diarrhea,High,Clinic,Deceased,2025-09-17T12:06:41
+P0221,Cachar,H199,D7984,27,Male,Nausea,Hepatitis A,High,Hospital,Hospitalized,2025-09-20T23:56:41
+P0222,West Khasi Hills,H322,D8791,4,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-27T05:46:41
+P0223,Aizawl,H344,D8725,28,Other,Watery diarrhea,Cholera,High,Hospital,Deceased,2025-09-05T08:25:41
+P0224,Imphal East,H112,D3999,43,Female,Fever,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-20T12:51:41
+P0225,Barpeta,H636,D1093,54,Other,Abdominal pain,Dysentery,Medium,Hospital,Recovered,2025-09-11T02:52:41
+P0226,Kohima,H811,D9308,50,Male,Muscle cramps,Cholera,Low,Hospital,Recovered,2025-09-22T03:41:41
+P0227,Sonitpur,H230,D8337,70,Other,Loose stools,Diarrhea,Low,Clinic,Hospitalized,2025-09-21T02:19:41
+P0228,Sonitpur,H901,D4595,11,Male,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-26T13:35:41
+P0229,Barpeta,H129,D5130,46,Male,Fever,Dysentery,Low,Hospital,Deceased,2025-08-28T22:51:41
+P0230,Barpeta,H491,D6369,76,Female,Watery diarrhea,Cholera,High,ASHA Worker,Hospitalized,2025-09-03T09:13:41
+P0231,Kohima,H895,D2462,84,Male,Weakness,Typhoid,High,Hospital,Deceased,2025-09-06T03:02:41
+P0232,Shillong,H113,D8582,24,Other,Fever,Typhoid,High,Hospital,Hospitalized,2025-09-14T15:53:41
+P0233,Mokokchung,H176,D3970,1,Male,Loose stools,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-20T19:02:41
+P0234,Imphal West,H184,D3704,39,Female,Stomach cramps,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-02T08:04:41
+P0235,Barpeta,H896,D9466,20,Female,Headache,Typhoid,Medium,ASHA Worker,Deceased,2025-09-09T23:09:41
+P0236,Kamrup,H748,D3217,57,Other,Jaundice,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-25T02:11:41
+P0237,Mokokchung,H152,D6998,77,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Recovered,2025-09-11T14:43:41
+P0238,Aizawl,H375,D3362,59,Male,Abdominal pain,Dysentery,Medium,ASHA Worker,Deceased,2025-08-30T09:03:41
+P0239,East Khasi Hills,H659,D6574,77,Female,Muscle cramps,Cholera,Low,Hospital,Deceased,2025-09-26T13:14:41
+P0240,Barpeta,H972,D6062,25,Other,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-08-30T05:30:41
+P0241,Cachar,H845,D2523,62,Other,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-08-29T20:47:41
+P0242,Kohima,H254,D9411,61,Female,Watery diarrhea,Cholera,High,Hospital,Deceased,2025-09-12T09:04:41
+P0243,Ri-Bhoi,H211,D1904,1,Other,Nausea,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-18T16:21:41
+P0244,Ri-Bhoi,H934,D2341,46,Other,Watery diarrhea,Cholera,High,Hospital,Deceased,2025-09-14T20:43:41
+P0245,Barpeta,H655,D7875,3,Male,Muscle cramps,Cholera,Medium,Hospital,Deceased,2025-08-29T15:17:41
+P0246,Kamrup,H792,D4282,70,Female,Nausea,Hepatitis A,High,Hospital,Deceased,2025-08-30T04:36:41
+P0247,East Khasi Hills,H711,D1902,41,Other,Fever,Dysentery,High,ASHA Worker,Deceased,2025-09-27T09:41:41
+P0248,Ri-Bhoi,H588,D4974,15,Other,Dark urine,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-02T23:51:41
+P0249,Barpeta,H507,D6965,43,Other,Stomach cramps,Diarrhea,Medium,Clinic,Hospitalized,2025-09-02T18:46:41
+P0250,Barpeta,H567,D8295,71,Male,Nausea,Hepatitis A,High,Clinic,Deceased,2025-09-22T00:24:41
+P0251,Shillong,H213,D9593,69,Other,Loose stools,Diarrhea,Medium,Hospital,Hospitalized,2025-09-11T09:49:41
+P0252,Sonitpur,H890,D9474,25,Other,Fatigue,Hepatitis A,Medium,Hospital,Deceased,2025-09-18T18:19:41
+P0253,Shillong,H264,D2032,28,Male,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-03T06:23:41
+P0254,East Khasi Hills,H907,D9529,71,Female,Dark urine,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-03T07:55:41
+P0255,Barpeta,H877,D3017,8,Female,Muscle cramps,Cholera,Low,Hospital,Recovered,2025-09-15T19:32:41
+P0256,Aizawl,H489,D3382,83,Female,Bloody diarrhea,Dysentery,High,ASHA Worker,Deceased,2025-09-14T01:48:41
+P0257,Aizawl,H464,D2172,19,Male,Severe dehydration,Cholera,Medium,Clinic,Recovered,2025-09-14T09:42:41
+P0258,Sonitpur,H666,D6542,52,Male,Weakness,Typhoid,High,Hospital,Hospitalized,2025-08-31T17:56:41
+P0259,Aizawl,H951,D2811,77,Female,Muscle cramps,Cholera,Low,ASHA Worker,Recovered,2025-08-28T02:17:41
+P0260,West Khasi Hills,H350,D9937,83,Male,Weakness,Typhoid,Medium,Clinic,Recovered,2025-09-01T00:40:41
+P0261,Imphal East,H346,D3393,21,Other,Muscle cramps,Cholera,Low,Clinic,Recovered,2025-09-02T09:07:41
+P0262,Cachar,H795,D6847,18,Other,Weakness,Typhoid,High,Hospital,Deceased,2025-09-24T23:59:41
+P0263,Imphal West,H491,D9958,70,Other,Headache,Typhoid,Low,ASHA Worker,Recovered,2025-08-31T10:20:41
+P0264,Jorhat,H974,D3498,43,Other,Abdominal pain,Typhoid,Low,Hospital,Recovered,2025-09-18T18:50:41
+P0265,Kamrup,H645,D1543,5,Other,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-26T23:06:41
+P0266,Mokokchung,H192,D5053,7,Male,Vomiting,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-05T04:43:41
+P0267,Barpeta,H517,D7358,57,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-20T01:16:41
+P0268,Imphal West,H750,D4345,74,Male,Bloody diarrhea,Dysentery,Low,Hospital,Deceased,2025-08-31T06:23:41
+P0269,West Khasi Hills,H363,D8973,32,Male,Abdominal pain,Typhoid,Low,Clinic,Recovered,2025-09-21T07:58:41
+P0270,Jorhat,H697,D8083,84,Other,Weakness,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-04T14:55:41
+P0271,Kohima,H391,D5200,51,Other,Loose stools,Diarrhea,Low,ASHA Worker,Deceased,2025-09-24T08:36:41
+P0272,Barpeta,H344,D1838,14,Female,Stomach cramps,Diarrhea,High,Hospital,Recovered,2025-09-19T17:33:41
+P0273,Imphal East,H543,D5330,51,Female,Stomach cramps,Diarrhea,Low,ASHA Worker,Deceased,2025-09-20T21:31:41
+P0274,Imphal West,H893,D8088,15,Female,Jaundice,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-04T06:41:41
+P0275,Imphal West,H245,D8286,70,Other,Abdominal pain,Dysentery,Medium,Hospital,Hospitalized,2025-09-04T20:38:41
+P0276,Ri-Bhoi,H132,D5132,26,Male,Weakness,Typhoid,Low,Hospital,Recovered,2025-09-01T08:02:41
+P0277,Kohima,H901,D2288,57,Other,Fatigue,Hepatitis A,Low,Hospital,Recovered,2025-09-15T07:08:41
+P0278,Barpeta,H846,D1703,83,Female,Weakness,Typhoid,Medium,Clinic,Hospitalized,2025-09-05T09:57:41
+P0279,Kamrup,H777,D6476,60,Male,Loose stools,Diarrhea,High,Clinic,Deceased,2025-09-16T03:44:41
+P0280,East Khasi Hills,H781,D2831,46,Other,Severe dehydration,Cholera,High,Clinic,Hospitalized,2025-09-23T22:50:41
+P0281,Barpeta,H543,D6504,57,Female,Vomiting,Cholera,High,ASHA Worker,Hospitalized,2025-09-10T11:50:41
+P0282,Ri-Bhoi,H317,D9314,12,Female,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-09T13:26:41
+P0283,Cachar,H104,D6544,24,Male,Abdominal pain,Dysentery,High,Hospital,Deceased,2025-09-27T08:03:41
+P0284,Kamrup,H734,D2803,35,Male,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-08-28T07:53:41
+P0285,Mokokchung,H482,D9415,1,Other,Fatigue,Hepatitis A,Low,Clinic,Deceased,2025-09-04T21:33:41
+P0286,Ri-Bhoi,H431,D2680,73,Female,Nausea,Hepatitis A,High,Hospital,Recovered,2025-09-24T17:48:41
+P0287,Ri-Bhoi,H198,D5509,18,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-12T07:50:41
+P0288,Shillong,H610,D9214,89,Other,Abdominal pain,Dysentery,High,Hospital,Deceased,2025-09-06T02:04:41
+P0289,Barpeta,H459,D8587,54,Female,Severe dehydration,Cholera,Medium,Clinic,Deceased,2025-09-18T03:03:41
+P0290,Imphal West,H864,D4609,51,Male,Loose stools,Diarrhea,Low,Hospital,Recovered,2025-09-20T12:25:41
+P0291,Jorhat,H297,D2791,8,Male,Jaundice,Hepatitis A,High,ASHA Worker,Recovered,2025-09-17T11:07:41
+P0292,East Khasi Hills,H225,D3143,73,Female,Weakness,Typhoid,Medium,Clinic,Hospitalized,2025-09-02T13:21:41
+P0293,Kohima,H127,D7823,25,Other,Abdominal pain,Typhoid,Low,Hospital,Hospitalized,2025-09-18T23:44:41
+P0294,Imphal West,H255,D2304,20,Female,Loose stools,Diarrhea,High,Clinic,Deceased,2025-08-29T14:20:41
+P0295,Dibrugarh,H655,D8909,35,Other,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-24T13:16:41
+P0296,Cachar,H642,D5473,55,Female,Muscle cramps,Cholera,Medium,Clinic,Recovered,2025-09-16T21:50:41
+P0297,Sonitpur,H595,D4122,51,Female,Fatigue,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-12T06:52:41
+P0298,Cachar,H963,D6693,69,Male,Fever,Dysentery,Medium,Clinic,Recovered,2025-09-21T22:56:41
+P0299,Sonitpur,H679,D5336,64,Other,Dark urine,Hepatitis A,Low,Hospital,Deceased,2025-08-28T17:11:41
+P0300,Cachar,H840,D8496,58,Male,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-07T05:17:41
+P0301,Ri-Bhoi,H170,D6127,70,Female,Watery diarrhea,Cholera,Medium,Clinic,Hospitalized,2025-09-08T10:20:41
+P0302,Aizawl,H130,D5462,56,Other,Watery diarrhea,Cholera,High,ASHA Worker,Recovered,2025-08-29T22:34:41
+P0303,Jorhat,H466,D4896,1,Other,Fever,Dysentery,Low,Hospital,Deceased,2025-09-14T16:15:41
+P0304,Ri-Bhoi,H883,D8286,10,Female,Stomach cramps,Diarrhea,Low,Clinic,Deceased,2025-09-07T20:23:41
+P0305,Dibrugarh,H945,D2747,6,Female,Weakness,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-04T06:30:41
+P0306,Sonitpur,H883,D2053,62,Male,Watery diarrhea,Cholera,Low,Clinic,Deceased,2025-09-12T14:30:41
+P0307,Ri-Bhoi,H638,D1020,14,Male,Abdominal pain,Typhoid,Medium,Hospital,Recovered,2025-09-23T12:43:41
+P0308,Cachar,H848,D9175,31,Male,Nausea,Hepatitis A,High,ASHA Worker,Recovered,2025-09-10T00:37:41
+P0309,Aizawl,H984,D8275,66,Male,Nausea,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-02T15:24:41
+P0310,Kohima,H887,D4868,55,Male,Bloody diarrhea,Dysentery,High,Clinic,Deceased,2025-09-01T03:19:41
+P0311,Kamrup,H432,D7659,36,Other,Muscle cramps,Cholera,High,ASHA Worker,Deceased,2025-09-14T13:45:41
+P0312,Kohima,H172,D9927,21,Male,Fatigue,Hepatitis A,Low,Hospital,Deceased,2025-09-08T09:04:41
+P0313,Shillong,H360,D9388,7,Male,Bloody diarrhea,Dysentery,Low,ASHA Worker,Recovered,2025-09-10T01:12:41
+P0314,Sonitpur,H555,D9128,43,Other,Fever,Dysentery,Medium,ASHA Worker,Deceased,2025-09-18T10:16:41
+P0315,Aizawl,H918,D2293,61,Other,Dark urine,Hepatitis A,High,Hospital,Deceased,2025-09-24T18:28:41
+P0316,Imphal West,H728,D5177,64,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-17T02:14:41
+P0317,East Khasi Hills,H689,D1341,38,Other,Bloody diarrhea,Dysentery,High,ASHA Worker,Recovered,2025-09-24T22:07:41
+P0318,Dibrugarh,H696,D8421,35,Other,Abdominal pain,Dysentery,High,ASHA Worker,Hospitalized,2025-09-25T09:51:41
+P0319,Shillong,H520,D9450,66,Male,Watery diarrhea,Cholera,Medium,Clinic,Deceased,2025-09-19T13:04:41
+P0320,Shillong,H968,D8453,20,Female,Fever,Typhoid,Medium,Hospital,Deceased,2025-09-03T22:36:41
+P0321,Imphal East,H684,D2958,64,Other,Headache,Typhoid,Low,Clinic,Deceased,2025-09-10T06:38:41
+P0322,Mokokchung,H236,D5675,45,Other,Abdominal pain,Typhoid,Medium,Clinic,Deceased,2025-09-03T07:59:41
+P0323,Shillong,H820,D3456,40,Female,Stomach cramps,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-03T21:31:41
+P0324,Aizawl,H996,D9331,78,Other,Nausea,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-07T14:57:41
+P0325,Barpeta,H331,D9191,31,Male,Fever,Dysentery,Medium,Hospital,Deceased,2025-09-23T22:48:41
+P0326,West Khasi Hills,H225,D7865,70,Male,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-09-22T08:39:41
+P0327,Dibrugarh,H361,D5467,79,Male,Severe dehydration,Cholera,High,Hospital,Recovered,2025-09-13T08:29:41
+P0328,Aizawl,H235,D1091,70,Other,Fever,Dysentery,Low,Hospital,Deceased,2025-09-10T19:08:41
+P0329,Jorhat,H460,D6988,35,Male,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-09-23T22:37:41
+P0330,Imphal East,H921,D8825,48,Other,Loose stools,Diarrhea,Medium,Clinic,Deceased,2025-08-27T21:18:41
+P0331,East Khasi Hills,H285,D3361,46,Other,Abdominal pain,Typhoid,Low,Hospital,Deceased,2025-09-22T13:27:41
+P0332,Kamrup,H233,D5338,24,Other,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-14T20:56:41
+P0333,Imphal West,H209,D1306,78,Male,Fatigue,Hepatitis A,Medium,Hospital,Recovered,2025-09-26T19:43:41
+P0334,Imphal East,H156,D9158,43,Female,Vomiting,Cholera,Low,ASHA Worker,Recovered,2025-09-04T19:54:41
+P0335,Jorhat,H487,D5456,51,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-01T12:37:41
+P0336,Kohima,H799,D6423,48,Male,Jaundice,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-20T10:48:41
+P0337,East Khasi Hills,H607,D2457,10,Female,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-08-28T18:02:41
+P0338,West Khasi Hills,H100,D7839,49,Other,Muscle cramps,Cholera,High,Hospital,Recovered,2025-08-27T13:28:41
+P0339,Imphal East,H286,D7828,6,Other,Muscle cramps,Cholera,High,Hospital,Hospitalized,2025-09-10T01:51:41
+P0340,Kamrup,H394,D6766,71,Other,Dark urine,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-04T06:36:41
+P0341,Kohima,H159,D7331,18,Other,Fever,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-12T09:08:41
+P0342,Shillong,H818,D8962,70,Other,Fever,Typhoid,High,Hospital,Deceased,2025-09-17T13:18:41
+P0343,Sonitpur,H268,D8665,75,Male,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-09-07T11:08:41
+P0344,Dibrugarh,H509,D1501,42,Female,Stomach cramps,Diarrhea,Medium,Hospital,Deceased,2025-09-17T07:52:41
+P0345,Imphal West,H895,D7802,60,Other,Headache,Typhoid,Medium,Hospital,Recovered,2025-09-04T13:58:41
+P0346,West Khasi Hills,H868,D3687,81,Other,Muscle cramps,Cholera,High,Clinic,Hospitalized,2025-09-01T19:22:41
+P0347,Ri-Bhoi,H782,D2639,46,Female,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-06T23:59:41
+P0348,Imphal East,H671,D2917,4,Female,Watery diarrhea,Cholera,Low,Clinic,Hospitalized,2025-08-30T16:06:41
+P0349,Imphal East,H828,D3379,44,Male,Fever,Dysentery,High,Clinic,Hospitalized,2025-08-31T18:20:41
+P0350,Imphal East,H377,D8932,81,Female,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-02T15:05:41
+P0351,Aizawl,H501,D7052,61,Male,Dark urine,Hepatitis A,Medium,Clinic,Recovered,2025-09-06T11:43:41
+P0352,Sonitpur,H534,D9812,64,Other,Abdominal pain,Dysentery,Low,Clinic,Hospitalized,2025-09-07T22:51:41
+P0353,Mokokchung,H162,D6097,6,Other,Dehydration,Diarrhea,High,Hospital,Hospitalized,2025-09-16T01:55:41
+P0354,Sonitpur,H666,D3851,31,Male,Severe dehydration,Cholera,Medium,Clinic,Hospitalized,2025-09-08T23:29:41
+P0355,Aizawl,H536,D3742,33,Female,Watery diarrhea,Cholera,Medium,Hospital,Deceased,2025-09-13T14:43:41
+P0356,Kohima,H400,D9464,26,Other,Bloody diarrhea,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-18T02:12:41
+P0357,Dibrugarh,H835,D4838,24,Male,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-25T17:07:41
+P0358,Dibrugarh,H292,D4470,53,Male,Fever,Typhoid,Medium,Clinic,Deceased,2025-09-24T17:13:41
+P0359,Kamrup,H417,D1107,27,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Recovered,2025-09-25T15:17:41
+P0360,Kohima,H815,D6205,84,Other,Weakness,Typhoid,High,Hospital,Hospitalized,2025-09-17T08:18:41
+P0361,West Khasi Hills,H563,D9037,21,Female,Severe dehydration,Cholera,Medium,Clinic,Deceased,2025-09-03T17:07:41
+P0362,Jorhat,H205,D8154,9,Male,Nausea,Hepatitis A,High,Hospital,Hospitalized,2025-09-15T04:16:41
+P0363,Shillong,H339,D8178,48,Male,Watery diarrhea,Cholera,Low,Clinic,Recovered,2025-09-27T07:04:41
+P0364,Cachar,H850,D4727,87,Other,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-08-28T13:29:41
+P0365,Kohima,H240,D9942,1,Male,Jaundice,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-18T15:01:41
+P0366,Imphal East,H261,D3636,57,Female,Muscle cramps,Cholera,Medium,Hospital,Recovered,2025-09-14T21:05:41
+P0367,Shillong,H718,D1633,88,Male,Loose stools,Diarrhea,Low,Clinic,Hospitalized,2025-09-03T20:59:41
+P0368,Cachar,H214,D4321,65,Female,Nausea,Hepatitis A,Medium,Clinic,Deceased,2025-09-24T18:19:41
+P0369,Ri-Bhoi,H153,D6628,22,Male,Muscle cramps,Cholera,Low,Clinic,Recovered,2025-09-04T08:19:41
+P0370,West Khasi Hills,H761,D2382,84,Male,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-15T04:44:41
+P0371,Dibrugarh,H787,D1532,42,Other,Weakness,Typhoid,Medium,ASHA Worker,Deceased,2025-09-03T07:09:41
+P0372,Imphal East,H695,D6954,43,Female,Bloody diarrhea,Dysentery,High,ASHA Worker,Recovered,2025-09-26T21:48:41
+P0373,West Khasi Hills,H436,D7922,67,Male,Nausea,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-08T01:32:41
+P0374,Ri-Bhoi,H191,D3907,58,Other,Weakness,Typhoid,High,Hospital,Recovered,2025-09-22T15:22:41
+P0375,Aizawl,H839,D6055,66,Other,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-06T00:07:41
+P0376,Dibrugarh,H909,D5977,30,Female,Stomach cramps,Diarrhea,High,Clinic,Hospitalized,2025-09-26T04:53:41
+P0377,Shillong,H988,D4890,80,Other,Dark urine,Hepatitis A,Low,Hospital,Hospitalized,2025-09-16T10:17:41
+P0378,Cachar,H821,D5222,54,Other,Muscle cramps,Cholera,Low,ASHA Worker,Hospitalized,2025-09-25T06:09:41
+P0379,Dibrugarh,H146,D2796,54,Female,Severe dehydration,Cholera,High,Clinic,Deceased,2025-09-02T18:45:41
+P0380,Kohima,H874,D1162,55,Other,Stomach cramps,Diarrhea,Medium,Hospital,Recovered,2025-09-09T19:44:41
+P0381,West Khasi Hills,H475,D4366,45,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Recovered,2025-09-27T04:13:41
+P0382,Mokokchung,H559,D3074,82,Female,Jaundice,Hepatitis A,High,Hospital,Deceased,2025-09-19T07:23:41
+P0383,Shillong,H880,D2871,27,Female,Dark urine,Hepatitis A,High,Hospital,Recovered,2025-09-16T04:36:41
+P0384,Ri-Bhoi,H204,D9723,19,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-07T05:20:41
+P0385,Sonitpur,H811,D3240,6,Other,Nausea,Hepatitis A,Medium,Clinic,Deceased,2025-09-01T08:42:41
+P0386,Aizawl,H197,D9486,12,Female,Nausea,Hepatitis A,High,Hospital,Hospitalized,2025-09-25T13:50:41
+P0387,West Khasi Hills,H796,D6709,53,Male,Stomach cramps,Diarrhea,Low,ASHA Worker,Recovered,2025-09-19T04:05:41
+P0388,Mokokchung,H561,D9890,33,Female,Fatigue,Hepatitis A,Low,Clinic,Deceased,2025-09-04T14:31:41
+P0389,Aizawl,H835,D7398,59,Other,Fatigue,Hepatitis A,Low,Clinic,Hospitalized,2025-09-22T10:45:41
+P0390,East Khasi Hills,H231,D1631,34,Other,Fever,Typhoid,Low,Hospital,Deceased,2025-09-01T10:18:41
+P0391,Imphal East,H382,D9474,39,Other,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-03T12:27:41
+P0392,Mokokchung,H611,D7835,65,Female,Abdominal pain,Dysentery,Low,Hospital,Hospitalized,2025-09-01T18:00:41
+P0393,Cachar,H372,D7969,41,Other,Stomach cramps,Diarrhea,High,Hospital,Deceased,2025-09-18T15:42:41
+P0394,Mokokchung,H331,D7661,15,Male,Abdominal pain,Typhoid,High,ASHA Worker,Deceased,2025-09-14T07:55:41
+P0395,Kamrup,H537,D8559,74,Other,Jaundice,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-08T02:29:41
+P0396,Cachar,H142,D2702,31,Other,Headache,Typhoid,Low,Clinic,Recovered,2025-09-17T10:47:41
+P0397,Mokokchung,H684,D5744,1,Other,Muscle cramps,Cholera,High,Clinic,Deceased,2025-09-24T17:26:41
+P0398,Sonitpur,H585,D5172,43,Female,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-20T15:31:41
+P0399,Aizawl,H442,D3489,49,Female,Dark urine,Hepatitis A,Low,Clinic,Deceased,2025-09-15T00:10:41
+P0400,Mokokchung,H678,D8354,90,Other,Nausea,Hepatitis A,High,ASHA Worker,Recovered,2025-09-03T04:38:41
+P0401,Jorhat,H201,D6278,53,Male,Weakness,Typhoid,High,Clinic,Hospitalized,2025-09-18T03:20:41
+P0402,Cachar,H115,D6445,32,Female,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-09-22T02:58:41
+P0403,Kamrup,H942,D5895,71,Other,Headache,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-22T20:36:41
+P0404,Cachar,H376,D7216,16,Female,Dark urine,Hepatitis A,Medium,Hospital,Recovered,2025-09-03T21:04:41
+P0405,Kamrup,H450,D2596,25,Female,Weakness,Typhoid,High,ASHA Worker,Deceased,2025-09-19T17:43:41
+P0406,West Khasi Hills,H770,D7037,87,Other,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-08T19:51:41
+P0407,Shillong,H114,D4154,17,Female,Headache,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-02T04:10:41
+P0408,West Khasi Hills,H623,D1689,61,Other,Watery diarrhea,Cholera,Low,Hospital,Recovered,2025-09-02T12:16:41
+P0409,East Khasi Hills,H972,D1661,13,Male,Fever,Dysentery,Medium,Clinic,Recovered,2025-09-08T09:44:41
+P0410,Ri-Bhoi,H996,D2912,71,Female,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-06T01:43:41
+P0411,Imphal East,H743,D1352,32,Male,Abdominal pain,Dysentery,Medium,Clinic,Recovered,2025-08-28T19:52:41
+P0412,Cachar,H644,D7936,47,Male,Weakness,Typhoid,Medium,Hospital,Deceased,2025-09-02T01:20:41
+P0413,East Khasi Hills,H901,D4716,84,Male,Fever,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-08T12:08:41
+P0414,Imphal West,H967,D4912,32,Male,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-08-27T17:09:41
+P0415,Kamrup,H566,D3845,16,Male,Dark urine,Hepatitis A,Medium,Hospital,Recovered,2025-09-11T12:18:41
+P0416,Aizawl,H896,D8157,17,Female,Loose stools,Diarrhea,Medium,Hospital,Hospitalized,2025-09-23T18:16:41
+P0417,Kamrup,H463,D6356,76,Other,Headache,Typhoid,Medium,Hospital,Deceased,2025-09-05T05:01:41
+P0418,Imphal West,H382,D2537,40,Male,Fatigue,Hepatitis A,Medium,Hospital,Deceased,2025-08-30T03:23:41
+P0419,Kohima,H316,D1429,19,Other,Nausea,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-23T11:15:41
+P0420,Imphal West,H832,D5792,32,Female,Fever,Typhoid,Low,Hospital,Recovered,2025-09-18T07:30:41
+P0421,Dibrugarh,H927,D8470,78,Male,Weakness,Typhoid,Low,Clinic,Recovered,2025-09-13T10:13:41
+P0422,Barpeta,H216,D6740,4,Other,Jaundice,Hepatitis A,Low,Hospital,Recovered,2025-09-22T11:53:41
+P0423,Jorhat,H287,D3285,79,Female,Severe dehydration,Cholera,High,Hospital,Hospitalized,2025-09-14T15:54:41
+P0424,East Khasi Hills,H944,D8423,61,Other,Dehydration,Diarrhea,High,Clinic,Recovered,2025-09-21T08:46:41
+P0425,Mokokchung,H538,D1883,67,Male,Fatigue,Hepatitis A,High,Hospital,Deceased,2025-08-27T22:59:41
+P0426,Imphal West,H625,D5568,4,Female,Vomiting,Cholera,Low,Clinic,Recovered,2025-09-16T07:34:41
+P0427,East Khasi Hills,H635,D5060,65,Other,Fever,Typhoid,Low,Clinic,Hospitalized,2025-09-26T07:03:41
+P0428,Sonitpur,H359,D4896,1,Other,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-07T02:29:41
+P0429,Shillong,H759,D9901,43,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Recovered,2025-09-23T11:32:41
+P0430,Dibrugarh,H349,D8182,1,Male,Severe dehydration,Cholera,Low,Hospital,Recovered,2025-09-22T23:27:41
+P0431,Kohima,H150,D7160,13,Female,Watery diarrhea,Cholera,High,Hospital,Hospitalized,2025-09-04T12:01:41
+P0432,Imphal West,H672,D5931,89,Other,Jaundice,Hepatitis A,High,Hospital,Hospitalized,2025-09-20T23:24:41
+P0433,Kamrup,H488,D9305,11,Other,Jaundice,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-12T17:35:41
+P0434,Kohima,H385,D1003,17,Other,Dark urine,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-11T20:25:41
+P0435,Aizawl,H864,D6502,83,Female,Dehydration,Diarrhea,Medium,Clinic,Hospitalized,2025-09-07T08:03:41
+P0436,Imphal East,H785,D2598,29,Female,Jaundice,Hepatitis A,Medium,Hospital,Recovered,2025-09-21T21:01:41
+P0437,Cachar,H313,D8105,90,Other,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-01T21:56:41
+P0438,Ri-Bhoi,H387,D4092,50,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-01T09:28:41
+P0439,East Khasi Hills,H604,D7390,86,Other,Stomach cramps,Diarrhea,High,Hospital,Deceased,2025-09-21T17:13:41
+P0440,Barpeta,H103,D4309,23,Female,Loose stools,Diarrhea,High,ASHA Worker,Recovered,2025-09-07T19:36:41
+P0441,Barpeta,H778,D3216,7,Female,Headache,Typhoid,Low,Clinic,Deceased,2025-09-09T07:31:41
+P0442,Imphal West,H542,D8844,9,Male,Fever,Dysentery,Low,Clinic,Recovered,2025-09-03T19:56:41
+P0443,Barpeta,H382,D1171,63,Male,Stomach cramps,Diarrhea,Low,ASHA Worker,Deceased,2025-09-20T08:48:41
+P0444,Jorhat,H493,D2549,73,Female,Abdominal pain,Typhoid,Medium,Clinic,Deceased,2025-08-27T20:31:41
+P0445,Jorhat,H890,D7324,66,Male,Vomiting,Cholera,Low,Hospital,Deceased,2025-09-02T10:40:41
+P0446,West Khasi Hills,H137,D5412,56,Male,Muscle cramps,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-25T20:20:41
+P0447,Cachar,H529,D1709,86,Female,Nausea,Hepatitis A,Low,Clinic,Recovered,2025-09-03T22:01:41
+P0448,Shillong,H222,D2256,9,Male,Dehydration,Diarrhea,High,Hospital,Recovered,2025-09-22T15:55:41
+P0449,West Khasi Hills,H958,D1350,84,Male,Dehydration,Diarrhea,Low,Hospital,Deceased,2025-09-11T09:55:41
+P0450,West Khasi Hills,H728,D4569,13,Female,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-23T04:49:41
+P0451,Jorhat,H281,D7535,8,Other,Abdominal pain,Dysentery,High,ASHA Worker,Deceased,2025-09-05T09:33:41
+P0452,Barpeta,H534,D8497,10,Female,Abdominal pain,Typhoid,Low,Hospital,Hospitalized,2025-08-28T17:17:41
+P0453,East Khasi Hills,H657,D3914,71,Male,Stomach cramps,Diarrhea,Medium,Clinic,Recovered,2025-09-25T08:44:41
+P0454,Dibrugarh,H217,D3541,59,Other,Loose stools,Diarrhea,Low,Clinic,Deceased,2025-09-11T04:44:41
+P0455,Kamrup,H778,D1640,90,Male,Fever,Typhoid,High,Clinic,Deceased,2025-09-20T11:41:41
+P0456,Aizawl,H767,D6640,22,Female,Stomach cramps,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-14T03:31:41
+P0457,Ri-Bhoi,H796,D3756,31,Other,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-26T13:34:41
+P0458,Aizawl,H603,D4583,29,Female,Jaundice,Hepatitis A,Low,Clinic,Deceased,2025-09-01T08:09:41
+P0459,Imphal West,H733,D4012,60,Male,Bloody diarrhea,Dysentery,Low,ASHA Worker,Deceased,2025-08-30T01:40:41
+P0460,Imphal East,H832,D1777,35,Other,Stomach cramps,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-11T00:25:41
+P0461,Jorhat,H283,D2185,62,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Deceased,2025-09-23T00:37:41
+P0462,Imphal East,H526,D9634,9,Other,Weakness,Typhoid,Medium,ASHA Worker,Recovered,2025-09-05T09:56:41
+P0463,Imphal West,H464,D2932,83,Other,Muscle cramps,Cholera,Low,Clinic,Deceased,2025-09-09T17:18:41
+P0464,Shillong,H137,D8132,54,Other,Fever,Typhoid,High,Clinic,Deceased,2025-09-15T12:43:41
+P0465,Ri-Bhoi,H786,D1656,20,Female,Fever,Dysentery,High,Hospital,Hospitalized,2025-09-20T18:06:41
+P0466,Ri-Bhoi,H397,D8557,17,Other,Bloody diarrhea,Dysentery,High,ASHA Worker,Deceased,2025-09-21T14:01:41
+P0467,Kohima,H155,D7000,12,Male,Fever,Typhoid,High,ASHA Worker,Deceased,2025-09-07T08:26:41
+P0468,Ri-Bhoi,H824,D5499,9,Male,Fatigue,Hepatitis A,Low,Clinic,Hospitalized,2025-09-11T10:42:41
+P0469,Mokokchung,H851,D8734,28,Male,Weakness,Typhoid,High,ASHA Worker,Recovered,2025-09-14T04:28:41
+P0470,Barpeta,H343,D5187,58,Male,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-12T02:32:41
+P0471,Barpeta,H188,D7160,6,Male,Abdominal pain,Dysentery,Medium,Hospital,Hospitalized,2025-09-15T20:41:41
+P0472,Kohima,H334,D8910,75,Male,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-12T07:20:41
+P0473,Cachar,H998,D8218,35,Male,Abdominal pain,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-09T11:30:41
+P0474,East Khasi Hills,H507,D1626,40,Other,Fever,Typhoid,High,ASHA Worker,Hospitalized,2025-09-21T03:55:41
+P0475,Imphal East,H326,D9534,47,Other,Muscle cramps,Cholera,Low,Clinic,Deceased,2025-09-17T10:47:41
+P0476,Shillong,H325,D8062,73,Female,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-08-30T20:10:41
+P0477,Imphal East,H838,D8123,74,Male,Jaundice,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-10T14:38:41
+P0478,Kohima,H969,D8348,19,Male,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-05T16:23:41
+P0479,East Khasi Hills,H475,D8912,66,Female,Watery diarrhea,Cholera,High,Hospital,Recovered,2025-09-18T11:47:41
+P0480,Mokokchung,H927,D5305,28,Other,Vomiting,Cholera,Medium,Hospital,Recovered,2025-09-04T18:41:41
+P0481,Ri-Bhoi,H778,D7379,52,Male,Fever,Dysentery,Medium,Clinic,Recovered,2025-09-15T22:58:41
+P0482,Cachar,H573,D1599,13,Female,Vomiting,Cholera,High,Hospital,Hospitalized,2025-08-29T20:37:41
+P0483,Imphal East,H496,D8100,32,Male,Dark urine,Hepatitis A,Low,Clinic,Hospitalized,2025-09-19T12:08:41
+P0484,Sonitpur,H257,D7796,30,Other,Fever,Dysentery,Medium,ASHA Worker,Recovered,2025-09-04T16:30:41
+P0485,West Khasi Hills,H438,D8682,36,Female,Stomach cramps,Diarrhea,Medium,Clinic,Hospitalized,2025-08-30T09:06:41
+P0486,Aizawl,H484,D6443,12,Other,Fever,Dysentery,Medium,Clinic,Recovered,2025-09-15T13:57:41
+P0487,Aizawl,H193,D3412,45,Female,Jaundice,Hepatitis A,Low,Clinic,Hospitalized,2025-09-16T18:22:41
+P0488,Imphal West,H875,D5240,70,Female,Abdominal pain,Dysentery,Medium,Clinic,Recovered,2025-08-28T19:09:41
+P0489,Kohima,H832,D4544,7,Female,Jaundice,Hepatitis A,Medium,Hospital,Recovered,2025-09-22T21:42:41
+P0490,Jorhat,H745,D4422,89,Male,Muscle cramps,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-13T18:59:41
+P0491,East Khasi Hills,H234,D2368,16,Other,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-08-28T12:15:41
+P0492,Mokokchung,H468,D4738,43,Other,Abdominal pain,Typhoid,Medium,ASHA Worker,Deceased,2025-09-11T20:53:41
+P0493,Barpeta,H441,D3254,76,Male,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-21T04:29:41
+P0494,East Khasi Hills,H569,D8346,87,Other,Muscle cramps,Cholera,Low,Clinic,Hospitalized,2025-09-07T11:55:41
+P0495,Dibrugarh,H913,D1309,2,Other,Abdominal pain,Typhoid,High,Hospital,Hospitalized,2025-09-14T13:35:41
+P0496,Ri-Bhoi,H282,D5997,78,Other,Loose stools,Diarrhea,Medium,ASHA Worker,Deceased,2025-08-29T04:59:41
+P0497,Kohima,H176,D2271,1,Female,Stomach cramps,Diarrhea,Medium,Hospital,Hospitalized,2025-09-26T23:36:41
+P0498,Sonitpur,H665,D8378,47,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-25T10:42:41
+P0499,Imphal East,H331,D2853,42,Other,Abdominal pain,Dysentery,Medium,ASHA Worker,Recovered,2025-09-23T03:39:41
+P0500,Shillong,H109,D2869,17,Male,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-19T21:00:41
+P0501,Sonitpur,H115,D9995,37,Male,Headache,Typhoid,Medium,Hospital,Recovered,2025-09-05T00:26:41
+P0502,East Khasi Hills,H806,D8916,77,Other,Stomach cramps,Diarrhea,Low,Hospital,Hospitalized,2025-09-08T06:41:41
+P0503,Kohima,H530,D9676,7,Male,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-26T09:20:41
+P0504,West Khasi Hills,H394,D4408,77,Female,Watery diarrhea,Cholera,High,ASHA Worker,Deceased,2025-09-20T19:37:41
+P0505,Ri-Bhoi,H818,D7217,46,Male,Loose stools,Diarrhea,Medium,Clinic,Recovered,2025-09-06T07:19:41
+P0506,Kohima,H498,D5738,26,Male,Stomach cramps,Diarrhea,Medium,Hospital,Hospitalized,2025-09-09T02:33:41
+P0507,Barpeta,H643,D1080,87,Other,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-09-27T03:37:41
+P0508,Dibrugarh,H346,D4679,88,Other,Bloody diarrhea,Dysentery,High,Clinic,Deceased,2025-09-04T09:49:41
+P0509,Sonitpur,H257,D9997,61,Female,Bloody diarrhea,Dysentery,High,Hospital,Recovered,2025-09-06T03:55:41
+P0510,West Khasi Hills,H249,D8871,48,Other,Abdominal pain,Typhoid,Medium,Hospital,Recovered,2025-09-13T04:56:41
+P0511,Imphal West,H899,D7497,53,Male,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-27T01:43:41
+P0512,Aizawl,H906,D5733,76,Male,Weakness,Typhoid,Medium,Hospital,Hospitalized,2025-09-22T16:47:41
+P0513,Jorhat,H472,D9628,35,Female,Fever,Typhoid,Low,Hospital,Hospitalized,2025-09-04T13:34:41
+P0514,West Khasi Hills,H750,D5449,58,Female,Vomiting,Cholera,Low,ASHA Worker,Deceased,2025-09-23T17:49:41
+P0515,Imphal East,H359,D5404,37,Female,Abdominal pain,Dysentery,Medium,ASHA Worker,Recovered,2025-09-02T20:50:41
+P0516,Jorhat,H373,D4758,65,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-12T03:15:41
+P0517,Barpeta,H693,D4608,61,Female,Nausea,Hepatitis A,High,Hospital,Hospitalized,2025-09-14T16:44:41
+P0518,Barpeta,H562,D2886,19,Female,Bloody diarrhea,Dysentery,High,Clinic,Recovered,2025-09-05T16:26:41
+P0519,Sonitpur,H132,D2902,36,Female,Watery diarrhea,Cholera,High,Clinic,Recovered,2025-09-16T05:37:41
+P0520,Dibrugarh,H403,D3452,40,Female,Abdominal pain,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-07T08:42:41
+P0521,Kohima,H946,D7243,37,Female,Dehydration,Diarrhea,High,Hospital,Hospitalized,2025-09-11T09:26:41
+P0522,Kamrup,H908,D9989,6,Other,Fatigue,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-14T11:53:41
+P0523,Dibrugarh,H743,D3561,90,Male,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-27T04:44:41
+P0524,Sonitpur,H245,D3012,83,Male,Watery diarrhea,Cholera,Medium,ASHA Worker,Recovered,2025-08-29T10:43:41
+P0525,Kamrup,H445,D3297,71,Other,Abdominal pain,Typhoid,Low,Clinic,Hospitalized,2025-08-31T04:18:41
+P0526,Imphal West,H394,D7483,87,Other,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-08-30T07:05:41
+P0527,Imphal West,H215,D9716,18,Other,Nausea,Hepatitis A,High,Clinic,Recovered,2025-09-08T10:30:41
+P0528,Sonitpur,H643,D1281,66,Male,Severe dehydration,Cholera,Low,ASHA Worker,Hospitalized,2025-08-31T06:22:41
+P0529,Cachar,H556,D4742,23,Female,Nausea,Hepatitis A,Medium,Hospital,Deceased,2025-09-21T05:42:41
+P0530,Barpeta,H613,D4435,69,Female,Severe dehydration,Cholera,Low,ASHA Worker,Deceased,2025-09-05T00:26:41
+P0531,Shillong,H749,D3638,45,Female,Watery diarrhea,Cholera,High,Clinic,Recovered,2025-08-28T01:49:41
+P0532,Cachar,H423,D8612,13,Male,Vomiting,Cholera,Medium,Clinic,Recovered,2025-09-09T23:09:41
+P0533,Kamrup,H847,D5475,48,Male,Nausea,Hepatitis A,Medium,Clinic,Deceased,2025-09-02T03:50:41
+P0534,Jorhat,H913,D1626,69,Male,Abdominal pain,Dysentery,Low,Hospital,Recovered,2025-09-25T01:31:41
+P0535,Aizawl,H674,D7443,88,Female,Loose stools,Diarrhea,Low,ASHA Worker,Recovered,2025-09-17T06:49:41
+P0536,Aizawl,H600,D5420,10,Male,Muscle cramps,Cholera,Low,Hospital,Deceased,2025-09-05T04:28:41
+P0537,Imphal East,H381,D4107,31,Female,Fever,Typhoid,Low,ASHA Worker,Hospitalized,2025-08-31T05:36:41
+P0538,Dibrugarh,H240,D1704,72,Other,Weakness,Typhoid,Medium,Hospital,Deceased,2025-09-25T17:31:41
+P0539,Dibrugarh,H748,D7875,45,Male,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-08-29T08:38:41
+P0540,Shillong,H608,D6080,44,Male,Fever,Dysentery,Medium,ASHA Worker,Recovered,2025-09-24T14:49:41
+P0541,East Khasi Hills,H887,D2719,43,Male,Nausea,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-13T20:09:41
+P0542,Kamrup,H361,D2654,62,Male,Dehydration,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-05T09:49:41
+P0543,East Khasi Hills,H726,D9961,60,Female,Fever,Typhoid,Medium,Clinic,Recovered,2025-09-03T23:31:41
+P0544,Kohima,H789,D2459,54,Other,Abdominal pain,Dysentery,Medium,Clinic,Hospitalized,2025-09-07T08:46:41
+P0545,Barpeta,H938,D8432,68,Other,Headache,Typhoid,High,Clinic,Hospitalized,2025-09-08T07:12:41
+P0546,Imphal West,H879,D6989,30,Female,Abdominal pain,Dysentery,Low,Hospital,Hospitalized,2025-09-12T17:22:41
+P0547,Imphal West,H230,D1262,51,Male,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-04T11:37:41
+P0548,Imphal East,H655,D4807,64,Male,Fever,Dysentery,Low,Hospital,Hospitalized,2025-09-15T07:54:41
+P0549,West Khasi Hills,H460,D5972,37,Female,Abdominal pain,Typhoid,Low,Clinic,Recovered,2025-08-28T16:15:41
+P0550,Imphal East,H847,D5662,70,Male,Abdominal pain,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-24T02:36:41
+P0551,Jorhat,H338,D7612,43,Other,Fever,Typhoid,Medium,Hospital,Recovered,2025-09-15T07:13:41
+P0552,Barpeta,H744,D6606,36,Male,Vomiting,Cholera,Low,Clinic,Hospitalized,2025-09-25T15:25:41
+P0553,Aizawl,H330,D7382,8,Female,Abdominal pain,Typhoid,High,Clinic,Deceased,2025-09-10T07:27:41
+P0554,Kamrup,H168,D3783,42,Male,Fatigue,Hepatitis A,High,Hospital,Recovered,2025-09-06T08:10:41
+P0555,Dibrugarh,H464,D9048,42,Male,Loose stools,Diarrhea,High,Hospital,Hospitalized,2025-09-07T07:17:41
+P0556,East Khasi Hills,H852,D4370,85,Male,Muscle cramps,Cholera,Low,Hospital,Deceased,2025-09-09T14:25:41
+P0557,Shillong,H590,D8842,17,Male,Weakness,Typhoid,Low,ASHA Worker,Deceased,2025-09-06T01:27:41
+P0558,Shillong,H916,D5768,9,Other,Dark urine,Hepatitis A,Low,Clinic,Deceased,2025-09-26T14:43:41
+P0559,Shillong,H804,D3964,86,Male,Severe dehydration,Cholera,Medium,Hospital,Deceased,2025-09-18T04:57:41
+P0560,Kamrup,H409,D9543,58,Female,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-09-18T00:39:41
+P0561,Imphal West,H587,D5859,60,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Deceased,2025-09-15T00:20:41
+P0562,Cachar,H268,D7854,64,Female,Watery diarrhea,Cholera,High,Hospital,Hospitalized,2025-09-09T01:26:41
+P0563,East Khasi Hills,H213,D9781,67,Male,Fever,Dysentery,High,Clinic,Deceased,2025-09-12T04:13:41
+P0564,Kohima,H915,D1128,15,Female,Muscle cramps,Cholera,High,Hospital,Deceased,2025-09-05T00:28:41
+P0565,Imphal West,H572,D8983,47,Male,Dark urine,Hepatitis A,Low,Hospital,Hospitalized,2025-09-10T00:38:41
+P0566,Barpeta,H464,D1029,64,Other,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-20T22:11:41
+P0567,Ri-Bhoi,H649,D9742,42,Other,Muscle cramps,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-10T04:40:41
+P0568,Shillong,H613,D1671,3,Male,Vomiting,Cholera,Low,Clinic,Recovered,2025-09-12T03:40:41
+P0569,Dibrugarh,H897,D8481,43,Male,Stomach cramps,Diarrhea,Low,Hospital,Recovered,2025-09-18T19:31:41
+P0570,Aizawl,H784,D2391,21,Male,Vomiting,Cholera,Low,ASHA Worker,Hospitalized,2025-09-07T21:14:41
+P0571,Aizawl,H708,D5365,65,Male,Severe dehydration,Cholera,Medium,Hospital,Recovered,2025-09-01T09:15:41
+P0572,Kamrup,H568,D7981,63,Other,Loose stools,Diarrhea,Low,Hospital,Recovered,2025-09-06T19:44:41
+P0573,Kohima,H242,D4620,7,Female,Fever,Dysentery,High,Hospital,Recovered,2025-09-16T10:12:41
+P0574,Jorhat,H955,D5380,12,Female,Severe dehydration,Cholera,High,ASHA Worker,Recovered,2025-08-29T04:14:41
+P0575,Ri-Bhoi,H393,D5244,72,Male,Muscle cramps,Cholera,Medium,Hospital,Deceased,2025-08-31T13:59:41
+P0576,Ri-Bhoi,H527,D7775,63,Female,Fever,Typhoid,High,ASHA Worker,Hospitalized,2025-09-25T21:28:41
+P0577,West Khasi Hills,H795,D8907,58,Other,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-09-11T04:27:41
+P0578,West Khasi Hills,H213,D7661,38,Male,Loose stools,Diarrhea,Low,Hospital,Deceased,2025-09-09T07:57:41
+P0579,East Khasi Hills,H905,D7690,46,Female,Stomach cramps,Diarrhea,Medium,Hospital,Deceased,2025-09-20T09:23:41
+P0580,East Khasi Hills,H943,D6084,90,Male,Fatigue,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-06T17:59:41
+P0581,Sonitpur,H658,D6199,79,Female,Fever,Dysentery,Low,Hospital,Recovered,2025-09-04T09:32:41
+P0582,Imphal West,H667,D3939,48,Male,Watery diarrhea,Cholera,High,Hospital,Deceased,2025-08-28T04:23:41
+P0583,Cachar,H804,D5393,8,Female,Abdominal pain,Typhoid,High,Hospital,Recovered,2025-09-13T06:57:41
+P0584,Dibrugarh,H348,D9535,57,Female,Dehydration,Diarrhea,Medium,Hospital,Recovered,2025-09-06T19:31:41
+P0585,Shillong,H367,D9156,21,Male,Vomiting,Cholera,Low,Hospital,Deceased,2025-09-23T12:34:41
+P0586,Kohima,H799,D1764,29,Male,Weakness,Typhoid,Low,Clinic,Hospitalized,2025-09-18T22:17:41
+P0587,Kohima,H402,D7727,53,Male,Dehydration,Diarrhea,High,Clinic,Deceased,2025-09-07T13:28:41
+P0588,Barpeta,H269,D8817,69,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-08-31T12:48:41
+P0589,Kohima,H897,D2563,2,Male,Jaundice,Hepatitis A,Medium,Hospital,Deceased,2025-09-19T02:36:41
+P0590,Shillong,H961,D4455,79,Female,Fatigue,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-10T01:55:41
+P0591,Jorhat,H238,D1720,17,Female,Bloody diarrhea,Dysentery,High,Clinic,Deceased,2025-09-20T12:45:41
+P0592,Dibrugarh,H387,D6674,73,Other,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-04T23:19:41
+P0593,West Khasi Hills,H665,D4328,52,Female,Fever,Dysentery,High,Clinic,Deceased,2025-09-10T16:13:41
+P0594,Kamrup,H698,D2994,88,Other,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-15T12:45:41
+P0595,Cachar,H514,D1602,45,Other,Bloody diarrhea,Dysentery,High,Hospital,Recovered,2025-09-05T14:39:41
+P0596,Kamrup,H571,D2525,29,Female,Headache,Typhoid,Low,ASHA Worker,Deceased,2025-09-11T11:21:41
+P0597,Sonitpur,H697,D2149,58,Other,Abdominal pain,Typhoid,Low,Hospital,Hospitalized,2025-09-21T07:51:41
+P0598,East Khasi Hills,H563,D6093,67,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-24T16:50:41
+P0599,Kohima,H530,D3439,69,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-19T09:52:41
+P0600,Dibrugarh,H483,D4050,4,Other,Headache,Typhoid,High,Hospital,Recovered,2025-09-11T19:44:41
+P0601,Mokokchung,H608,D1361,84,Female,Dark urine,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-12T03:47:41
+P0602,Imphal West,H987,D7841,8,Other,Fever,Dysentery,High,Clinic,Deceased,2025-09-05T04:19:41
+P0603,Shillong,H309,D2047,8,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-22T12:31:41
+P0604,Cachar,H263,D3213,77,Female,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-09T06:25:41
+P0605,Dibrugarh,H764,D1151,2,Male,Fever,Dysentery,High,Hospital,Recovered,2025-09-21T22:10:41
+P0606,Aizawl,H256,D5419,43,Other,Jaundice,Hepatitis A,Low,Hospital,Hospitalized,2025-09-01T12:58:41
+P0607,Ri-Bhoi,H581,D6611,58,Female,Jaundice,Hepatitis A,High,Clinic,Recovered,2025-09-06T06:48:41
+P0608,East Khasi Hills,H687,D3943,88,Other,Severe dehydration,Cholera,High,ASHA Worker,Deceased,2025-09-14T09:16:41
+P0609,Dibrugarh,H319,D8704,16,Female,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-16T23:52:41
+P0610,Mokokchung,H930,D2108,49,Female,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-25T20:41:41
+P0611,Imphal East,H261,D2115,48,Other,Dehydration,Diarrhea,High,Clinic,Deceased,2025-09-26T19:37:41
+P0612,Shillong,H215,D7505,35,Female,Headache,Typhoid,High,ASHA Worker,Recovered,2025-09-26T22:38:41
+P0613,Imphal West,H392,D7167,31,Male,Abdominal pain,Dysentery,Low,Hospital,Deceased,2025-09-16T14:16:41
+P0614,Dibrugarh,H903,D3524,49,Other,Dehydration,Diarrhea,High,Clinic,Recovered,2025-08-28T16:44:41
+P0615,East Khasi Hills,H514,D7089,27,Female,Headache,Typhoid,Low,Clinic,Hospitalized,2025-09-16T23:30:41
+P0616,Kamrup,H233,D8163,85,Female,Severe dehydration,Cholera,Medium,Hospital,Recovered,2025-09-27T01:04:41
+P0617,Imphal West,H127,D3219,5,Other,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-08-29T14:00:41
+P0618,Jorhat,H141,D5869,37,Female,Abdominal pain,Typhoid,Medium,Hospital,Deceased,2025-09-27T05:24:41
+P0619,Cachar,H800,D8269,27,Male,Vomiting,Cholera,Medium,Clinic,Recovered,2025-09-15T01:20:41
+P0620,Barpeta,H285,D5084,10,Other,Fatigue,Hepatitis A,Medium,Clinic,Recovered,2025-09-10T09:15:41
+P0621,Mokokchung,H347,D7593,13,Male,Severe dehydration,Cholera,Medium,Hospital,Recovered,2025-09-23T06:37:41
+P0622,Jorhat,H515,D4876,60,Male,Fatigue,Hepatitis A,Medium,Hospital,Recovered,2025-09-04T13:04:41
+P0623,East Khasi Hills,H346,D2922,70,Male,Muscle cramps,Cholera,High,Hospital,Deceased,2025-09-11T21:44:41
+P0624,Imphal East,H844,D5219,31,Female,Watery diarrhea,Cholera,High,Hospital,Hospitalized,2025-09-10T07:35:41
+P0625,Barpeta,H360,D3966,84,Female,Vomiting,Cholera,Low,ASHA Worker,Hospitalized,2025-09-04T13:17:41
+P0626,Ri-Bhoi,H784,D6172,36,Female,Fever,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-19T18:47:41
+P0627,Sonitpur,H423,D5828,74,Other,Bloody diarrhea,Dysentery,Medium,Hospital,Recovered,2025-08-31T04:13:41
+P0628,Dibrugarh,H259,D6351,55,Other,Fever,Typhoid,High,Clinic,Hospitalized,2025-09-23T12:03:41
+P0629,Kamrup,H526,D3995,19,Male,Abdominal pain,Typhoid,High,Clinic,Deceased,2025-09-01T00:52:41
+P0630,Kamrup,H232,D3184,46,Male,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-24T12:17:41
+P0631,Jorhat,H242,D1379,37,Other,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-23T02:42:41
+P0632,Ri-Bhoi,H145,D9731,10,Other,Fever,Typhoid,High,Clinic,Recovered,2025-09-11T04:07:41
+P0633,Dibrugarh,H823,D9498,89,Female,Dehydration,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-16T12:20:41
+P0634,Cachar,H292,D5786,23,Female,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-09-11T06:33:41
+P0635,West Khasi Hills,H334,D3460,63,Other,Fever,Dysentery,Low,Hospital,Hospitalized,2025-09-02T08:56:41
+P0636,Ri-Bhoi,H894,D1716,57,Other,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-19T09:59:41
+P0637,Jorhat,H521,D2493,81,Female,Bloody diarrhea,Dysentery,Low,ASHA Worker,Deceased,2025-08-28T15:19:41
+P0638,Mokokchung,H742,D4080,37,Other,Fever,Dysentery,Medium,Clinic,Deceased,2025-09-26T07:36:41
+P0639,Dibrugarh,H910,D2297,66,Female,Fever,Typhoid,Medium,Hospital,Hospitalized,2025-09-10T06:33:41
+P0640,West Khasi Hills,H132,D2244,16,Female,Loose stools,Diarrhea,Medium,Hospital,Recovered,2025-09-09T03:03:41
+P0641,Dibrugarh,H235,D3984,70,Other,Headache,Typhoid,High,ASHA Worker,Hospitalized,2025-09-26T09:09:41
+P0642,Cachar,H346,D6208,51,Other,Dehydration,Diarrhea,Low,Clinic,Recovered,2025-09-13T12:01:41
+P0643,Kamrup,H265,D6688,37,Female,Dehydration,Diarrhea,High,Hospital,Hospitalized,2025-09-22T19:40:41
+P0644,West Khasi Hills,H736,D9498,20,Other,Fever,Dysentery,Low,ASHA Worker,Hospitalized,2025-08-31T05:10:41
+P0645,Kamrup,H751,D8874,46,Male,Dehydration,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-09T09:44:41
+P0646,Kamrup,H453,D1031,44,Other,Dehydration,Diarrhea,Medium,Clinic,Recovered,2025-09-22T08:23:41
+P0647,Imphal East,H685,D3960,74,Male,Fever,Typhoid,High,Hospital,Recovered,2025-08-27T12:31:41
+P0648,West Khasi Hills,H423,D2848,70,Other,Nausea,Hepatitis A,High,ASHA Worker,Deceased,2025-09-11T03:22:41
+P0649,Jorhat,H442,D7779,81,Other,Abdominal pain,Dysentery,Medium,ASHA Worker,Deceased,2025-09-05T02:10:41
+P0650,Sonitpur,H856,D4541,9,Male,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-09-25T17:15:41
+P0651,Sonitpur,H111,D1730,77,Other,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-20T00:28:41
+P0652,Mokokchung,H718,D1112,46,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Hospitalized,2025-09-24T07:23:41
+P0653,East Khasi Hills,H807,D2798,18,Male,Jaundice,Hepatitis A,High,Hospital,Deceased,2025-09-23T19:28:41
+P0654,Imphal East,H577,D3246,1,Other,Fever,Typhoid,High,Clinic,Deceased,2025-09-04T06:12:41
+P0655,Mokokchung,H305,D6711,15,Female,Watery diarrhea,Cholera,Medium,Clinic,Recovered,2025-09-24T08:28:41
+P0656,Cachar,H641,D9366,72,Male,Fever,Typhoid,Low,ASHA Worker,Recovered,2025-09-17T04:08:41
+P0657,Imphal East,H631,D6620,38,Female,Vomiting,Cholera,Medium,Clinic,Recovered,2025-08-30T06:56:41
+P0658,Ri-Bhoi,H661,D1447,72,Female,Muscle cramps,Cholera,High,Clinic,Hospitalized,2025-09-20T02:10:41
+P0659,West Khasi Hills,H825,D9361,15,Other,Loose stools,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-14T13:11:41
+P0660,Barpeta,H922,D4508,61,Other,Dark urine,Hepatitis A,High,Hospital,Recovered,2025-09-02T20:06:41
+P0661,Dibrugarh,H674,D7766,24,Female,Fever,Dysentery,High,Hospital,Hospitalized,2025-09-09T16:41:41
+P0662,Barpeta,H972,D6548,28,Female,Jaundice,Hepatitis A,Low,Hospital,Hospitalized,2025-09-14T14:31:41
+P0663,Ri-Bhoi,H636,D2878,6,Female,Dehydration,Diarrhea,Medium,Hospital,Hospitalized,2025-08-29T06:50:41
+P0664,Imphal East,H742,D3340,20,Male,Dark urine,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-03T03:12:41
+P0665,Barpeta,H865,D4253,3,Female,Muscle cramps,Cholera,High,ASHA Worker,Hospitalized,2025-09-07T10:26:41
+P0666,Dibrugarh,H392,D6020,76,Male,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-23T18:58:41
+P0667,Cachar,H486,D5043,59,Male,Bloody diarrhea,Dysentery,Medium,Hospital,Hospitalized,2025-09-15T20:48:41
+P0668,Shillong,H333,D3322,73,Female,Muscle cramps,Cholera,High,Clinic,Recovered,2025-09-08T00:58:41
+P0669,Mokokchung,H462,D2579,39,Male,Vomiting,Cholera,Medium,Hospital,Hospitalized,2025-09-09T12:07:41
+P0670,East Khasi Hills,H841,D5492,77,Other,Muscle cramps,Cholera,Low,Hospital,Recovered,2025-09-12T20:42:41
+P0671,Aizawl,H507,D4272,22,Other,Fatigue,Hepatitis A,High,ASHA Worker,Recovered,2025-09-11T00:23:41
+P0672,Dibrugarh,H952,D3575,25,Female,Abdominal pain,Dysentery,Medium,Hospital,Recovered,2025-08-29T02:08:41
+P0673,Sonitpur,H185,D9073,2,Female,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-08T02:31:41
+P0674,Ri-Bhoi,H592,D8204,12,Male,Vomiting,Cholera,Medium,Hospital,Recovered,2025-09-14T09:43:41
+P0675,Sonitpur,H796,D4777,59,Male,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-14T06:37:41
+P0676,East Khasi Hills,H720,D9554,60,Female,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-09-17T05:19:41
+P0677,Dibrugarh,H644,D4294,90,Other,Muscle cramps,Cholera,High,ASHA Worker,Recovered,2025-09-09T04:18:41
+P0678,Jorhat,H639,D9088,71,Female,Nausea,Hepatitis A,High,ASHA Worker,Recovered,2025-08-30T15:10:41
+P0679,Sonitpur,H215,D4206,78,Other,Fever,Dysentery,High,Clinic,Hospitalized,2025-09-18T15:49:41
+P0680,Cachar,H953,D6963,20,Female,Muscle cramps,Cholera,Low,ASHA Worker,Deceased,2025-09-23T17:09:41
+P0681,Cachar,H974,D2306,27,Male,Fever,Typhoid,High,Hospital,Hospitalized,2025-09-17T01:45:41
+P0682,Cachar,H847,D5201,42,Male,Abdominal pain,Typhoid,Medium,Hospital,Deceased,2025-09-21T19:39:41
+P0683,Aizawl,H788,D2457,44,Female,Severe dehydration,Cholera,Medium,Clinic,Recovered,2025-09-24T04:29:41
+P0684,Imphal East,H459,D1131,46,Other,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-08-27T23:55:41
+P0685,East Khasi Hills,H334,D7125,33,Male,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-08-29T04:08:41
+P0686,Cachar,H446,D1519,29,Female,Dehydration,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-01T08:02:41
+P0687,Shillong,H895,D9558,51,Male,Watery diarrhea,Cholera,High,Clinic,Deceased,2025-09-02T02:00:41
+P0688,Mokokchung,H769,D9479,16,Other,Dark urine,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-12T02:52:41
+P0689,Mokokchung,H698,D2453,21,Male,Abdominal pain,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-08T23:06:41
+P0690,Aizawl,H260,D6516,33,Other,Weakness,Typhoid,Low,Hospital,Recovered,2025-09-17T02:01:41
+P0691,Kohima,H252,D3708,86,Other,Jaundice,Hepatitis A,Medium,Hospital,Deceased,2025-09-09T14:19:41
+P0692,Dibrugarh,H198,D3538,50,Other,Headache,Typhoid,High,Hospital,Deceased,2025-09-16T13:03:41
+P0693,Ri-Bhoi,H652,D4386,47,Female,Watery diarrhea,Cholera,Medium,Clinic,Deceased,2025-09-15T19:52:41
+P0694,Kohima,H619,D9485,8,Male,Fever,Typhoid,Low,Hospital,Recovered,2025-09-03T12:27:41
+P0695,Sonitpur,H297,D8701,58,Male,Nausea,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-27T05:06:41
+P0696,West Khasi Hills,H658,D2063,53,Male,Abdominal pain,Typhoid,Low,Hospital,Hospitalized,2025-08-28T06:02:41
+P0697,Cachar,H637,D6338,41,Other,Jaundice,Hepatitis A,Medium,Clinic,Deceased,2025-09-06T02:00:41
+P0698,Sonitpur,H469,D5226,58,Other,Dehydration,Diarrhea,Medium,Clinic,Hospitalized,2025-09-25T00:58:41
+P0699,Imphal West,H457,D1251,52,Male,Watery diarrhea,Cholera,High,Clinic,Recovered,2025-09-22T06:21:41
+P0700,West Khasi Hills,H658,D2882,29,Male,Headache,Typhoid,Low,Clinic,Deceased,2025-09-17T01:03:41
+P0701,Kamrup,H194,D6328,74,Male,Loose stools,Diarrhea,Medium,Clinic,Hospitalized,2025-09-23T08:27:41
+P0702,Kamrup,H584,D6421,65,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Deceased,2025-08-28T21:24:41
+P0703,Cachar,H761,D8511,21,Male,Watery diarrhea,Cholera,Low,Hospital,Hospitalized,2025-09-08T15:29:41
+P0704,Kohima,H626,D4928,64,Female,Fatigue,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-22T03:16:41
+P0705,Barpeta,H428,D5225,9,Other,Fever,Typhoid,Medium,Clinic,Hospitalized,2025-09-14T07:06:41
+P0706,Sonitpur,H548,D8419,27,Male,Fatigue,Hepatitis A,High,Hospital,Hospitalized,2025-08-30T13:33:41
+P0707,Shillong,H500,D1718,56,Other,Watery diarrhea,Cholera,Medium,Hospital,Deceased,2025-09-21T23:26:41
+P0708,Jorhat,H459,D5216,89,Female,Severe dehydration,Cholera,Low,ASHA Worker,Deceased,2025-09-05T18:11:41
+P0709,Barpeta,H452,D7291,90,Other,Dark urine,Hepatitis A,Low,Clinic,Recovered,2025-09-26T03:51:41
+P0710,Ri-Bhoi,H406,D2083,44,Female,Fatigue,Hepatitis A,Low,Hospital,Deceased,2025-09-22T12:08:41
+P0711,Imphal West,H267,D2065,18,Female,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-09-24T15:15:41
+P0712,Cachar,H216,D8884,78,Female,Fever,Dysentery,Low,Clinic,Recovered,2025-09-22T19:39:41
+P0713,Mokokchung,H710,D2522,89,Other,Loose stools,Diarrhea,Medium,Clinic,Hospitalized,2025-09-05T08:44:41
+P0714,Cachar,H454,D5470,47,Male,Weakness,Typhoid,High,ASHA Worker,Recovered,2025-09-04T22:24:41
+P0715,West Khasi Hills,H164,D3452,88,Female,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-19T00:04:41
+P0716,Sonitpur,H517,D5271,52,Female,Weakness,Typhoid,Medium,ASHA Worker,Hospitalized,2025-08-29T11:37:41
+P0717,East Khasi Hills,H190,D2209,21,Male,Loose stools,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-24T12:10:41
+P0718,Kamrup,H560,D8779,13,Other,Jaundice,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-21T02:56:41
+P0719,Cachar,H555,D3660,72,Other,Weakness,Typhoid,Medium,ASHA Worker,Hospitalized,2025-08-30T03:36:41
+P0720,Imphal East,H446,D8931,38,Female,Stomach cramps,Diarrhea,High,Hospital,Hospitalized,2025-08-31T22:13:41
+P0721,Dibrugarh,H388,D3151,8,Male,Abdominal pain,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-19T20:26:41
+P0722,Shillong,H634,D8541,22,Other,Fever,Typhoid,Low,Hospital,Deceased,2025-09-15T22:14:41
+P0723,Jorhat,H351,D2328,29,Female,Severe dehydration,Cholera,Low,Clinic,Hospitalized,2025-09-24T09:32:41
+P0724,Cachar,H991,D8278,52,Other,Stomach cramps,Diarrhea,Low,Clinic,Recovered,2025-09-02T08:13:41
+P0725,Mokokchung,H328,D1170,70,Male,Bloody diarrhea,Dysentery,High,Clinic,Hospitalized,2025-09-25T22:44:41
+P0726,Dibrugarh,H278,D4656,2,Other,Stomach cramps,Diarrhea,High,Clinic,Recovered,2025-09-09T15:28:41
+P0727,Sonitpur,H434,D7860,43,Female,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-08-29T15:57:41
+P0728,Mokokchung,H288,D6711,28,Other,Fatigue,Hepatitis A,Low,Clinic,Hospitalized,2025-09-06T13:25:41
+P0729,Jorhat,H127,D6019,70,Female,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-22T23:46:41
+P0730,Imphal West,H123,D5617,48,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-01T04:00:41
+P0731,West Khasi Hills,H644,D1967,86,Female,Fever,Dysentery,Low,ASHA Worker,Recovered,2025-08-29T07:10:41
+P0732,Sonitpur,H729,D7059,9,Female,Abdominal pain,Dysentery,High,ASHA Worker,Deceased,2025-09-14T00:02:41
+P0733,Sonitpur,H863,D3257,8,Female,Fever,Dysentery,Low,Hospital,Recovered,2025-09-24T10:19:41
+P0734,Kohima,H796,D7577,16,Female,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-09-18T09:57:41
+P0735,Barpeta,H598,D2219,72,Female,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-19T17:00:41
+P0736,Jorhat,H119,D2885,50,Male,Weakness,Typhoid,High,Hospital,Hospitalized,2025-09-23T05:34:41
+P0737,Jorhat,H235,D4424,25,Other,Abdominal pain,Typhoid,High,ASHA Worker,Hospitalized,2025-09-18T18:58:41
+P0738,Dibrugarh,H221,D2159,20,Female,Fever,Typhoid,Low,Clinic,Recovered,2025-09-05T04:34:41
+P0739,Cachar,H587,D1304,30,Other,Bloody diarrhea,Dysentery,High,ASHA Worker,Recovered,2025-09-08T18:30:41
+P0740,Cachar,H226,D8964,59,Male,Fever,Dysentery,Low,ASHA Worker,Deceased,2025-09-09T18:24:41
+P0741,Imphal East,H537,D9173,88,Female,Fever,Dysentery,Low,Clinic,Recovered,2025-08-29T02:59:41
+P0742,East Khasi Hills,H972,D5697,19,Other,Headache,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-22T15:32:41
+P0743,Imphal West,H518,D7423,48,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-01T20:10:41
+P0744,Kohima,H166,D7385,28,Male,Watery diarrhea,Cholera,High,Hospital,Recovered,2025-09-09T00:56:41
+P0745,Sonitpur,H573,D9707,45,Other,Dark urine,Hepatitis A,High,ASHA Worker,Recovered,2025-09-13T00:23:41
+P0746,Ri-Bhoi,H412,D4368,44,Male,Vomiting,Cholera,Low,Clinic,Recovered,2025-09-11T15:44:41
+P0747,Ri-Bhoi,H894,D2717,7,Other,Nausea,Hepatitis A,Low,Clinic,Deceased,2025-09-22T02:20:41
+P0748,Imphal West,H724,D9580,7,Male,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-18T16:39:41
+P0749,Mokokchung,H296,D2322,50,Female,Fever,Typhoid,Low,ASHA Worker,Recovered,2025-09-23T08:12:41
+P0750,Shillong,H218,D7048,25,Other,Dark urine,Hepatitis A,Low,ASHA Worker,Recovered,2025-08-28T12:32:41
+P0751,Shillong,H468,D3689,44,Other,Loose stools,Diarrhea,Medium,Hospital,Recovered,2025-09-11T03:05:41
+P0752,East Khasi Hills,H742,D1109,6,Female,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-08-28T07:35:41
+P0753,Mokokchung,H285,D7440,69,Male,Dark urine,Hepatitis A,Medium,Clinic,Recovered,2025-09-10T07:56:41
+P0754,Shillong,H819,D7082,70,Female,Stomach cramps,Diarrhea,Medium,Hospital,Recovered,2025-09-03T09:55:41
+P0755,Jorhat,H261,D9070,87,Male,Muscle cramps,Cholera,Low,Hospital,Hospitalized,2025-08-27T22:07:41
+P0756,Kamrup,H362,D9178,7,Other,Weakness,Typhoid,Medium,ASHA Worker,Recovered,2025-09-09T20:35:41
+P0757,Mokokchung,H901,D1165,25,Female,Nausea,Hepatitis A,High,Clinic,Recovered,2025-09-21T20:20:41
+P0758,Barpeta,H656,D3863,58,Other,Dehydration,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-15T21:46:41
+P0759,Jorhat,H345,D1844,35,Female,Muscle cramps,Cholera,Low,Clinic,Deceased,2025-09-27T00:01:41
+P0760,East Khasi Hills,H989,D5787,9,Female,Abdominal pain,Typhoid,Medium,ASHA Worker,Deceased,2025-09-12T20:40:41
+P0761,Dibrugarh,H533,D1742,60,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-12T21:43:41
+P0762,East Khasi Hills,H995,D2687,86,Male,Bloody diarrhea,Dysentery,High,Hospital,Hospitalized,2025-09-15T23:10:41
+P0763,Imphal West,H634,D7067,23,Female,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-15T07:36:41
+P0764,East Khasi Hills,H354,D4417,80,Female,Fever,Dysentery,Low,Hospital,Hospitalized,2025-08-28T11:51:41
+P0765,Sonitpur,H908,D9437,4,Other,Loose stools,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-19T06:11:41
+P0766,Barpeta,H670,D9349,3,Other,Vomiting,Cholera,Low,ASHA Worker,Recovered,2025-09-21T08:21:41
+P0767,Mokokchung,H119,D1994,29,Other,Bloody diarrhea,Dysentery,Low,Clinic,Deceased,2025-09-05T07:00:41
+P0768,Jorhat,H817,D8262,88,Female,Severe dehydration,Cholera,Medium,Clinic,Recovered,2025-09-17T18:33:41
+P0769,East Khasi Hills,H433,D6853,58,Male,Stomach cramps,Diarrhea,Medium,Hospital,Deceased,2025-09-01T17:51:41
+P0770,East Khasi Hills,H481,D2531,54,Male,Loose stools,Diarrhea,Low,Clinic,Hospitalized,2025-09-18T18:34:41
+P0771,Kamrup,H755,D6915,84,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-08-30T09:16:41
+P0772,Dibrugarh,H240,D9807,4,Other,Muscle cramps,Cholera,High,Clinic,Recovered,2025-09-06T07:01:41
+P0773,Barpeta,H540,D6417,79,Female,Stomach cramps,Diarrhea,Low,Clinic,Hospitalized,2025-09-05T12:08:41
+P0774,Dibrugarh,H627,D6267,75,Male,Stomach cramps,Diarrhea,Medium,Clinic,Hospitalized,2025-09-18T13:19:41
+P0775,Kohima,H133,D8463,50,Male,Muscle cramps,Cholera,High,ASHA Worker,Deceased,2025-09-03T04:13:41
+P0776,Cachar,H110,D8451,38,Male,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-18T21:53:41
+P0777,Imphal East,H566,D6851,22,Male,Stomach cramps,Diarrhea,Medium,Hospital,Recovered,2025-09-15T15:34:41
+P0778,Shillong,H785,D6711,9,Female,Dehydration,Diarrhea,High,Hospital,Deceased,2025-09-12T06:22:41
+P0779,Cachar,H373,D6253,13,Male,Severe dehydration,Cholera,Low,Clinic,Hospitalized,2025-09-03T22:10:41
+P0780,Barpeta,H965,D4377,5,Male,Headache,Typhoid,Medium,Clinic,Hospitalized,2025-09-03T12:33:41
+P0781,Imphal West,H466,D5964,84,Male,Loose stools,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-26T22:08:41
+P0782,Jorhat,H706,D2567,54,Female,Dark urine,Hepatitis A,High,ASHA Worker,Deceased,2025-09-03T07:40:41
+P0783,West Khasi Hills,H941,D4203,67,Female,Dehydration,Diarrhea,High,Hospital,Deceased,2025-09-19T17:31:41
+P0784,Sonitpur,H631,D4884,69,Other,Abdominal pain,Typhoid,Low,Clinic,Recovered,2025-09-24T16:41:41
+P0785,Barpeta,H851,D5994,68,Other,Weakness,Typhoid,Medium,Clinic,Hospitalized,2025-09-11T21:25:41
+P0786,Imphal East,H718,D8615,26,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-06T06:11:41
+P0787,East Khasi Hills,H457,D3729,56,Other,Muscle cramps,Cholera,Low,Hospital,Deceased,2025-09-08T06:04:41
+P0788,Imphal West,H586,D1641,16,Other,Vomiting,Cholera,Low,ASHA Worker,Hospitalized,2025-09-14T07:56:41
+P0789,Kohima,H979,D8778,74,Other,Watery diarrhea,Cholera,High,ASHA Worker,Deceased,2025-09-01T21:33:41
+P0790,Ri-Bhoi,H922,D3359,56,Male,Stomach cramps,Diarrhea,Low,ASHA Worker,Deceased,2025-09-09T16:44:41
+P0791,Sonitpur,H827,D7384,4,Female,Fever,Typhoid,Low,Clinic,Hospitalized,2025-09-17T05:25:41
+P0792,Dibrugarh,H120,D1416,43,Other,Fatigue,Hepatitis A,High,Hospital,Hospitalized,2025-09-20T10:52:41
+P0793,Sonitpur,H315,D6076,44,Other,Fatigue,Hepatitis A,Low,Clinic,Hospitalized,2025-09-07T07:48:41
+P0794,East Khasi Hills,H670,D4494,58,Other,Fever,Typhoid,Medium,Hospital,Recovered,2025-09-16T00:50:41
+P0795,Sonitpur,H279,D7084,64,Male,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-08-30T21:50:41
+P0796,Imphal East,H933,D6800,80,Male,Fatigue,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-23T09:11:41
+P0797,Jorhat,H717,D2172,45,Female,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-26T11:58:41
+P0798,Aizawl,H308,D2898,88,Other,Fever,Dysentery,High,Hospital,Hospitalized,2025-09-05T22:30:41
+P0799,Cachar,H666,D9547,61,Female,Severe dehydration,Cholera,Medium,Hospital,Deceased,2025-09-19T15:13:41
+P0800,Jorhat,H971,D6299,62,Other,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-19T05:08:41
+P0801,Kohima,H160,D4675,66,Male,Stomach cramps,Diarrhea,High,Clinic,Hospitalized,2025-09-03T02:58:41
+P0802,Sonitpur,H375,D6014,62,Male,Nausea,Hepatitis A,Medium,Hospital,Deceased,2025-09-02T21:17:41
+P0803,Barpeta,H633,D1551,31,Male,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-10T01:45:41
+P0804,Shillong,H176,D9434,46,Female,Stomach cramps,Diarrhea,High,Clinic,Deceased,2025-09-08T13:07:41
+P0805,Barpeta,H584,D9439,6,Other,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-09-01T10:56:41
+P0806,Dibrugarh,H173,D2663,41,Male,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-09-07T05:14:41
+P0807,Mokokchung,H549,D1387,90,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Deceased,2025-09-10T05:31:41
+P0808,Kohima,H993,D3503,64,Male,Fever,Dysentery,Medium,ASHA Worker,Deceased,2025-09-15T09:10:41
+P0809,Sonitpur,H232,D7555,41,Male,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-04T07:44:41
+P0810,Cachar,H319,D6948,30,Male,Stomach cramps,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-14T15:46:41
+P0811,East Khasi Hills,H694,D7994,3,Other,Abdominal pain,Dysentery,High,ASHA Worker,Hospitalized,2025-08-28T10:20:41
+P0812,West Khasi Hills,H625,D5505,69,Other,Bloody diarrhea,Dysentery,Low,ASHA Worker,Recovered,2025-09-16T23:34:41
+P0813,West Khasi Hills,H370,D1600,54,Female,Jaundice,Hepatitis A,Low,Clinic,Recovered,2025-09-17T11:19:41
+P0814,Dibrugarh,H652,D1527,74,Other,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-09-24T16:24:41
+P0815,Shillong,H526,D5466,87,Other,Vomiting,Cholera,Low,ASHA Worker,Recovered,2025-09-18T19:10:41
+P0816,Kamrup,H915,D3388,83,Other,Severe dehydration,Cholera,Low,Clinic,Deceased,2025-09-23T12:18:41
+P0817,Sonitpur,H814,D2606,61,Other,Bloody diarrhea,Dysentery,Medium,Clinic,Recovered,2025-09-09T13:00:41
+P0818,Aizawl,H499,D5648,68,Other,Fever,Dysentery,High,ASHA Worker,Deceased,2025-08-31T15:36:41
+P0819,Shillong,H570,D9508,65,Female,Stomach cramps,Diarrhea,Medium,Clinic,Deceased,2025-09-05T08:54:41
+P0820,East Khasi Hills,H462,D8953,31,Female,Fever,Typhoid,Low,Clinic,Deceased,2025-09-17T07:37:41
+P0821,Mokokchung,H547,D6284,14,Male,Dehydration,Diarrhea,Medium,Clinic,Hospitalized,2025-09-20T23:41:41
+P0822,Barpeta,H647,D8389,59,Other,Bloody diarrhea,Dysentery,Low,Clinic,Recovered,2025-09-13T17:24:41
+P0823,Imphal East,H408,D6955,42,Female,Fever,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-11T09:28:41
+P0824,Imphal East,H974,D3561,44,Female,Fever,Typhoid,Low,Clinic,Deceased,2025-09-20T08:46:41
+P0825,Sonitpur,H191,D8248,51,Male,Dehydration,Diarrhea,Medium,Clinic,Recovered,2025-09-13T09:35:41
+P0826,Sonitpur,H667,D5577,69,Other,Bloody diarrhea,Dysentery,Low,Hospital,Recovered,2025-09-03T13:56:41
+P0827,Imphal West,H421,D7208,44,Female,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-13T19:13:41
+P0828,East Khasi Hills,H287,D8704,63,Female,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-13T20:07:41
+P0829,Jorhat,H500,D5470,88,Male,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-09-14T03:10:41
+P0830,Ri-Bhoi,H795,D6995,69,Male,Abdominal pain,Dysentery,High,ASHA Worker,Recovered,2025-09-04T12:50:41
+P0831,Mokokchung,H602,D8696,66,Female,Fever,Typhoid,Low,Hospital,Hospitalized,2025-08-28T07:16:41
+P0832,Imphal West,H790,D4995,50,Male,Abdominal pain,Dysentery,Medium,Hospital,Hospitalized,2025-09-02T08:25:41
+P0833,Kohima,H729,D9785,1,Female,Vomiting,Cholera,Medium,Hospital,Recovered,2025-08-31T05:29:41
+P0834,Ri-Bhoi,H552,D8612,48,Male,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-02T02:22:41
+P0835,Shillong,H346,D5351,76,Female,Fever,Dysentery,Low,Hospital,Recovered,2025-09-09T01:36:41
+P0836,Barpeta,H648,D1265,8,Male,Stomach cramps,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-07T08:02:41
+P0837,Barpeta,H436,D5216,81,Male,Abdominal pain,Dysentery,Low,ASHA Worker,Deceased,2025-08-31T18:04:41
+P0838,Dibrugarh,H446,D5631,37,Other,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-10T16:03:41
+P0839,Kamrup,H536,D6059,44,Female,Fever,Typhoid,Medium,ASHA Worker,Deceased,2025-09-09T00:49:41
+P0840,Mokokchung,H364,D9649,1,Male,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-09-08T21:39:41
+P0841,Kamrup,H148,D5900,37,Male,Abdominal pain,Dysentery,Medium,Clinic,Recovered,2025-09-26T04:04:41
+P0842,Shillong,H294,D4942,30,Male,Severe dehydration,Cholera,High,ASHA Worker,Hospitalized,2025-09-07T18:37:41
+P0843,Imphal East,H364,D4423,46,Female,Stomach cramps,Diarrhea,Low,ASHA Worker,Deceased,2025-08-30T10:46:41
+P0844,Barpeta,H935,D4585,86,Female,Muscle cramps,Cholera,High,ASHA Worker,Hospitalized,2025-09-21T11:05:41
+P0845,Sonitpur,H771,D8791,79,Male,Stomach cramps,Diarrhea,Low,Clinic,Recovered,2025-09-12T05:46:41
+P0846,Aizawl,H486,D5738,64,Other,Fever,Typhoid,High,Hospital,Recovered,2025-09-19T20:03:41
+P0847,Cachar,H263,D6216,31,Other,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-14T06:40:41
+P0848,West Khasi Hills,H762,D3178,5,Other,Headache,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-14T15:28:41
+P0849,West Khasi Hills,H224,D1046,56,Female,Fever,Dysentery,High,ASHA Worker,Recovered,2025-08-30T02:24:41
+P0850,Jorhat,H312,D6474,45,Female,Abdominal pain,Typhoid,Low,Clinic,Deceased,2025-09-03T07:02:41
+P0851,Kamrup,H736,D4216,46,Female,Severe dehydration,Cholera,High,Clinic,Deceased,2025-09-25T15:45:41
+P0852,Ri-Bhoi,H165,D4418,2,Other,Weakness,Typhoid,Low,Hospital,Deceased,2025-08-28T04:48:41
+P0853,West Khasi Hills,H898,D6748,72,Other,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-13T23:44:41
+P0854,Imphal East,H965,D1715,55,Male,Nausea,Hepatitis A,Low,Hospital,Recovered,2025-09-12T19:13:41
+P0855,Imphal West,H576,D3997,26,Other,Headache,Typhoid,Medium,Hospital,Recovered,2025-09-08T14:02:41
+P0856,Imphal East,H694,D9640,33,Male,Fever,Dysentery,Low,Hospital,Recovered,2025-08-28T03:52:41
+P0857,Jorhat,H539,D9401,3,Female,Watery diarrhea,Cholera,Medium,Hospital,Deceased,2025-09-07T19:08:41
+P0858,Dibrugarh,H607,D5924,35,Male,Nausea,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-21T02:32:41
+P0859,Kohima,H195,D4874,86,Male,Jaundice,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-15T07:39:41
+P0860,Imphal West,H622,D8385,49,Other,Muscle cramps,Cholera,High,Hospital,Hospitalized,2025-09-13T10:05:41
+P0861,Kohima,H751,D4242,90,Male,Dark urine,Hepatitis A,Medium,Hospital,Recovered,2025-09-27T05:10:41
+P0862,Imphal East,H955,D7098,43,Female,Fever,Dysentery,Medium,Clinic,Hospitalized,2025-09-09T03:25:41
+P0863,Barpeta,H232,D1717,68,Female,Dehydration,Diarrhea,High,Hospital,Hospitalized,2025-08-30T01:16:41
+P0864,Sonitpur,H614,D9030,12,Other,Weakness,Typhoid,High,Hospital,Deceased,2025-08-31T12:55:41
+P0865,Sonitpur,H339,D1091,9,Other,Muscle cramps,Cholera,Medium,Hospital,Hospitalized,2025-09-10T21:47:41
+P0866,Aizawl,H333,D6794,89,Other,Loose stools,Diarrhea,Low,ASHA Worker,Recovered,2025-09-04T13:09:41
+P0867,Kamrup,H109,D9168,7,Male,Watery diarrhea,Cholera,High,ASHA Worker,Recovered,2025-09-26T07:49:41
+P0868,Dibrugarh,H739,D6523,45,Female,Vomiting,Cholera,Low,Hospital,Hospitalized,2025-09-12T07:56:41
+P0869,Kohima,H296,D5809,13,Female,Weakness,Typhoid,High,ASHA Worker,Deceased,2025-09-13T19:43:41
+P0870,West Khasi Hills,H533,D3471,43,Other,Stomach cramps,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-15T07:38:41
+P0871,Sonitpur,H391,D2781,79,Other,Weakness,Typhoid,High,Clinic,Recovered,2025-09-09T16:55:41
+P0872,Sonitpur,H498,D5557,10,Male,Fever,Dysentery,Medium,ASHA Worker,Deceased,2025-09-04T16:45:41
+P0873,Sonitpur,H897,D3502,42,Male,Muscle cramps,Cholera,Medium,Clinic,Deceased,2025-08-29T08:16:41
+P0874,Dibrugarh,H687,D6550,85,Other,Loose stools,Diarrhea,Low,Hospital,Deceased,2025-08-30T10:06:41
+P0875,Barpeta,H183,D9093,49,Other,Vomiting,Cholera,High,ASHA Worker,Hospitalized,2025-09-20T00:25:41
+P0876,Imphal West,H577,D7515,43,Male,Weakness,Typhoid,Low,Clinic,Recovered,2025-09-05T21:10:41
+P0877,East Khasi Hills,H982,D1893,8,Other,Fever,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-24T14:29:41
+P0878,East Khasi Hills,H401,D6879,52,Male,Abdominal pain,Dysentery,High,Hospital,Deceased,2025-09-26T18:52:41
+P0879,West Khasi Hills,H972,D9290,81,Male,Abdominal pain,Typhoid,High,ASHA Worker,Recovered,2025-09-14T02:25:41
+P0880,Kamrup,H893,D4966,39,Female,Jaundice,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-08-31T23:20:41
+P0881,Ri-Bhoi,H507,D9024,88,Other,Bloody diarrhea,Dysentery,Low,Clinic,Recovered,2025-09-18T09:00:41
+P0882,West Khasi Hills,H402,D6515,58,Male,Abdominal pain,Dysentery,High,Clinic,Recovered,2025-09-16T08:04:41
+P0883,East Khasi Hills,H863,D4206,77,Male,Vomiting,Cholera,Medium,Hospital,Hospitalized,2025-09-02T21:55:41
+P0884,Dibrugarh,H701,D3970,78,Female,Stomach cramps,Diarrhea,High,Hospital,Hospitalized,2025-08-27T12:41:41
+P0885,Kamrup,H223,D1312,13,Male,Fever,Dysentery,High,Clinic,Deceased,2025-09-15T00:11:41
+P0886,Cachar,H565,D3049,75,Other,Stomach cramps,Diarrhea,High,Hospital,Recovered,2025-09-20T01:58:41
+P0887,Aizawl,H717,D9145,43,Male,Abdominal pain,Typhoid,High,ASHA Worker,Deceased,2025-09-17T21:18:41
+P0888,East Khasi Hills,H908,D6802,40,Male,Nausea,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-25T00:40:41
+P0889,Dibrugarh,H371,D5582,55,Other,Watery diarrhea,Cholera,Low,Hospital,Recovered,2025-09-07T02:24:41
+P0890,Kohima,H516,D4280,9,Other,Muscle cramps,Cholera,Low,ASHA Worker,Hospitalized,2025-09-15T21:07:41
+P0891,Jorhat,H652,D9038,53,Male,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-08-29T13:58:41
+P0892,East Khasi Hills,H117,D7787,12,Female,Weakness,Typhoid,High,Clinic,Recovered,2025-09-12T21:19:41
+P0893,Shillong,H321,D7992,41,Female,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-09T06:55:41
+P0894,Imphal West,H686,D8409,34,Other,Abdominal pain,Dysentery,Medium,Hospital,Recovered,2025-09-18T15:34:41
+P0895,Mokokchung,H712,D4970,54,Other,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-09-15T18:28:41
+P0896,Sonitpur,H979,D7699,55,Male,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-20T22:10:41
+P0897,Dibrugarh,H647,D4365,81,Female,Loose stools,Diarrhea,Medium,Hospital,Deceased,2025-09-03T23:50:41
+P0898,Mokokchung,H286,D9195,28,Female,Fatigue,Hepatitis A,Low,Hospital,Recovered,2025-09-07T09:02:41
+P0899,Shillong,H850,D2829,71,Female,Dehydration,Diarrhea,Low,Clinic,Hospitalized,2025-09-06T11:56:41
+P0900,Kamrup,H786,D4582,65,Male,Abdominal pain,Typhoid,Low,Clinic,Hospitalized,2025-09-24T11:20:41
+P0901,Jorhat,H402,D5598,90,Other,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-03T20:29:41
+P0902,Aizawl,H318,D7873,30,Female,Jaundice,Hepatitis A,High,Clinic,Recovered,2025-08-30T17:29:41
+P0903,Mokokchung,H172,D9160,37,Other,Fever,Dysentery,Low,Hospital,Recovered,2025-09-21T17:19:41
+P0904,Barpeta,H920,D1373,60,Female,Vomiting,Cholera,High,Hospital,Recovered,2025-09-18T09:15:41
+P0905,Kohima,H339,D5965,89,Female,Nausea,Hepatitis A,Low,Clinic,Deceased,2025-09-25T21:57:41
+P0906,Aizawl,H873,D8746,5,Female,Jaundice,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-14T15:09:41
+P0907,West Khasi Hills,H198,D5855,78,Female,Severe dehydration,Cholera,Low,Hospital,Hospitalized,2025-09-14T22:57:41
+P0908,Imphal East,H298,D5586,26,Female,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-15T04:15:41
+P0909,Imphal East,H580,D7385,60,Female,Loose stools,Diarrhea,High,Hospital,Recovered,2025-09-02T01:30:41
+P0910,Barpeta,H523,D1216,82,Other,Fatigue,Hepatitis A,Medium,Clinic,Recovered,2025-09-16T19:20:41
+P0911,Shillong,H162,D1777,35,Other,Fever,Typhoid,Medium,Hospital,Hospitalized,2025-09-20T02:18:41
+P0912,West Khasi Hills,H491,D8985,19,Male,Muscle cramps,Cholera,Medium,Clinic,Deceased,2025-09-27T06:28:41
+P0913,Jorhat,H119,D3894,48,Other,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-07T20:46:41
+P0914,Sonitpur,H120,D8890,32,Male,Severe dehydration,Cholera,Low,Hospital,Deceased,2025-09-13T13:43:41
+P0915,Mokokchung,H935,D1438,84,Male,Jaundice,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-12T22:41:41
+P0916,West Khasi Hills,H142,D1792,54,Female,Fever,Dysentery,Low,ASHA Worker,Recovered,2025-08-31T03:43:41
+P0917,Aizawl,H149,D1833,89,Female,Fever,Typhoid,Medium,Hospital,Deceased,2025-08-29T07:45:41
+P0918,Cachar,H667,D5449,27,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Deceased,2025-09-13T12:22:41
+P0919,Jorhat,H627,D6475,30,Female,Abdominal pain,Typhoid,High,Hospital,Deceased,2025-09-24T16:23:41
+P0920,Imphal East,H422,D3976,64,Male,Dehydration,Diarrhea,Low,Hospital,Hospitalized,2025-08-31T01:25:41
+P0921,Mokokchung,H876,D5867,77,Male,Muscle cramps,Cholera,Medium,Clinic,Hospitalized,2025-08-28T10:17:41
+P0922,Mokokchung,H896,D2037,2,Female,Abdominal pain,Dysentery,High,ASHA Worker,Recovered,2025-09-11T03:13:41
+P0923,Aizawl,H417,D6808,55,Other,Severe dehydration,Cholera,Low,Hospital,Hospitalized,2025-09-14T20:28:41
+P0924,Dibrugarh,H860,D4669,78,Other,Fatigue,Hepatitis A,Medium,Clinic,Recovered,2025-08-28T03:46:41
+P0925,Sonitpur,H472,D8655,69,Female,Fatigue,Hepatitis A,Medium,Hospital,Hospitalized,2025-08-30T21:54:41
+P0926,Sonitpur,H295,D3310,30,Female,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-09-23T03:23:41
+P0927,Kohima,H499,D5113,2,Male,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-09-01T08:00:41
+P0928,Sonitpur,H402,D6726,16,Female,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-09-20T08:09:41
+P0929,Shillong,H502,D6244,88,Other,Loose stools,Diarrhea,High,Clinic,Hospitalized,2025-09-15T03:16:41
+P0930,Kamrup,H610,D1716,39,Other,Dark urine,Hepatitis A,High,ASHA Worker,Recovered,2025-09-06T07:36:41
+P0931,Jorhat,H640,D8759,11,Male,Loose stools,Diarrhea,Low,Clinic,Hospitalized,2025-08-28T01:08:41
+P0932,Kamrup,H659,D9149,81,Male,Dehydration,Diarrhea,High,Clinic,Recovered,2025-09-09T09:28:41
+P0933,Shillong,H789,D8516,81,Female,Fever,Typhoid,Low,Clinic,Deceased,2025-09-13T16:05:41
+P0934,Kohima,H356,D3985,76,Male,Jaundice,Hepatitis A,High,Hospital,Hospitalized,2025-08-29T06:22:41
+P0935,Imphal West,H403,D4070,86,Male,Severe dehydration,Cholera,Low,Hospital,Recovered,2025-09-06T21:02:41
+P0936,Aizawl,H794,D1203,85,Male,Watery diarrhea,Cholera,High,ASHA Worker,Deceased,2025-09-04T10:31:41
+P0937,Dibrugarh,H203,D3520,42,Other,Nausea,Hepatitis A,Low,Hospital,Deceased,2025-08-30T09:46:41
+P0938,Mokokchung,H838,D1676,1,Male,Bloody diarrhea,Dysentery,Low,Hospital,Deceased,2025-09-01T01:05:41
+P0939,Kamrup,H918,D6528,22,Male,Severe dehydration,Cholera,High,Hospital,Deceased,2025-09-06T21:00:41
+P0940,Barpeta,H642,D6205,25,Other,Nausea,Hepatitis A,High,Hospital,Recovered,2025-08-30T11:34:41
+P0941,Dibrugarh,H552,D7571,32,Female,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-02T17:20:41
+P0942,Cachar,H133,D5768,43,Female,Dehydration,Diarrhea,Low,Clinic,Recovered,2025-08-29T18:38:41
+P0943,East Khasi Hills,H603,D5683,37,Male,Loose stools,Diarrhea,High,Clinic,Deceased,2025-09-20T18:23:41
+P0944,Sonitpur,H878,D1140,86,Other,Abdominal pain,Dysentery,High,ASHA Worker,Recovered,2025-08-28T20:02:41
+P0945,Sonitpur,H824,D7718,76,Male,Loose stools,Diarrhea,Low,Hospital,Hospitalized,2025-09-23T14:22:41
+P0946,Jorhat,H445,D7263,80,Female,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-21T18:15:41
+P0947,Aizawl,H865,D3075,65,Male,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-21T12:06:41
+P0948,Kamrup,H841,D1777,64,Female,Vomiting,Cholera,Medium,Clinic,Deceased,2025-09-22T13:41:41
+P0949,Kamrup,H337,D3125,85,Female,Headache,Typhoid,High,Clinic,Deceased,2025-09-08T22:18:41
+P0950,Jorhat,H826,D3348,52,Other,Headache,Typhoid,Medium,Clinic,Recovered,2025-09-11T10:12:41
+P0951,Mokokchung,H554,D6168,35,Female,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-16T02:57:41
+P0952,Aizawl,H815,D3813,51,Female,Stomach cramps,Diarrhea,Medium,Clinic,Deceased,2025-09-04T17:57:41
+P0953,Shillong,H273,D8760,71,Female,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-09-20T20:38:41
+P0954,Aizawl,H265,D2374,74,Male,Muscle cramps,Cholera,Low,ASHA Worker,Deceased,2025-09-05T16:40:41
+P0955,Cachar,H588,D3018,88,Female,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-14T22:24:41
+P0956,Sonitpur,H777,D8683,58,Other,Loose stools,Diarrhea,Low,Hospital,Hospitalized,2025-09-24T09:23:41
+P0957,Dibrugarh,H339,D6205,82,Female,Muscle cramps,Cholera,High,ASHA Worker,Recovered,2025-09-23T21:01:41
+P0958,Sonitpur,H987,D4216,62,Female,Dark urine,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-18T12:52:41
+P0959,Sonitpur,H399,D7749,65,Other,Bloody diarrhea,Dysentery,Medium,Hospital,Recovered,2025-09-11T23:39:41
+P0960,Kamrup,H295,D9291,28,Other,Dark urine,Hepatitis A,High,Hospital,Hospitalized,2025-09-20T02:05:41
+P0961,Barpeta,H403,D6280,50,Female,Weakness,Typhoid,Medium,Hospital,Hospitalized,2025-09-27T06:09:41
+P0962,Kohima,H585,D4632,6,Other,Fever,Dysentery,High,ASHA Worker,Recovered,2025-09-02T18:20:41
+P0963,Aizawl,H448,D1018,19,Female,Muscle cramps,Cholera,Low,ASHA Worker,Recovered,2025-08-28T17:45:41
+P0964,Kohima,H994,D2054,38,Male,Dehydration,Diarrhea,Medium,Hospital,Deceased,2025-09-18T23:06:41
+P0965,Shillong,H707,D2301,75,Other,Nausea,Hepatitis A,Low,Clinic,Recovered,2025-08-28T12:14:41
+P0966,Imphal East,H457,D8578,17,Male,Fatigue,Hepatitis A,Low,Hospital,Hospitalized,2025-09-22T15:34:41
+P0967,Ri-Bhoi,H146,D5958,26,Other,Weakness,Typhoid,High,ASHA Worker,Recovered,2025-08-27T13:55:41
+P0968,Imphal West,H978,D2959,29,Other,Abdominal pain,Typhoid,High,Clinic,Recovered,2025-09-12T18:01:41
+P0969,Shillong,H369,D9029,77,Male,Dehydration,Diarrhea,Low,ASHA Worker,Deceased,2025-09-19T18:20:41
+P0970,Shillong,H892,D2628,82,Other,Watery diarrhea,Cholera,Medium,Hospital,Recovered,2025-09-04T18:13:41
+P0971,Aizawl,H369,D6395,4,Other,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-09-08T07:56:41
+P0972,Imphal West,H990,D5014,4,Male,Vomiting,Cholera,Medium,Hospital,Recovered,2025-09-16T04:10:41
+P0973,Aizawl,H101,D3217,74,Female,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-09-04T16:13:41
+P0974,Kohima,H529,D8075,55,Male,Watery diarrhea,Cholera,Low,Hospital,Recovered,2025-09-05T00:51:41
+P0975,Sonitpur,H937,D8623,4,Male,Nausea,Hepatitis A,Medium,Clinic,Deceased,2025-09-18T07:38:41
+P0976,Barpeta,H878,D2714,9,Male,Fever,Typhoid,Medium,ASHA Worker,Deceased,2025-09-16T13:58:41
+P0977,Shillong,H764,D1968,22,Female,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-15T15:55:41
+P0978,Imphal West,H953,D1351,38,Other,Dark urine,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-22T16:38:41
+P0979,Kamrup,H805,D8345,10,Female,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-09-16T02:14:41
+P0980,Kamrup,H418,D6485,2,Male,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-19T19:48:41
+P0981,East Khasi Hills,H305,D1452,45,Female,Nausea,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-03T22:07:41
+P0982,Mokokchung,H118,D7309,78,Male,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-01T08:58:41
+P0983,Dibrugarh,H722,D6588,87,Other,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-09-22T03:53:41
+P0984,Imphal East,H854,D5148,55,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-20T11:57:41
+P0985,Dibrugarh,H908,D7559,90,Male,Dehydration,Diarrhea,Low,ASHA Worker,Deceased,2025-09-21T15:41:41
+P0986,Kamrup,H781,D8144,31,Male,Vomiting,Cholera,Low,Clinic,Recovered,2025-09-21T00:17:41
+P0987,Cachar,H545,D9566,65,Female,Fatigue,Hepatitis A,Low,Hospital,Hospitalized,2025-09-26T10:00:41
+P0988,Imphal East,H616,D3430,7,Other,Loose stools,Diarrhea,High,Hospital,Hospitalized,2025-09-09T02:12:41
+P0989,Aizawl,H654,D7393,18,Male,Dehydration,Diarrhea,High,Clinic,Deceased,2025-09-21T19:31:41
+P0990,Aizawl,H693,D7222,22,Male,Headache,Typhoid,High,Hospital,Recovered,2025-09-08T21:23:41
+P0991,Shillong,H256,D6159,4,Other,Fever,Typhoid,High,ASHA Worker,Hospitalized,2025-09-11T01:56:41
+P0992,Cachar,H412,D5824,15,Other,Nausea,Hepatitis A,Low,ASHA Worker,Recovered,2025-08-29T00:30:41
+P0993,Imphal West,H365,D8555,79,Male,Dark urine,Hepatitis A,Low,Hospital,Deceased,2025-09-17T06:36:41
+P0994,Shillong,H583,D2533,89,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-13T01:51:41
+P0995,Imphal West,H143,D5732,34,Male,Fatigue,Hepatitis A,Low,ASHA Worker,Recovered,2025-08-31T07:49:41
+P0996,Sonitpur,H536,D4207,51,Other,Stomach cramps,Diarrhea,Medium,Hospital,Deceased,2025-09-03T22:29:41
+P0997,Ri-Bhoi,H752,D4338,11,Other,Stomach cramps,Diarrhea,Low,Hospital,Recovered,2025-09-01T16:32:41
+P0998,Shillong,H337,D3590,87,Other,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-08-31T05:49:41
+P0999,East Khasi Hills,H842,D9093,64,Female,Jaundice,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-10T20:02:41
+P1000,Shillong,H736,D4822,22,Other,Vomiting,Cholera,Medium,Clinic,Recovered,2025-09-04T13:38:41
+P1001,West Khasi Hills,H415,D3791,44,Male,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-19T11:23:41
+P1002,Shillong,H467,D5833,57,Other,Loose stools,Diarrhea,High,Clinic,Hospitalized,2025-09-07T11:30:41
+P1003,Jorhat,H118,D2292,28,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-08T04:58:41
+P1004,Jorhat,H208,D1391,54,Female,Bloody diarrhea,Dysentery,High,Clinic,Recovered,2025-08-29T18:25:41
+P1005,West Khasi Hills,H774,D7494,18,Other,Abdominal pain,Typhoid,Low,Clinic,Deceased,2025-09-24T16:25:41
+P1006,Imphal East,H725,D8372,86,Female,Loose stools,Diarrhea,Medium,ASHA Worker,Deceased,2025-08-30T05:56:41
+P1007,West Khasi Hills,H452,D3327,39,Other,Nausea,Hepatitis A,High,Clinic,Deceased,2025-09-15T15:12:41
+P1008,Kohima,H945,D9777,37,Male,Loose stools,Diarrhea,High,ASHA Worker,Recovered,2025-08-29T19:24:41
+P1009,Mokokchung,H338,D8930,56,Male,Nausea,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-12T11:49:41
+P1010,Jorhat,H321,D9012,35,Female,Abdominal pain,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-12T08:05:41
+P1011,Barpeta,H962,D7021,16,Female,Fever,Typhoid,High,Hospital,Recovered,2025-09-13T22:44:41
+P1012,East Khasi Hills,H536,D2570,53,Female,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-08-30T13:29:41
+P1013,Imphal East,H224,D7221,25,Female,Muscle cramps,Cholera,High,ASHA Worker,Deceased,2025-09-04T12:55:41
+P1014,East Khasi Hills,H221,D6957,85,Other,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-09-17T05:14:41
+P1015,Shillong,H169,D6854,43,Male,Stomach cramps,Diarrhea,High,Hospital,Deceased,2025-09-19T12:51:41
+P1016,Mokokchung,H532,D8587,58,Male,Nausea,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-23T07:15:41
+P1017,Shillong,H159,D9821,41,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-02T15:54:41
+P1018,Mokokchung,H224,D2586,74,Female,Bloody diarrhea,Dysentery,High,Clinic,Deceased,2025-08-28T00:34:41
+P1019,West Khasi Hills,H712,D1003,73,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-14T10:46:41
+P1020,Cachar,H139,D8922,54,Other,Fever,Dysentery,High,Clinic,Recovered,2025-09-22T13:06:41
+P1021,Mokokchung,H796,D3238,58,Other,Vomiting,Cholera,Medium,Clinic,Recovered,2025-09-14T10:35:41
+P1022,Barpeta,H991,D4023,29,Female,Loose stools,Diarrhea,High,ASHA Worker,Recovered,2025-09-09T14:03:41
+P1023,Sonitpur,H368,D1042,65,Male,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-20T13:43:41
+P1024,Aizawl,H626,D3934,16,Male,Dehydration,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-05T11:30:41
+P1025,West Khasi Hills,H693,D6510,9,Male,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-12T09:31:41
+P1026,West Khasi Hills,H262,D6659,32,Female,Fever,Typhoid,Low,Hospital,Hospitalized,2025-09-24T23:19:41
+P1027,Cachar,H975,D4364,2,Other,Weakness,Typhoid,Low,Clinic,Deceased,2025-09-20T10:15:41
+P1028,Cachar,H802,D9561,9,Male,Loose stools,Diarrhea,Low,ASHA Worker,Deceased,2025-09-06T12:19:41
+P1029,Jorhat,H867,D2679,40,Male,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-21T08:04:41
+P1030,Imphal West,H249,D9987,71,Other,Fatigue,Hepatitis A,High,Clinic,Hospitalized,2025-09-12T16:57:41
+P1031,East Khasi Hills,H220,D7965,59,Male,Nausea,Hepatitis A,Low,ASHA Worker,Deceased,2025-08-31T18:31:41
+P1032,Barpeta,H456,D2782,10,Male,Loose stools,Diarrhea,High,Clinic,Deceased,2025-09-21T17:42:41
+P1033,Kohima,H977,D9132,31,Male,Fever,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-11T22:45:41
+P1034,Kohima,H428,D2770,83,Male,Nausea,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-24T04:34:41
+P1035,East Khasi Hills,H636,D3354,58,Other,Weakness,Typhoid,High,Hospital,Deceased,2025-09-04T11:34:41
+P1036,Cachar,H253,D8125,48,Male,Muscle cramps,Cholera,High,ASHA Worker,Deceased,2025-09-17T15:07:41
+P1037,Kamrup,H671,D4492,23,Female,Fever,Typhoid,High,Clinic,Hospitalized,2025-09-09T04:00:41
+P1038,Imphal East,H938,D5492,56,Other,Watery diarrhea,Cholera,Medium,Hospital,Deceased,2025-08-29T19:36:41
+P1039,Imphal East,H146,D7146,26,Male,Fatigue,Hepatitis A,High,ASHA Worker,Deceased,2025-09-21T04:11:41
+P1040,Cachar,H515,D6878,9,Female,Severe dehydration,Cholera,Medium,Hospital,Deceased,2025-09-19T11:16:41
+P1041,Kohima,H594,D2217,64,Female,Weakness,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-22T15:22:41
+P1042,Jorhat,H944,D5463,1,Male,Fatigue,Hepatitis A,Medium,Hospital,Recovered,2025-09-01T20:47:41
+P1043,Imphal West,H721,D6479,60,Male,Fever,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-22T12:18:41
+P1044,East Khasi Hills,H346,D5649,48,Other,Jaundice,Hepatitis A,Low,Clinic,Deceased,2025-08-28T21:25:41
+P1045,Kamrup,H435,D4546,70,Female,Bloody diarrhea,Dysentery,Low,Hospital,Deceased,2025-09-12T07:04:41
+P1046,Kamrup,H900,D9679,80,Female,Fatigue,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-18T01:05:41
+P1047,Cachar,H864,D9666,83,Male,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-09-04T05:49:41
+P1048,Kohima,H161,D9113,20,Male,Fatigue,Hepatitis A,High,Clinic,Recovered,2025-09-24T06:18:41
+P1049,Kamrup,H680,D6683,68,Other,Fatigue,Hepatitis A,Low,Clinic,Hospitalized,2025-09-14T01:39:41
+P1050,Imphal West,H317,D6789,78,Other,Weakness,Typhoid,Medium,Clinic,Deceased,2025-09-18T16:09:41
+P1051,Shillong,H452,D2049,57,Male,Stomach cramps,Diarrhea,Low,Clinic,Recovered,2025-08-30T06:32:41
+P1052,Aizawl,H728,D7080,8,Male,Severe dehydration,Cholera,Medium,Clinic,Deceased,2025-09-16T23:20:41
+P1053,East Khasi Hills,H191,D9731,48,Male,Headache,Typhoid,Medium,ASHA Worker,Recovered,2025-09-24T21:57:41
+P1054,Ri-Bhoi,H685,D5417,85,Female,Muscle cramps,Cholera,Low,Clinic,Recovered,2025-09-06T07:54:41
+P1055,Sonitpur,H610,D5480,18,Other,Dehydration,Diarrhea,High,Clinic,Recovered,2025-09-13T15:45:41
+P1056,Mokokchung,H264,D9521,54,Male,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-12T14:30:41
+P1057,Barpeta,H127,D1509,20,Other,Fatigue,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-24T00:32:41
+P1058,Barpeta,H491,D4036,55,Female,Dark urine,Hepatitis A,Low,Hospital,Hospitalized,2025-09-01T10:04:41
+P1059,Kohima,H775,D4560,75,Other,Watery diarrhea,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-13T00:29:41
+P1060,West Khasi Hills,H564,D4824,62,Male,Weakness,Typhoid,High,Clinic,Hospitalized,2025-09-13T17:32:41
+P1061,Dibrugarh,H411,D2338,34,Other,Abdominal pain,Typhoid,Medium,Hospital,Hospitalized,2025-09-15T16:02:41
+P1062,Dibrugarh,H139,D8418,71,Female,Bloody diarrhea,Dysentery,High,Hospital,Deceased,2025-09-08T04:35:41
+P1063,Imphal West,H280,D6495,62,Female,Fever,Dysentery,High,ASHA Worker,Hospitalized,2025-09-03T20:36:41
+P1064,Cachar,H604,D8043,21,Female,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-04T01:14:41
+P1065,Barpeta,H401,D1972,50,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-08-29T22:50:41
+P1066,Jorhat,H761,D9618,32,Female,Loose stools,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-12T04:10:41
+P1067,Ri-Bhoi,H369,D5482,48,Male,Vomiting,Cholera,Medium,ASHA Worker,Recovered,2025-09-11T08:07:41
+P1068,Imphal East,H885,D4457,70,Other,Stomach cramps,Diarrhea,High,Hospital,Hospitalized,2025-09-10T22:51:41
+P1069,East Khasi Hills,H816,D8767,20,Other,Stomach cramps,Diarrhea,Low,Hospital,Recovered,2025-09-04T11:13:41
+P1070,Imphal East,H268,D8594,88,Male,Vomiting,Cholera,Low,ASHA Worker,Hospitalized,2025-08-31T06:56:41
+P1071,Mokokchung,H650,D2708,62,Male,Dehydration,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-15T08:40:41
+P1072,Sonitpur,H404,D6104,49,Female,Bloody diarrhea,Dysentery,High,Clinic,Hospitalized,2025-09-08T21:14:41
+P1073,Imphal East,H977,D7052,84,Male,Headache,Typhoid,Low,ASHA Worker,Recovered,2025-09-09T04:26:41
+P1074,Imphal West,H642,D7920,8,Female,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-14T22:25:41
+P1075,Imphal East,H994,D7179,10,Other,Weakness,Typhoid,Medium,Hospital,Deceased,2025-09-24T07:55:41
+P1076,East Khasi Hills,H581,D9367,74,Male,Severe dehydration,Cholera,High,Clinic,Recovered,2025-09-15T08:53:41
+P1077,Kohima,H831,D8899,82,Male,Loose stools,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-08T13:36:41
+P1078,Dibrugarh,H732,D3503,82,Female,Severe dehydration,Cholera,Medium,ASHA Worker,Deceased,2025-09-05T11:18:41
+P1079,Imphal East,H254,D7263,43,Other,Severe dehydration,Cholera,High,Clinic,Recovered,2025-09-02T00:37:41
+P1080,West Khasi Hills,H899,D3821,23,Other,Severe dehydration,Cholera,Medium,Hospital,Hospitalized,2025-09-04T17:03:41
+P1081,East Khasi Hills,H351,D5434,13,Other,Bloody diarrhea,Dysentery,Low,Hospital,Recovered,2025-09-14T12:17:41
+P1082,Mokokchung,H751,D9377,41,Other,Dark urine,Hepatitis A,High,Clinic,Recovered,2025-09-18T02:55:41
+P1083,East Khasi Hills,H938,D9224,40,Male,Abdominal pain,Typhoid,Low,Clinic,Recovered,2025-09-19T20:55:41
+P1084,East Khasi Hills,H751,D9188,67,Female,Dehydration,Diarrhea,Low,ASHA Worker,Hospitalized,2025-09-20T00:01:41
+P1085,Aizawl,H862,D9106,1,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Hospitalized,2025-09-02T11:04:41
+P1086,West Khasi Hills,H369,D7481,56,Other,Fever,Dysentery,High,ASHA Worker,Hospitalized,2025-09-19T01:30:41
+P1087,Ri-Bhoi,H229,D3289,43,Other,Muscle cramps,Cholera,High,Hospital,Deceased,2025-09-16T04:57:41
+P1088,West Khasi Hills,H274,D2956,54,Other,Dehydration,Diarrhea,Low,Hospital,Recovered,2025-08-31T15:11:41
+P1089,Kamrup,H464,D5359,8,Male,Abdominal pain,Dysentery,Low,Clinic,Hospitalized,2025-09-23T21:30:41
+P1090,Dibrugarh,H243,D4427,61,Other,Fatigue,Hepatitis A,Low,ASHA Worker,Hospitalized,2025-09-09T02:33:41
+P1091,Kohima,H389,D9079,31,Female,Fever,Typhoid,Medium,ASHA Worker,Recovered,2025-09-03T02:52:41
+P1092,Imphal East,H495,D2288,54,Male,Abdominal pain,Dysentery,Medium,ASHA Worker,Deceased,2025-09-11T11:50:41
+P1093,Shillong,H976,D4250,74,Male,Severe dehydration,Cholera,Medium,ASHA Worker,Deceased,2025-08-31T07:18:41
+P1094,Imphal East,H338,D7621,19,Other,Fever,Typhoid,High,Hospital,Hospitalized,2025-08-28T08:06:41
+P1095,Mokokchung,H577,D2576,28,Other,Dark urine,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-25T04:44:41
+P1096,Imphal East,H534,D4196,85,Male,Dehydration,Diarrhea,Low,ASHA Worker,Hospitalized,2025-08-28T03:40:41
+P1097,Jorhat,H277,D1039,13,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Recovered,2025-09-12T16:21:41
+P1098,Barpeta,H446,D7283,66,Other,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-09T19:41:41
+P1099,Dibrugarh,H481,D7768,73,Female,Abdominal pain,Typhoid,High,Clinic,Hospitalized,2025-09-13T13:37:41
+P1100,Dibrugarh,H355,D9560,85,Female,Vomiting,Cholera,High,Clinic,Deceased,2025-09-01T05:22:41
+P1101,Shillong,H330,D3477,5,Female,Muscle cramps,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-08T00:23:41
+P1102,Sonitpur,H462,D3277,24,Female,Dark urine,Hepatitis A,High,Hospital,Deceased,2025-09-01T00:56:41
+P1103,Kamrup,H152,D8820,39,Other,Muscle cramps,Cholera,High,ASHA Worker,Recovered,2025-09-11T17:02:41
+P1104,East Khasi Hills,H228,D8873,37,Male,Headache,Typhoid,Low,Hospital,Recovered,2025-09-21T19:59:41
+P1105,Sonitpur,H243,D3853,13,Male,Dark urine,Hepatitis A,Medium,Hospital,Deceased,2025-09-27T09:05:41
+P1106,Mokokchung,H306,D4234,40,Male,Abdominal pain,Typhoid,High,Clinic,Hospitalized,2025-09-18T04:48:41
+P1107,Cachar,H728,D1288,87,Male,Abdominal pain,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-15T19:16:41
+P1108,Imphal East,H571,D9024,33,Male,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-09-07T10:20:41
+P1109,Jorhat,H955,D2966,59,Female,Abdominal pain,Typhoid,Low,ASHA Worker,Deceased,2025-09-05T23:07:41
+P1110,Mokokchung,H839,D3754,22,Male,Severe dehydration,Cholera,Medium,ASHA Worker,Recovered,2025-09-11T19:48:41
+P1111,East Khasi Hills,H631,D3453,14,Female,Watery diarrhea,Cholera,Medium,ASHA Worker,Deceased,2025-09-01T20:15:41
+P1112,Dibrugarh,H697,D7192,19,Other,Dehydration,Diarrhea,High,Clinic,Recovered,2025-08-31T12:42:41
+P1113,Imphal West,H323,D8556,34,Male,Severe dehydration,Cholera,Low,Clinic,Recovered,2025-09-18T07:24:41
+P1114,Mokokchung,H125,D2011,63,Other,Muscle cramps,Cholera,Low,ASHA Worker,Hospitalized,2025-09-04T20:56:41
+P1115,Mokokchung,H509,D1437,23,Male,Bloody diarrhea,Dysentery,Low,Hospital,Deceased,2025-08-29T12:43:41
+P1116,Barpeta,H800,D2953,59,Female,Vomiting,Cholera,High,Hospital,Hospitalized,2025-08-29T00:44:41
+P1117,Imphal West,H488,D6425,15,Male,Weakness,Typhoid,Low,ASHA Worker,Deceased,2025-09-08T08:29:41
+P1118,Jorhat,H965,D1986,10,Female,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-19T06:34:41
+P1119,Imphal East,H172,D6014,16,Other,Watery diarrhea,Cholera,Medium,Hospital,Recovered,2025-09-21T10:46:41
+P1120,Shillong,H535,D5030,89,Female,Fatigue,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-05T21:28:41
+P1121,Barpeta,H268,D9695,62,Female,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-08-31T10:01:41
+P1122,West Khasi Hills,H651,D7731,60,Male,Fever,Dysentery,High,Clinic,Recovered,2025-09-02T08:27:41
+P1123,Shillong,H729,D1496,17,Female,Loose stools,Diarrhea,High,Hospital,Deceased,2025-09-09T00:27:41
+P1124,Barpeta,H710,D2829,47,Other,Loose stools,Diarrhea,Low,Hospital,Recovered,2025-09-12T04:32:41
+P1125,West Khasi Hills,H936,D4846,53,Female,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-01T20:09:41
+P1126,Barpeta,H193,D7390,14,Other,Fever,Typhoid,Low,Clinic,Recovered,2025-09-16T04:00:41
+P1127,Aizawl,H432,D7173,15,Female,Abdominal pain,Dysentery,Low,Hospital,Hospitalized,2025-09-18T10:47:41
+P1128,Ri-Bhoi,H490,D4345,76,Female,Vomiting,Cholera,Medium,Clinic,Deceased,2025-09-21T22:58:41
+P1129,Jorhat,H943,D8214,89,Female,Fever,Typhoid,Low,Clinic,Hospitalized,2025-09-08T07:20:41
+P1130,Mokokchung,H350,D3599,55,Female,Muscle cramps,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-25T06:57:41
+P1131,Cachar,H455,D1795,27,Male,Abdominal pain,Dysentery,Low,Hospital,Deceased,2025-09-04T08:08:41
+P1132,Ri-Bhoi,H919,D5964,28,Male,Muscle cramps,Cholera,Medium,Hospital,Recovered,2025-09-05T01:31:41
+P1133,Shillong,H338,D9210,86,Male,Watery diarrhea,Cholera,Low,Clinic,Deceased,2025-09-03T05:02:41
+P1134,Jorhat,H931,D1443,8,Female,Muscle cramps,Cholera,High,Hospital,Hospitalized,2025-09-07T17:53:41
+P1135,Sonitpur,H558,D3193,1,Female,Fever,Typhoid,High,Clinic,Hospitalized,2025-09-24T01:17:41
+P1136,Dibrugarh,H451,D1667,48,Other,Stomach cramps,Diarrhea,High,ASHA Worker,Recovered,2025-09-22T09:14:41
+P1137,Imphal West,H997,D8855,23,Other,Muscle cramps,Cholera,Medium,ASHA Worker,Deceased,2025-09-12T20:59:41
+P1138,Ri-Bhoi,H391,D8325,57,Female,Bloody diarrhea,Dysentery,High,Clinic,Hospitalized,2025-09-18T04:49:41
+P1139,Mokokchung,H272,D1169,52,Female,Loose stools,Diarrhea,Medium,Hospital,Deceased,2025-09-01T08:05:41
+P1140,Aizawl,H101,D6033,43,Male,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-17T21:03:41
+P1141,Imphal West,H711,D2962,74,Other,Abdominal pain,Dysentery,Low,Hospital,Deceased,2025-09-07T15:20:41
+P1142,Kamrup,H240,D9683,38,Male,Nausea,Hepatitis A,Medium,Hospital,Recovered,2025-09-15T23:16:41
+P1143,Sonitpur,H456,D9203,78,Other,Dehydration,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-19T15:46:41
+P1144,Imphal West,H777,D5423,83,Male,Fever,Dysentery,Medium,Clinic,Deceased,2025-09-24T13:05:41
+P1145,Mokokchung,H876,D8768,75,Other,Headache,Typhoid,High,Clinic,Deceased,2025-09-16T02:56:41
+P1146,East Khasi Hills,H199,D4259,8,Female,Headache,Typhoid,Low,Clinic,Recovered,2025-09-19T22:06:41
+P1147,Jorhat,H437,D8708,36,Other,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-10T14:49:41
+P1148,West Khasi Hills,H686,D4095,10,Male,Muscle cramps,Cholera,Low,Hospital,Recovered,2025-09-24T07:09:41
+P1149,West Khasi Hills,H346,D5924,3,Male,Severe dehydration,Cholera,Low,Hospital,Deceased,2025-08-31T02:31:41
+P1150,Cachar,H164,D9867,72,Female,Loose stools,Diarrhea,Low,ASHA Worker,Recovered,2025-09-13T17:14:41
+P1151,Dibrugarh,H926,D8115,26,Other,Dark urine,Hepatitis A,High,Hospital,Hospitalized,2025-09-20T13:57:41
+P1152,Dibrugarh,H234,D1202,7,Female,Fever,Dysentery,Medium,Clinic,Deceased,2025-09-26T17:15:41
+P1153,Ri-Bhoi,H910,D8515,40,Male,Watery diarrhea,Cholera,High,ASHA Worker,Deceased,2025-09-17T07:17:41
+P1154,Imphal West,H105,D2971,87,Female,Weakness,Typhoid,Low,ASHA Worker,Recovered,2025-09-27T00:56:41
+P1155,Barpeta,H454,D6155,46,Male,Dark urine,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-23T04:32:41
+P1156,Mokokchung,H410,D2029,40,Other,Watery diarrhea,Cholera,Medium,Clinic,Deceased,2025-09-08T15:22:41
+P1157,Jorhat,H189,D1969,84,Male,Vomiting,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-11T13:01:41
+P1158,Jorhat,H919,D4073,27,Other,Dehydration,Diarrhea,Low,Clinic,Recovered,2025-09-24T06:35:41
+P1159,Kamrup,H415,D7555,75,Male,Fever,Dysentery,Medium,Hospital,Recovered,2025-09-04T22:24:41
+P1160,Dibrugarh,H279,D6677,30,Male,Fatigue,Hepatitis A,High,Hospital,Deceased,2025-09-16T03:27:41
+P1161,Ri-Bhoi,H444,D8554,27,Male,Loose stools,Diarrhea,Low,Clinic,Recovered,2025-09-20T05:46:41
+P1162,Shillong,H416,D3305,4,Male,Abdominal pain,Typhoid,Low,Hospital,Hospitalized,2025-09-14T17:11:41
+P1163,Mokokchung,H503,D8330,40,Female,Abdominal pain,Dysentery,High,Hospital,Hospitalized,2025-09-08T18:34:41
+P1164,Mokokchung,H519,D6706,71,Male,Fever,Dysentery,High,Clinic,Recovered,2025-09-25T04:44:41
+P1165,Shillong,H687,D5508,54,Male,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-08T15:44:41
+P1166,East Khasi Hills,H983,D5972,42,Male,Fever,Dysentery,Medium,Hospital,Deceased,2025-09-08T14:46:41
+P1167,Dibrugarh,H423,D5820,59,Female,Watery diarrhea,Cholera,Medium,Hospital,Recovered,2025-09-09T09:12:41
+P1168,Kohima,H923,D2764,56,Other,Fever,Dysentery,High,Hospital,Hospitalized,2025-09-23T01:26:41
+P1169,Kohima,H972,D8398,29,Male,Abdominal pain,Dysentery,Low,ASHA Worker,Deceased,2025-09-27T00:58:41
+P1170,Imphal East,H338,D7284,82,Other,Dehydration,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-08T05:49:41
+P1171,Mokokchung,H202,D7855,54,Other,Headache,Typhoid,Medium,ASHA Worker,Deceased,2025-09-12T00:35:41
+P1172,Barpeta,H986,D4764,30,Male,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-11T06:39:41
+P1173,Sonitpur,H676,D1882,34,Other,Vomiting,Cholera,Medium,Hospital,Deceased,2025-08-31T05:22:41
+P1174,Shillong,H406,D5924,70,Female,Dark urine,Hepatitis A,Low,ASHA Worker,Hospitalized,2025-08-27T20:21:41
+P1175,Ri-Bhoi,H808,D1891,53,Female,Loose stools,Diarrhea,Low,Hospital,Deceased,2025-09-01T20:05:41
+P1176,Sonitpur,H213,D8120,40,Male,Severe dehydration,Cholera,Medium,Clinic,Deceased,2025-09-09T16:20:41
+P1177,Ri-Bhoi,H798,D7951,75,Other,Muscle cramps,Cholera,Medium,ASHA Worker,Recovered,2025-09-22T18:15:41
+P1178,East Khasi Hills,H180,D7164,56,Female,Stomach cramps,Diarrhea,Low,Clinic,Hospitalized,2025-09-13T03:32:41
+P1179,West Khasi Hills,H881,D5230,90,Female,Jaundice,Hepatitis A,High,ASHA Worker,Recovered,2025-09-24T10:17:41
+P1180,Dibrugarh,H860,D7877,4,Other,Watery diarrhea,Cholera,High,Hospital,Deceased,2025-09-24T08:51:41
+P1181,Mokokchung,H257,D9197,73,Other,Headache,Typhoid,Low,Hospital,Deceased,2025-09-08T20:18:41
+P1182,East Khasi Hills,H816,D2477,26,Male,Nausea,Hepatitis A,Low,Hospital,Hospitalized,2025-09-19T00:01:41
+P1183,Dibrugarh,H235,D5677,82,Male,Dark urine,Hepatitis A,Low,Clinic,Deceased,2025-09-14T18:13:41
+P1184,Kohima,H867,D3065,49,Female,Bloody diarrhea,Dysentery,Medium,Clinic,Deceased,2025-09-18T08:40:41
+P1185,Aizawl,H255,D6681,3,Male,Dehydration,Diarrhea,Low,Hospital,Deceased,2025-09-16T01:04:41
+P1186,East Khasi Hills,H629,D5452,72,Other,Stomach cramps,Diarrhea,High,Hospital,Hospitalized,2025-09-25T15:05:41
+P1187,Shillong,H107,D4951,4,Female,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-24T13:14:41
+P1188,Aizawl,H369,D6439,3,Female,Abdominal pain,Typhoid,Low,Clinic,Recovered,2025-09-12T08:16:41
+P1189,Dibrugarh,H441,D1238,75,Male,Dark urine,Hepatitis A,High,Clinic,Deceased,2025-09-14T22:12:41
+P1190,Ri-Bhoi,H177,D3066,29,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-11T20:26:41
+P1191,Barpeta,H447,D8735,84,Male,Fatigue,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-09T08:22:41
+P1192,Kamrup,H395,D9448,20,Other,Fever,Dysentery,Medium,ASHA Worker,Recovered,2025-09-14T12:14:41
+P1193,Imphal West,H360,D1908,24,Male,Muscle cramps,Cholera,High,Clinic,Hospitalized,2025-09-22T10:14:41
+P1194,East Khasi Hills,H983,D7199,61,Female,Bloody diarrhea,Dysentery,High,ASHA Worker,Recovered,2025-09-24T00:35:41
+P1195,Kohima,H537,D2983,15,Male,Loose stools,Diarrhea,Low,ASHA Worker,Recovered,2025-09-19T12:20:41
+P1196,Barpeta,H667,D3118,65,Male,Muscle cramps,Cholera,High,Hospital,Recovered,2025-09-05T01:14:41
+P1197,Dibrugarh,H417,D2165,64,Male,Jaundice,Hepatitis A,High,Clinic,Deceased,2025-09-07T05:34:41
+P1198,Shillong,H993,D2439,36,Female,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-26T17:19:41
+P1199,East Khasi Hills,H429,D3832,11,Male,Severe dehydration,Cholera,Medium,Clinic,Recovered,2025-09-19T15:37:41
+P1200,Kohima,H471,D7962,5,Female,Stomach cramps,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-21T01:26:41
+P1201,Imphal East,H635,D1178,14,Male,Dark urine,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-24T09:24:41
+P1202,Kohima,H327,D2158,58,Other,Nausea,Hepatitis A,Low,ASHA Worker,Hospitalized,2025-09-07T03:23:41
+P1203,East Khasi Hills,H691,D6670,21,Female,Abdominal pain,Dysentery,High,ASHA Worker,Deceased,2025-09-04T06:11:41
+P1204,Dibrugarh,H715,D7132,2,Female,Fatigue,Hepatitis A,High,Hospital,Deceased,2025-09-18T06:07:41
+P1205,Ri-Bhoi,H513,D7735,19,Male,Muscle cramps,Cholera,Low,ASHA Worker,Hospitalized,2025-09-04T06:32:41
+P1206,Aizawl,H421,D1404,63,Other,Stomach cramps,Diarrhea,Medium,Clinic,Recovered,2025-09-25T06:17:41
+P1207,Ri-Bhoi,H218,D9992,20,Female,Dehydration,Diarrhea,High,Clinic,Hospitalized,2025-09-11T10:50:41
+P1208,Ri-Bhoi,H109,D7180,28,Male,Jaundice,Hepatitis A,Medium,Clinic,Recovered,2025-09-08T13:34:41
+P1209,East Khasi Hills,H876,D7828,38,Female,Fever,Typhoid,Medium,Clinic,Deceased,2025-09-13T19:54:41
+P1210,Imphal East,H620,D2995,18,Other,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-09-23T11:36:41
+P1211,Barpeta,H884,D1037,54,Female,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-15T22:29:41
+P1212,Kohima,H287,D8482,8,Male,Watery diarrhea,Cholera,Medium,Clinic,Hospitalized,2025-09-23T01:39:41
+P1213,Jorhat,H315,D2804,57,Other,Abdominal pain,Dysentery,Low,ASHA Worker,Recovered,2025-09-16T06:07:41
+P1214,Kohima,H674,D3980,59,Other,Fever,Typhoid,High,Hospital,Deceased,2025-09-23T04:55:41
+P1215,Kohima,H546,D3346,23,Other,Dark urine,Hepatitis A,Medium,Clinic,Deceased,2025-09-11T00:51:41
+P1216,Imphal West,H672,D8833,20,Female,Weakness,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-08T00:33:41
+P1217,Barpeta,H131,D8636,51,Female,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-19T11:40:41
+P1218,Sonitpur,H572,D9028,25,Other,Weakness,Typhoid,High,ASHA Worker,Deceased,2025-09-12T23:22:41
+P1219,Sonitpur,H406,D9477,71,Male,Abdominal pain,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-21T23:49:41
+P1220,Sonitpur,H434,D8064,21,Female,Fever,Dysentery,Medium,Clinic,Deceased,2025-09-09T04:09:41
+P1221,Cachar,H284,D2446,70,Male,Watery diarrhea,Cholera,Low,ASHA Worker,Deceased,2025-09-23T20:26:41
+P1222,Shillong,H170,D3493,73,Other,Abdominal pain,Typhoid,High,Clinic,Hospitalized,2025-09-05T20:27:41
+P1223,Sonitpur,H657,D8234,6,Female,Severe dehydration,Cholera,Low,ASHA Worker,Recovered,2025-09-18T16:56:41
+P1224,Sonitpur,H114,D9975,11,Male,Fatigue,Hepatitis A,Medium,Clinic,Recovered,2025-08-30T03:35:41
+P1225,Cachar,H817,D8510,76,Female,Dehydration,Diarrhea,Low,ASHA Worker,Recovered,2025-08-31T11:11:41
+P1226,Shillong,H620,D9087,9,Female,Fatigue,Hepatitis A,Medium,ASHA Worker,Recovered,2025-09-10T00:38:41
+P1227,Shillong,H408,D2419,56,Female,Fever,Typhoid,Medium,ASHA Worker,Deceased,2025-09-08T06:10:41
+P1228,Barpeta,H904,D4402,40,Female,Bloody diarrhea,Dysentery,Low,ASHA Worker,Deceased,2025-08-30T23:21:41
+P1229,Mokokchung,H130,D6456,6,Female,Vomiting,Cholera,Low,Clinic,Recovered,2025-09-04T17:49:41
+P1230,Cachar,H191,D4200,15,Female,Loose stools,Diarrhea,Low,ASHA Worker,Deceased,2025-09-26T20:09:41
+P1231,Mokokchung,H129,D8757,74,Male,Watery diarrhea,Cholera,High,ASHA Worker,Hospitalized,2025-09-17T09:45:41
+P1232,Mokokchung,H423,D1643,12,Male,Stomach cramps,Diarrhea,Medium,Hospital,Hospitalized,2025-09-07T15:31:41
+P1233,Imphal East,H429,D7701,25,Other,Abdominal pain,Dysentery,High,Clinic,Deceased,2025-08-30T16:45:41
+P1234,Mokokchung,H111,D3196,11,Female,Stomach cramps,Diarrhea,High,Hospital,Recovered,2025-09-16T22:09:41
+P1235,Kamrup,H268,D7110,6,Male,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-02T20:08:41
+P1236,Aizawl,H657,D7754,89,Male,Loose stools,Diarrhea,High,Hospital,Deceased,2025-09-20T05:55:41
+P1237,Dibrugarh,H717,D6584,85,Male,Vomiting,Cholera,High,Hospital,Hospitalized,2025-09-19T00:17:41
+P1238,Dibrugarh,H726,D7265,77,Male,Muscle cramps,Cholera,Medium,ASHA Worker,Deceased,2025-09-14T21:56:41
+P1239,Aizawl,H394,D6651,82,Male,Vomiting,Cholera,High,Clinic,Deceased,2025-09-26T00:50:41
+P1240,Shillong,H945,D6025,10,Other,Headache,Typhoid,Medium,ASHA Worker,Recovered,2025-08-30T02:53:41
+P1241,Sonitpur,H334,D7683,58,Other,Severe dehydration,Cholera,Medium,ASHA Worker,Recovered,2025-09-04T14:08:41
+P1242,Cachar,H494,D4284,7,Female,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Hospitalized,2025-09-14T12:23:41
+P1243,Jorhat,H954,D7670,13,Male,Watery diarrhea,Cholera,Medium,ASHA Worker,Deceased,2025-09-23T23:09:41
+P1244,Cachar,H778,D3394,84,Female,Dehydration,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-13T05:36:41
+P1245,Imphal East,H583,D4323,69,Other,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-14T07:35:41
+P1246,Jorhat,H948,D9559,73,Female,Fever,Dysentery,Low,ASHA Worker,Deceased,2025-09-13T15:21:41
+P1247,East Khasi Hills,H176,D4542,62,Male,Abdominal pain,Typhoid,Low,ASHA Worker,Recovered,2025-09-21T06:44:41
+P1248,Imphal West,H443,D4510,8,Other,Abdominal pain,Typhoid,Low,Hospital,Recovered,2025-09-14T07:53:41
+P1249,Cachar,H140,D3226,29,Female,Vomiting,Cholera,Medium,Clinic,Hospitalized,2025-09-06T11:46:41
+P1250,West Khasi Hills,H385,D8993,25,Other,Abdominal pain,Dysentery,High,Hospital,Hospitalized,2025-09-05T09:21:41
+P1251,Barpeta,H419,D1909,14,Male,Fever,Typhoid,High,Clinic,Recovered,2025-09-19T13:40:41
+P1252,Imphal East,H849,D1452,73,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Recovered,2025-09-20T22:21:41
+P1253,East Khasi Hills,H180,D9143,84,Male,Nausea,Hepatitis A,High,Hospital,Recovered,2025-09-20T04:19:41
+P1254,Aizawl,H857,D3990,51,Male,Stomach cramps,Diarrhea,Low,Clinic,Hospitalized,2025-09-24T17:19:41
+P1255,Imphal West,H378,D6083,41,Male,Dark urine,Hepatitis A,High,Hospital,Hospitalized,2025-08-28T15:00:41
+P1256,Shillong,H312,D8691,38,Other,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-02T02:27:41
+P1257,Barpeta,H204,D3944,25,Other,Dehydration,Diarrhea,High,Hospital,Deceased,2025-09-06T16:49:41
+P1258,Sonitpur,H116,D5043,11,Male,Bloody diarrhea,Dysentery,Medium,Hospital,Hospitalized,2025-09-24T14:56:41
+P1259,East Khasi Hills,H348,D9167,19,Other,Severe dehydration,Cholera,High,ASHA Worker,Recovered,2025-09-18T15:46:41
+P1260,Jorhat,H446,D2473,34,Male,Muscle cramps,Cholera,High,ASHA Worker,Hospitalized,2025-09-09T07:29:41
+P1261,Barpeta,H136,D2007,50,Male,Loose stools,Diarrhea,Low,Clinic,Deceased,2025-09-15T15:16:41
+P1262,East Khasi Hills,H589,D4321,14,Male,Stomach cramps,Diarrhea,Low,Hospital,Recovered,2025-09-01T19:41:41
+P1263,Ri-Bhoi,H909,D3661,72,Other,Watery diarrhea,Cholera,Medium,ASHA Worker,Deceased,2025-09-23T07:43:41
+P1264,Aizawl,H451,D2745,54,Other,Dark urine,Hepatitis A,Medium,Clinic,Recovered,2025-09-15T10:32:41
+P1265,Dibrugarh,H916,D2732,62,Female,Dark urine,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-20T05:38:41
+P1266,Jorhat,H384,D3246,1,Other,Loose stools,Diarrhea,High,Clinic,Deceased,2025-09-05T01:15:41
+P1267,Barpeta,H525,D8018,46,Other,Nausea,Hepatitis A,High,Clinic,Hospitalized,2025-09-02T20:58:41
+P1268,Kohima,H535,D2812,18,Other,Nausea,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-10T00:18:41
+P1269,Shillong,H274,D9067,48,Male,Abdominal pain,Dysentery,High,ASHA Worker,Deceased,2025-09-20T12:01:41
+P1270,Barpeta,H673,D8038,60,Male,Weakness,Typhoid,Low,ASHA Worker,Recovered,2025-08-27T13:48:41
+P1271,Dibrugarh,H977,D4988,4,Female,Abdominal pain,Typhoid,High,Clinic,Deceased,2025-09-14T12:48:41
+P1272,Imphal East,H915,D1687,22,Other,Loose stools,Diarrhea,Low,ASHA Worker,Deceased,2025-09-10T10:39:41
+P1273,Shillong,H472,D1811,39,Male,Watery diarrhea,Cholera,Low,ASHA Worker,Hospitalized,2025-09-06T13:31:41
+P1274,Aizawl,H954,D1376,57,Male,Fever,Dysentery,High,Clinic,Hospitalized,2025-09-22T21:12:41
+P1275,Mokokchung,H953,D1454,68,Other,Abdominal pain,Dysentery,High,ASHA Worker,Recovered,2025-08-31T07:21:41
+P1276,Sonitpur,H794,D5530,44,Female,Weakness,Typhoid,High,ASHA Worker,Hospitalized,2025-09-07T22:58:41
+P1277,Cachar,H219,D1572,44,Other,Weakness,Typhoid,Low,Hospital,Deceased,2025-09-23T23:38:41
+P1278,Imphal East,H201,D3438,1,Female,Vomiting,Cholera,Low,ASHA Worker,Hospitalized,2025-08-30T01:58:41
+P1279,Cachar,H403,D7825,28,Female,Vomiting,Cholera,High,Hospital,Deceased,2025-08-31T16:42:41
+P1280,West Khasi Hills,H698,D6665,82,Female,Fever,Dysentery,Low,Clinic,Recovered,2025-08-29T22:00:41
+P1281,Sonitpur,H321,D6212,3,Other,Headache,Typhoid,Medium,Clinic,Deceased,2025-09-21T19:13:41
+P1282,Imphal East,H365,D9548,42,Female,Fatigue,Hepatitis A,Low,Clinic,Deceased,2025-09-01T05:25:41
+P1283,Barpeta,H728,D2253,7,Female,Fever,Typhoid,High,Clinic,Deceased,2025-09-24T18:30:41
+P1284,Dibrugarh,H706,D6793,72,Female,Fatigue,Hepatitis A,Medium,Hospital,Recovered,2025-09-07T22:47:41
+P1285,Jorhat,H270,D9057,67,Female,Muscle cramps,Cholera,Medium,ASHA Worker,Deceased,2025-09-10T10:54:41
+P1286,West Khasi Hills,H514,D2202,73,Other,Dark urine,Hepatitis A,High,Hospital,Hospitalized,2025-09-19T10:39:41
+P1287,Imphal West,H555,D8617,13,Male,Abdominal pain,Typhoid,Low,Clinic,Deceased,2025-08-30T04:54:41
+P1288,East Khasi Hills,H969,D9074,39,Male,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-09-06T19:28:41
+P1289,Dibrugarh,H380,D2145,3,Male,Abdominal pain,Typhoid,High,ASHA Worker,Recovered,2025-09-16T05:55:41
+P1290,Sonitpur,H462,D8155,31,Male,Headache,Typhoid,Low,Hospital,Hospitalized,2025-09-03T06:21:41
+P1291,Imphal East,H572,D8805,80,Other,Abdominal pain,Dysentery,Low,Clinic,Deceased,2025-09-02T16:29:41
+P1292,Jorhat,H795,D4889,66,Female,Watery diarrhea,Cholera,Medium,Clinic,Recovered,2025-09-04T17:48:41
+P1293,West Khasi Hills,H553,D5335,20,Female,Loose stools,Diarrhea,Low,ASHA Worker,Recovered,2025-09-09T20:42:41
+P1294,West Khasi Hills,H475,D1543,39,Other,Fatigue,Hepatitis A,High,Clinic,Recovered,2025-09-01T17:35:41
+P1295,Dibrugarh,H758,D7508,38,Other,Vomiting,Cholera,Medium,Hospital,Deceased,2025-09-24T11:55:41
+P1296,Sonitpur,H901,D3312,25,Male,Fever,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-05T20:43:41
+P1297,West Khasi Hills,H169,D2923,24,Male,Nausea,Hepatitis A,Low,Hospital,Deceased,2025-09-18T03:13:41
+P1298,Shillong,H378,D1593,72,Female,Nausea,Hepatitis A,Medium,Clinic,Hospitalized,2025-09-14T20:17:41
+P1299,Ri-Bhoi,H134,D8909,38,Female,Stomach cramps,Diarrhea,High,Clinic,Recovered,2025-09-08T22:26:41
+P1300,East Khasi Hills,H665,D5384,82,Male,Loose stools,Diarrhea,Medium,Clinic,Deceased,2025-09-21T10:09:41
+P1301,Mokokchung,H364,D5751,72,Male,Fever,Dysentery,High,ASHA Worker,Deceased,2025-09-20T01:45:41
+P1302,Mokokchung,H274,D8925,81,Other,Abdominal pain,Dysentery,High,ASHA Worker,Deceased,2025-09-01T21:38:41
+P1303,Dibrugarh,H665,D9715,26,Other,Watery diarrhea,Cholera,High,Hospital,Hospitalized,2025-08-29T00:04:41
+P1304,Aizawl,H138,D8271,42,Other,Stomach cramps,Diarrhea,Low,Hospital,Hospitalized,2025-09-23T15:36:41
+P1305,Mokokchung,H154,D9480,88,Female,Loose stools,Diarrhea,High,ASHA Worker,Deceased,2025-09-21T22:39:41
+P1306,Imphal West,H299,D6657,42,Other,Bloody diarrhea,Dysentery,High,ASHA Worker,Deceased,2025-09-13T19:37:41
+P1307,Imphal East,H550,D4031,65,Other,Stomach cramps,Diarrhea,Low,Hospital,Deceased,2025-09-09T19:17:41
+P1308,Kohima,H957,D3704,61,Other,Stomach cramps,Diarrhea,Medium,Hospital,Hospitalized,2025-09-07T18:40:41
+P1309,Dibrugarh,H130,D5571,86,Other,Fever,Dysentery,Medium,Hospital,Deceased,2025-09-06T05:21:41
+P1310,Imphal East,H794,D1391,63,Other,Fever,Dysentery,Low,Clinic,Hospitalized,2025-09-19T09:00:41
+P1311,West Khasi Hills,H822,D5685,80,Female,Loose stools,Diarrhea,High,ASHA Worker,Hospitalized,2025-09-27T06:45:41
+P1312,Shillong,H225,D8038,20,Male,Severe dehydration,Cholera,Low,Hospital,Deceased,2025-09-05T16:24:41
+P1313,Shillong,H395,D9512,60,Other,Abdominal pain,Dysentery,High,Hospital,Recovered,2025-09-05T07:33:41
+P1314,Aizawl,H493,D1993,61,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-04T04:08:41
+P1315,East Khasi Hills,H926,D3045,31,Male,Bloody diarrhea,Dysentery,Medium,Hospital,Hospitalized,2025-08-31T18:23:41
+P1316,Mokokchung,H797,D8230,25,Female,Fever,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-12T15:40:41
+P1317,Jorhat,H879,D9717,59,Male,Headache,Typhoid,Medium,Clinic,Hospitalized,2025-09-12T12:04:41
+P1318,Kohima,H218,D3958,55,Male,Muscle cramps,Cholera,Low,Clinic,Deceased,2025-09-07T02:38:41
+P1319,Shillong,H570,D6488,42,Other,Muscle cramps,Cholera,Low,Hospital,Recovered,2025-09-26T02:10:41
+P1320,Kohima,H271,D4372,53,Male,Fatigue,Hepatitis A,Low,Clinic,Deceased,2025-09-11T17:37:41
+P1321,Kamrup,H141,D5072,64,Male,Abdominal pain,Dysentery,Low,Hospital,Deceased,2025-09-01T10:06:41
+P1322,Barpeta,H205,D2268,82,Female,Vomiting,Cholera,High,ASHA Worker,Hospitalized,2025-09-03T21:46:41
+P1323,Ri-Bhoi,H557,D1333,55,Female,Loose stools,Diarrhea,Low,Clinic,Hospitalized,2025-09-15T02:38:41
+P1324,Dibrugarh,H192,D2363,71,Other,Fever,Dysentery,Low,Clinic,Recovered,2025-09-03T07:51:41
+P1325,Cachar,H427,D9589,43,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Deceased,2025-09-20T21:06:41
+P1326,Barpeta,H214,D9954,52,Other,Headache,Typhoid,Low,Hospital,Recovered,2025-09-12T03:54:41
+P1327,Ri-Bhoi,H695,D8928,51,Other,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-25T22:51:41
+P1328,Kamrup,H106,D2338,22,Female,Dehydration,Diarrhea,Low,Clinic,Hospitalized,2025-09-13T10:12:41
+P1329,Imphal West,H347,D6101,34,Male,Nausea,Hepatitis A,High,Clinic,Deceased,2025-09-07T22:44:41
+P1330,Imphal West,H945,D8497,4,Male,Bloody diarrhea,Dysentery,Medium,Clinic,Deceased,2025-08-29T16:31:41
+P1331,Ri-Bhoi,H817,D8064,75,Other,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-05T16:56:41
+P1332,Barpeta,H203,D4275,53,Other,Watery diarrhea,Cholera,Medium,Clinic,Recovered,2025-09-02T15:16:41
+P1333,Imphal West,H605,D8953,74,Other,Vomiting,Cholera,Medium,Hospital,Deceased,2025-09-08T02:56:41
+P1334,Barpeta,H746,D7673,47,Female,Nausea,Hepatitis A,Low,Hospital,Deceased,2025-09-14T19:57:41
+P1335,Imphal West,H762,D3185,1,Female,Headache,Typhoid,Low,ASHA Worker,Hospitalized,2025-09-11T07:40:41
+P1336,Sonitpur,H959,D6886,35,Male,Abdominal pain,Typhoid,Medium,Clinic,Hospitalized,2025-09-17T19:06:41
+P1337,Ri-Bhoi,H225,D2182,41,Female,Stomach cramps,Diarrhea,High,Hospital,Hospitalized,2025-09-14T18:43:41
+P1338,Aizawl,H943,D4008,28,Female,Weakness,Typhoid,Low,Clinic,Deceased,2025-08-31T22:06:41
+P1339,Cachar,H208,D6281,60,Other,Abdominal pain,Dysentery,Medium,Hospital,Deceased,2025-09-20T20:46:41
+P1340,Cachar,H143,D2671,83,Other,Loose stools,Diarrhea,Medium,Hospital,Hospitalized,2025-08-28T19:56:41
+P1341,Sonitpur,H709,D9001,33,Other,Muscle cramps,Cholera,High,Hospital,Deceased,2025-09-13T22:43:41
+P1342,Ri-Bhoi,H125,D6608,69,Other,Abdominal pain,Dysentery,High,Hospital,Recovered,2025-09-07T15:52:41
+P1343,Imphal West,H603,D8219,55,Male,Fever,Typhoid,Medium,Clinic,Recovered,2025-09-12T01:47:41
+P1344,Barpeta,H778,D5928,4,Other,Weakness,Typhoid,Low,Hospital,Deceased,2025-09-02T15:44:41
+P1345,Imphal West,H738,D8149,90,Other,Nausea,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-25T18:31:41
+P1346,Shillong,H629,D1180,3,Male,Fever,Dysentery,Medium,Clinic,Deceased,2025-09-04T21:32:41
+P1347,Imphal West,H585,D2685,77,Female,Abdominal pain,Dysentery,Low,ASHA Worker,Hospitalized,2025-09-14T18:40:41
+P1348,East Khasi Hills,H504,D3918,32,Female,Loose stools,Diarrhea,High,Hospital,Deceased,2025-09-09T07:10:41
+P1349,Sonitpur,H200,D4695,61,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Deceased,2025-09-24T17:19:41
+P1350,Mokokchung,H776,D9150,57,Other,Jaundice,Hepatitis A,Medium,Clinic,Deceased,2025-09-06T08:59:41
+P1351,Dibrugarh,H152,D7743,54,Male,Abdominal pain,Dysentery,Medium,ASHA Worker,Deceased,2025-08-28T11:28:41
+P1352,Kohima,H512,D2701,35,Female,Dark urine,Hepatitis A,Low,ASHA Worker,Hospitalized,2025-09-15T19:54:41
+P1353,Imphal East,H986,D3241,4,Other,Fever,Typhoid,Low,Hospital,Deceased,2025-09-07T01:03:41
+P1354,Kohima,H205,D6946,17,Male,Bloody diarrhea,Dysentery,High,Clinic,Hospitalized,2025-09-10T06:26:41
+P1355,West Khasi Hills,H152,D7497,75,Male,Headache,Typhoid,High,Hospital,Deceased,2025-09-22T18:27:41
+P1356,East Khasi Hills,H752,D8651,46,Other,Headache,Typhoid,High,Hospital,Recovered,2025-09-21T02:05:41
+P1357,East Khasi Hills,H693,D2399,90,Female,Bloody diarrhea,Dysentery,Low,Clinic,Recovered,2025-08-30T09:51:41
+P1358,East Khasi Hills,H132,D4544,72,Other,Fatigue,Hepatitis A,High,Hospital,Deceased,2025-09-08T03:04:41
+P1359,Aizawl,H764,D2401,70,Other,Loose stools,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-05T08:47:41
+P1360,Shillong,H284,D4866,58,Male,Dark urine,Hepatitis A,Medium,Hospital,Deceased,2025-08-30T10:59:41
+P1361,Imphal East,H315,D3298,6,Male,Weakness,Typhoid,Medium,ASHA Worker,Recovered,2025-09-26T15:25:41
+P1362,Ri-Bhoi,H166,D2505,72,Male,Loose stools,Diarrhea,High,Clinic,Hospitalized,2025-09-18T14:53:41
+P1363,Aizawl,H149,D2102,34,Other,Stomach cramps,Diarrhea,High,Clinic,Hospitalized,2025-09-06T19:10:41
+P1364,Cachar,H739,D4280,47,Male,Jaundice,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-02T21:43:41
+P1365,Imphal East,H439,D2614,3,Other,Nausea,Hepatitis A,High,Hospital,Recovered,2025-08-31T00:19:41
+P1366,Sonitpur,H504,D5157,9,Other,Abdominal pain,Typhoid,Medium,Clinic,Hospitalized,2025-09-03T08:45:41
+P1367,Dibrugarh,H812,D3206,53,Male,Muscle cramps,Cholera,High,Clinic,Hospitalized,2025-09-09T19:19:41
+P1368,Jorhat,H603,D9953,14,Other,Weakness,Typhoid,Medium,ASHA Worker,Recovered,2025-08-30T21:56:41
+P1369,Aizawl,H785,D9413,19,Male,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-08-30T12:49:41
+P1370,Ri-Bhoi,H800,D3578,42,Female,Jaundice,Hepatitis A,High,Hospital,Deceased,2025-09-10T03:31:41
+P1371,Mokokchung,H601,D1322,6,Female,Vomiting,Cholera,High,Clinic,Hospitalized,2025-09-16T18:37:41
+P1372,East Khasi Hills,H739,D9451,18,Male,Dark urine,Hepatitis A,Low,Hospital,Deceased,2025-09-15T03:25:41
+P1373,Imphal West,H180,D6011,6,Other,Loose stools,Diarrhea,Low,Clinic,Deceased,2025-09-07T19:57:41
+P1374,Shillong,H905,D3332,23,Female,Fever,Typhoid,High,ASHA Worker,Recovered,2025-09-15T02:50:41
+P1375,Shillong,H203,D1625,84,Female,Vomiting,Cholera,Low,ASHA Worker,Recovered,2025-09-24T01:58:41
+P1376,Shillong,H482,D9596,30,Female,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-18T21:45:41
+P1377,Ri-Bhoi,H248,D7185,2,Other,Jaundice,Hepatitis A,Medium,Clinic,Deceased,2025-09-02T10:32:41
+P1378,Dibrugarh,H488,D1024,55,Female,Loose stools,Diarrhea,High,ASHA Worker,Recovered,2025-08-31T12:35:41
+P1379,Kohima,H231,D3158,81,Male,Nausea,Hepatitis A,High,Clinic,Recovered,2025-09-24T07:18:41
+P1380,Shillong,H514,D5637,58,Male,Jaundice,Hepatitis A,High,ASHA Worker,Recovered,2025-08-31T02:58:41
+P1381,Kohima,H102,D3002,84,Male,Fatigue,Hepatitis A,Low,Hospital,Hospitalized,2025-09-18T04:26:41
+P1382,Aizawl,H126,D6029,45,Female,Nausea,Hepatitis A,High,Clinic,Hospitalized,2025-09-26T04:57:41
+P1383,East Khasi Hills,H506,D8225,23,Other,Dark urine,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-23T08:52:41
+P1384,Mokokchung,H241,D4014,48,Male,Muscle cramps,Cholera,Low,Hospital,Hospitalized,2025-09-21T21:34:41
+P1385,Aizawl,H193,D5972,77,Female,Jaundice,Hepatitis A,High,Hospital,Hospitalized,2025-09-01T05:26:41
+P1386,Aizawl,H486,D6297,3,Female,Weakness,Typhoid,Low,Hospital,Recovered,2025-09-20T14:57:41
+P1387,Mokokchung,H538,D8088,72,Female,Abdominal pain,Dysentery,Low,Clinic,Hospitalized,2025-09-11T21:51:41
+P1388,Imphal East,H981,D1499,15,Male,Bloody diarrhea,Dysentery,Medium,ASHA Worker,Deceased,2025-09-20T21:34:41
+P1389,Sonitpur,H839,D7332,44,Female,Jaundice,Hepatitis A,High,Clinic,Hospitalized,2025-09-12T01:29:41
+P1390,Ri-Bhoi,H587,D5123,50,Other,Fever,Typhoid,High,Clinic,Deceased,2025-09-13T10:48:41
+P1391,Jorhat,H396,D4823,25,Male,Headache,Typhoid,Low,Hospital,Hospitalized,2025-09-06T20:12:41
+P1392,Jorhat,H821,D7690,75,Female,Stomach cramps,Diarrhea,High,Clinic,Recovered,2025-09-22T06:55:41
+P1393,Sonitpur,H600,D4586,84,Female,Nausea,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-01T21:11:41
+P1394,Imphal East,H100,D8381,14,Male,Fever,Typhoid,Low,Hospital,Deceased,2025-09-22T16:11:41
+P1395,West Khasi Hills,H414,D3135,4,Other,Loose stools,Diarrhea,High,Hospital,Deceased,2025-09-14T15:37:41
+P1396,Imphal West,H299,D9918,42,Male,Severe dehydration,Cholera,High,ASHA Worker,Recovered,2025-09-11T23:25:41
+P1397,Jorhat,H393,D7386,29,Male,Muscle cramps,Cholera,Medium,ASHA Worker,Deceased,2025-09-25T19:52:41
+P1398,Imphal East,H521,D7333,45,Other,Headache,Typhoid,High,Hospital,Hospitalized,2025-08-28T03:50:41
+P1399,Kamrup,H116,D2175,65,Female,Fatigue,Hepatitis A,Medium,Clinic,Deceased,2025-09-09T23:32:41
+P1400,Shillong,H546,D2133,24,Other,Loose stools,Diarrhea,Low,Hospital,Deceased,2025-08-31T02:27:41
+P1401,Imphal West,H795,D9000,4,Other,Abdominal pain,Typhoid,High,Clinic,Recovered,2025-09-25T22:42:41
+P1402,West Khasi Hills,H670,D8460,79,Female,Fever,Dysentery,High,Clinic,Deceased,2025-09-20T00:32:41
+P1403,Barpeta,H434,D8341,2,Male,Severe dehydration,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-26T18:59:41
+P1404,Cachar,H168,D9731,21,Female,Fever,Dysentery,Medium,ASHA Worker,Deceased,2025-09-08T06:41:41
+P1405,Ri-Bhoi,H485,D8833,39,Female,Stomach cramps,Diarrhea,Medium,Hospital,Recovered,2025-09-13T05:33:41
+P1406,West Khasi Hills,H664,D7465,66,Other,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-08-28T14:07:41
+P1407,Ri-Bhoi,H501,D5869,86,Female,Dark urine,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-06T15:21:41
+P1408,Cachar,H630,D6205,26,Female,Fever,Typhoid,Medium,ASHA Worker,Recovered,2025-09-06T04:25:41
+P1409,Imphal East,H190,D2309,29,Other,Watery diarrhea,Cholera,Low,Clinic,Hospitalized,2025-09-04T02:19:41
+P1410,Aizawl,H286,D8014,77,Female,Severe dehydration,Cholera,High,Clinic,Deceased,2025-09-12T05:41:41
+P1411,East Khasi Hills,H509,D1229,10,Male,Bloody diarrhea,Dysentery,Medium,Hospital,Recovered,2025-09-13T21:33:41
+P1412,Imphal West,H755,D1395,56,Other,Bloody diarrhea,Dysentery,Medium,Hospital,Hospitalized,2025-09-07T04:02:41
+P1413,Barpeta,H446,D6226,18,Female,Fatigue,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-08T12:13:41
+P1414,Cachar,H436,D3679,23,Female,Dehydration,Diarrhea,Medium,Clinic,Deceased,2025-09-07T20:07:41
+P1415,Imphal West,H970,D8008,80,Other,Vomiting,Cholera,Medium,ASHA Worker,Hospitalized,2025-09-10T17:50:41
+P1416,Shillong,H456,D3433,23,Other,Dehydration,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-17T03:14:41
+P1417,Kohima,H996,D4920,67,Male,Dark urine,Hepatitis A,Medium,ASHA Worker,Hospitalized,2025-09-12T00:29:41
+P1418,Aizawl,H735,D8450,65,Female,Headache,Typhoid,Low,Hospital,Hospitalized,2025-09-11T06:50:41
+P1419,Ri-Bhoi,H784,D3278,86,Female,Abdominal pain,Dysentery,Medium,Hospital,Hospitalized,2025-09-01T00:57:41
+P1420,Dibrugarh,H283,D1157,28,Male,Watery diarrhea,Cholera,Medium,Clinic,Deceased,2025-09-04T22:43:41
+P1421,Sonitpur,H597,D8557,24,Male,Severe dehydration,Cholera,Low,Hospital,Deceased,2025-09-23T05:36:41
+P1422,Ri-Bhoi,H643,D2904,57,Female,Abdominal pain,Typhoid,Medium,Clinic,Recovered,2025-09-25T15:11:41
+P1423,Barpeta,H283,D4941,73,Female,Jaundice,Hepatitis A,High,Clinic,Recovered,2025-09-20T20:35:41
+P1424,Aizawl,H319,D7444,68,Female,Loose stools,Diarrhea,Low,Clinic,Deceased,2025-09-18T16:28:41
+P1425,Jorhat,H586,D3241,9,Female,Headache,Typhoid,Low,ASHA Worker,Recovered,2025-09-08T13:31:41
+P1426,Aizawl,H856,D4905,75,Female,Abdominal pain,Dysentery,Low,Hospital,Recovered,2025-09-21T07:56:41
+P1427,Jorhat,H413,D9368,57,Other,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-08-31T08:01:41
+P1428,Barpeta,H606,D1767,5,Other,Watery diarrhea,Cholera,Low,ASHA Worker,Deceased,2025-09-06T01:54:41
+P1429,Sonitpur,H206,D5709,61,Female,Nausea,Hepatitis A,High,Clinic,Hospitalized,2025-09-09T01:26:41
+P1430,Dibrugarh,H599,D8475,23,Other,Muscle cramps,Cholera,Medium,ASHA Worker,Recovered,2025-09-26T02:47:41
+P1431,Cachar,H808,D9644,50,Male,Dehydration,Diarrhea,Low,Clinic,Recovered,2025-09-13T23:05:41
+P1432,Sonitpur,H997,D5803,24,Other,Fever,Dysentery,High,Clinic,Recovered,2025-09-22T09:04:41
+P1433,Jorhat,H510,D8333,25,Female,Severe dehydration,Cholera,High,Clinic,Recovered,2025-08-29T20:22:41
+P1434,East Khasi Hills,H983,D1885,38,Male,Fever,Dysentery,Low,Clinic,Hospitalized,2025-08-31T00:19:41
+P1435,Ri-Bhoi,H480,D9664,76,Other,Watery diarrhea,Cholera,Low,Hospital,Deceased,2025-08-30T11:11:41
+P1436,East Khasi Hills,H478,D2026,2,Male,Fever,Typhoid,Medium,ASHA Worker,Deceased,2025-09-05T03:35:41
+P1437,East Khasi Hills,H193,D5787,25,Other,Abdominal pain,Typhoid,High,Hospital,Deceased,2025-09-24T13:55:41
+P1438,Kamrup,H786,D2245,31,Female,Jaundice,Hepatitis A,Low,Hospital,Deceased,2025-09-21T19:51:41
+P1439,Dibrugarh,H175,D6867,39,Male,Fatigue,Hepatitis A,Low,ASHA Worker,Recovered,2025-09-18T20:47:41
+P1440,Shillong,H705,D8807,44,Other,Watery diarrhea,Cholera,Medium,Hospital,Hospitalized,2025-09-16T01:11:41
+P1441,Cachar,H295,D8539,31,Female,Dehydration,Diarrhea,Low,Clinic,Recovered,2025-09-14T13:06:41
+P1442,Kamrup,H372,D5098,18,Male,Severe dehydration,Cholera,High,Clinic,Deceased,2025-08-28T11:50:41
+P1443,Barpeta,H807,D8676,30,Male,Fever,Dysentery,High,Clinic,Hospitalized,2025-09-02T23:52:41
+P1444,Kamrup,H590,D3187,2,Other,Dehydration,Diarrhea,High,ASHA Worker,Deceased,2025-09-12T16:56:41
+P1445,Mokokchung,H713,D3544,4,Other,Fever,Dysentery,Low,ASHA Worker,Deceased,2025-09-03T06:32:41
+P1446,West Khasi Hills,H536,D9012,40,Other,Abdominal pain,Typhoid,Low,ASHA Worker,Recovered,2025-09-17T22:46:41
+P1447,Kamrup,H492,D5138,87,Male,Bloody diarrhea,Dysentery,Medium,Clinic,Deceased,2025-09-13T18:26:41
+P1448,Ri-Bhoi,H407,D6672,75,Male,Bloody diarrhea,Dysentery,High,ASHA Worker,Deceased,2025-09-20T18:27:41
+P1449,Kohima,H714,D8160,46,Male,Fever,Dysentery,High,Hospital,Hospitalized,2025-09-15T14:34:41
+P1450,West Khasi Hills,H952,D9433,84,Other,Dark urine,Hepatitis A,Low,Clinic,Deceased,2025-09-27T07:37:41
+P1451,Jorhat,H683,D4832,21,Male,Stomach cramps,Diarrhea,Medium,ASHA Worker,Deceased,2025-09-06T12:12:41
+P1452,Barpeta,H162,D6848,31,Other,Fatigue,Hepatitis A,High,Clinic,Recovered,2025-08-31T23:15:41
+P1453,East Khasi Hills,H930,D8303,69,Male,Weakness,Typhoid,High,Clinic,Hospitalized,2025-09-24T06:36:41
+P1454,Imphal East,H834,D1304,74,Male,Vomiting,Cholera,High,ASHA Worker,Recovered,2025-09-02T07:39:41
+P1455,Sonitpur,H872,D9709,35,Male,Fever,Dysentery,Low,ASHA Worker,Deceased,2025-08-27T19:24:41
+P1456,Sonitpur,H713,D3059,48,Female,Abdominal pain,Dysentery,Low,Hospital,Recovered,2025-09-18T15:13:41
+P1457,Dibrugarh,H939,D5361,23,Other,Fever,Dysentery,Low,Hospital,Recovered,2025-09-26T23:38:41
+P1458,East Khasi Hills,H885,D8512,30,Female,Watery diarrhea,Cholera,Medium,Clinic,Deceased,2025-09-11T05:54:41
+P1459,Imphal East,H391,D7684,4,Female,Abdominal pain,Typhoid,Low,Clinic,Deceased,2025-09-08T04:35:41
+P1460,Mokokchung,H361,D8328,39,Male,Severe dehydration,Cholera,Low,ASHA Worker,Hospitalized,2025-09-12T15:47:41
+P1461,Barpeta,H876,D6324,67,Other,Watery diarrhea,Cholera,Low,Clinic,Hospitalized,2025-09-21T13:04:41
+P1462,Kamrup,H438,D4794,18,Other,Loose stools,Diarrhea,High,Clinic,Hospitalized,2025-09-15T14:57:41
+P1463,Shillong,H620,D6581,71,Female,Loose stools,Diarrhea,High,ASHA Worker,Recovered,2025-09-25T17:06:41
+P1464,Shillong,H572,D3085,61,Other,Nausea,Hepatitis A,Low,Hospital,Hospitalized,2025-09-20T13:32:41
+P1465,Mokokchung,H799,D2974,11,Female,Severe dehydration,Cholera,Low,Clinic,Deceased,2025-08-30T05:56:41
+P1466,Dibrugarh,H648,D6778,6,Female,Stomach cramps,Diarrhea,High,ASHA Worker,Deceased,2025-09-23T05:37:41
+P1467,West Khasi Hills,H381,D2249,84,Other,Fever,Dysentery,Medium,Hospital,Recovered,2025-09-02T19:40:41
+P1468,Mokokchung,H815,D5517,70,Male,Abdominal pain,Typhoid,High,Clinic,Recovered,2025-08-27T22:53:41
+P1469,Imphal East,H668,D9527,9,Male,Severe dehydration,Cholera,Medium,Clinic,Deceased,2025-08-30T14:50:41
+P1470,Kohima,H925,D2974,33,Other,Fatigue,Hepatitis A,Low,ASHA Worker,Deceased,2025-09-16T10:57:41
+P1471,Mokokchung,H435,D6283,20,Female,Fever,Typhoid,Medium,ASHA Worker,Hospitalized,2025-09-19T11:00:41
+P1472,Ri-Bhoi,H873,D2908,60,Other,Abdominal pain,Dysentery,High,ASHA Worker,Hospitalized,2025-09-08T17:43:41
+P1473,Mokokchung,H486,D6774,30,Female,Muscle cramps,Cholera,Low,Clinic,Recovered,2025-09-16T01:55:41
+P1474,Kamrup,H880,D4561,54,Female,Severe dehydration,Cholera,High,ASHA Worker,Hospitalized,2025-09-27T01:30:41
+P1475,Mokokchung,H751,D5979,11,Male,Dehydration,Diarrhea,Medium,ASHA Worker,Recovered,2025-09-19T09:11:41
+P1476,Sonitpur,H521,D4438,21,Female,Abdominal pain,Dysentery,Medium,Clinic,Deceased,2025-09-12T15:51:41
+P1477,Cachar,H668,D2116,60,Male,Severe dehydration,Cholera,Medium,Clinic,Recovered,2025-09-19T17:45:41
+P1478,Shillong,H838,D8041,55,Male,Severe dehydration,Cholera,High,ASHA Worker,Deceased,2025-09-03T21:26:41
+P1479,Sonitpur,H139,D5113,14,Male,Vomiting,Cholera,High,Clinic,Recovered,2025-08-31T00:02:41
+P1480,Ri-Bhoi,H346,D4210,74,Other,Weakness,Typhoid,Low,ASHA Worker,Deceased,2025-09-26T03:50:41
+P1481,Dibrugarh,H418,D9067,78,Female,Bloody diarrhea,Dysentery,Low,Clinic,Hospitalized,2025-09-02T18:25:41
+P1482,Kamrup,H455,D7030,41,Other,Bloody diarrhea,Dysentery,Medium,Hospital,Recovered,2025-09-12T15:55:41
+P1483,Dibrugarh,H500,D3179,11,Male,Headache,Typhoid,High,Clinic,Hospitalized,2025-09-06T07:37:41
+P1484,Aizawl,H189,D6589,50,Male,Watery diarrhea,Cholera,High,ASHA Worker,Deceased,2025-09-17T11:29:41
+P1485,East Khasi Hills,H232,D1948,83,Other,Bloody diarrhea,Dysentery,Low,Hospital,Deceased,2025-09-23T10:45:41
+P1486,Imphal West,H781,D7244,38,Other,Fatigue,Hepatitis A,Medium,Hospital,Hospitalized,2025-09-17T02:09:41
+P1487,West Khasi Hills,H735,D2849,30,Other,Abdominal pain,Typhoid,High,Hospital,Recovered,2025-09-02T20:26:41
+P1488,Sonitpur,H648,D1459,45,Male,Abdominal pain,Typhoid,High,Hospital,Deceased,2025-09-17T14:22:41
+P1489,Barpeta,H461,D1868,35,Female,Nausea,Hepatitis A,High,ASHA Worker,Deceased,2025-09-12T20:34:41
+P1490,Cachar,H957,D8568,79,Other,Fever,Dysentery,Medium,Clinic,Hospitalized,2025-08-30T03:23:41
+P1491,East Khasi Hills,H641,D4995,72,Female,Dark urine,Hepatitis A,High,ASHA Worker,Deceased,2025-08-31T22:44:41
+P1492,Ri-Bhoi,H498,D4981,43,Male,Fatigue,Hepatitis A,High,ASHA Worker,Deceased,2025-09-24T21:09:41
+P1493,East Khasi Hills,H145,D5050,84,Female,Dehydration,Diarrhea,Low,Clinic,Deceased,2025-09-24T01:53:41
+P1494,Kamrup,H563,D5617,35,Other,Jaundice,Hepatitis A,High,ASHA Worker,Hospitalized,2025-09-21T01:32:41
+P1495,Shillong,H774,D1544,11,Male,Nausea,Hepatitis A,Low,Hospital,Recovered,2025-09-19T14:09:41
+P1496,Imphal East,H182,D9513,71,Female,Abdominal pain,Dysentery,High,Clinic,Hospitalized,2025-09-04T22:56:41
+P1497,East Khasi Hills,H528,D3372,79,Female,Jaundice,Hepatitis A,Medium,Hospital,Hospitalized,2025-08-28T17:56:41
+P1498,Imphal West,H295,D7597,55,Other,Nausea,Hepatitis A,Medium,Clinic,Recovered,2025-09-18T00:37:41
+P1499,Aizawl,H689,D4113,32,Male,Severe dehydration,Cholera,High,Hospital,Deceased,2025-08-29T11:23:41
+P1500,Ri-Bhoi,H409,D2355,58,Female,Fever,Dysentery,High,Clinic,Deceased,2025-09-16T18:54:41
